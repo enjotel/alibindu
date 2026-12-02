@@ -1,6 +1,369 @@
 This is makeindex, version 2.17 [TeX Live 2024] (kpathsea + Thai support).
-Scanning input file intro.idx........done (4798 entries accepted, 0 rejected).
-Sorting entries..............................................done (63555 comparisons).
-Generating output file intro.ind........done (2584 lines written, 0 warnings).
+Scanning input file intro.idx........done (4688 entries accepted, 0 rejected).
+Sorting entries...............................................done (64860 comparisons).
+Generating output file intro.ind....
+## Warning (input = intro.idx, line = 1513; output = intro.ind, line = 7):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 164; output = intro.ind, line = 117):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4302; output = intro.ind, line = 131):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4499; output = intro.ind, line = 132):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1029; output = intro.ind, line = 160):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1394; output = intro.ind, line = 162):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1585; output = intro.ind, line = 241):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1880; output = intro.ind, line = 335):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 753; output = intro.ind, line = 340):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1337; output = intro.ind, line = 402):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1338; output = intro.ind, line = 402):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3609; output = intro.ind, line = 501):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 754; output = intro.ind, line = 509):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3294; output = intro.ind, line = 513):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+.
+## Warning (input = intro.idx, line = 1270; output = intro.ind, line = 522):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4018; output = intro.ind, line = 533):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1142; output = intro.ind, line = 577):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1309; output = intro.ind, line = 593):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1046; output = intro.ind, line = 685):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2378; output = intro.ind, line = 689):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2383; output = intro.ind, line = 690):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3228; output = intro.ind, line = 744):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3258; output = intro.ind, line = 745):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1188; output = intro.ind, line = 749):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1221; output = intro.ind, line = 750):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3259; output = intro.ind, line = 814):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1056; output = intro.ind, line = 835):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1563; output = intro.ind, line = 876):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4162; output = intro.ind, line = 887):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1429; output = intro.ind, line = 928):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1430; output = intro.ind, line = 935):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1085; output = intro.ind, line = 939):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4259; output = intro.ind, line = 975):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+.
+## Warning (input = intro.idx, line = 1586; output = intro.ind, line = 1014):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3245; output = intro.ind, line = 1015):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1547; output = intro.ind, line = 1019):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1552; output = intro.ind, line = 1019):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1555; output = intro.ind, line = 1020):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1562; output = intro.ind, line = 1021):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1564; output = intro.ind, line = 1021):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1571; output = intro.ind, line = 1022):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1574; output = intro.ind, line = 1023):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1587; output = intro.ind, line = 1024):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4425; output = intro.ind, line = 1037):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3411; output = intro.ind, line = 1098):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1113; output = intro.ind, line = 1118):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 582; output = intro.ind, line = 1128):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2459; output = intro.ind, line = 1131):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 167; output = intro.ind, line = 1197):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1231; output = intro.ind, line = 1203):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1242; output = intro.ind, line = 1204):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2444; output = intro.ind, line = 1208):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1048; output = intro.ind, line = 1235):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1307; output = intro.ind, line = 1362):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2139; output = intro.ind, line = 1404):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3785; output = intro.ind, line = 1407):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4426; output = intro.ind, line = 1409):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3752; output = intro.ind, line = 1413):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2750; output = intro.ind, line = 1417):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2751; output = intro.ind, line = 1418):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3278; output = intro.ind, line = 1422):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3357; output = intro.ind, line = 1424):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2922; output = intro.ind, line = 1426):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3185; output = intro.ind, line = 1428):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4132; output = intro.ind, line = 1431):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1705; output = intro.ind, line = 1438):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2832; output = intro.ind, line = 1442):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1336; output = intro.ind, line = 1460):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1052; output = intro.ind, line = 1466):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4341; output = intro.ind, line = 1489):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3940; output = intro.ind, line = 1503):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+.
+## Warning (input = intro.idx, line = 3527; output = intro.ind, line = 1539):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3539; output = intro.ind, line = 1540):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3630; output = intro.ind, line = 1542):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1317; output = intro.ind, line = 1603):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1061; output = intro.ind, line = 1643):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 243; output = intro.ind, line = 1663):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 828; output = intro.ind, line = 1696):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 893; output = intro.ind, line = 1698):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 906; output = intro.ind, line = 1699):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 915; output = intro.ind, line = 1700):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 919; output = intro.ind, line = 1701):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1447; output = intro.ind, line = 1795):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1462; output = intro.ind, line = 1800):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1456; output = intro.ind, line = 1802):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1448; output = intro.ind, line = 1804):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1449; output = intro.ind, line = 1806):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1450; output = intro.ind, line = 1808):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1700; output = intro.ind, line = 1819):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1360; output = intro.ind, line = 1863):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4424; output = intro.ind, line = 1871):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1968; output = intro.ind, line = 1878):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2190; output = intro.ind, line = 1893):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2261; output = intro.ind, line = 1899):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2285; output = intro.ind, line = 1900):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3686; output = intro.ind, line = 1919):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2606; output = intro.ind, line = 1923):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2986; output = intro.ind, line = 1924):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2704; output = intro.ind, line = 1926):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2716; output = intro.ind, line = 1927):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2521; output = intro.ind, line = 1929):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2852; output = intro.ind, line = 1932):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2899; output = intro.ind, line = 1937):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 4094; output = intro.ind, line = 1940):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3476; output = intro.ind, line = 1947):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2096; output = intro.ind, line = 1950):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 572; output = intro.ind, line = 1968):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 673; output = intro.ind, line = 1969):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1062; output = intro.ind, line = 1972):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1545; output = intro.ind, line = 1978):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1550; output = intro.ind, line = 1978):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1573; output = intro.ind, line = 1979):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1604; output = intro.ind, line = 1980):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1616; output = intro.ind, line = 1981):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 1883; output = intro.ind, line = 1986):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3013; output = intro.ind, line = 1996):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3014; output = intro.ind, line = 1997):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3037; output = intro.ind, line = 1998):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 2479; output = intro.ind, line = 2001):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+.
+## Warning (input = intro.idx, line = 3356; output = intro.ind, line = 2008):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+
+## Warning (input = intro.idx, line = 3433; output = intro.ind, line = 2019):
+   -- Conflicting entries: multiple encaps for the same page under same key.
+done (2043 lines written, 121 warnings).
 Output written in intro.ind.
 Transcript written in intro.ilg.

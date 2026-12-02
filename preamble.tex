@@ -66,8 +66,8 @@
 
 % Definiere einen speziellen Seitenstil für Kapitel 2
 \makepagestyle{chapter2style}
-\makeevenhead{chapter2style}{\thepage}{}{Chapter 3. The \emph{Tattvayogabindu} of Rāmacandra}
-\makeoddhead{chapter2style}{Critical Edition \& Annotated translation}{}{\thepage}
+\makeevenhead{chapter2style}{\thepage}{}{Chapter 2. The \emph{Tattvayogabindu} of Rāmacandra}
+\makeoddhead{chapter2style}{Critical Edition and Annotated Translation}{}{\thepage}
 \makeevenfoot{chapter2style}{}{}{}
 \makeoddfoot{chapter2style}{}{}{}
 
@@ -78,7 +78,7 @@
 %%% Hyphenation settings
 \usepackage[htt]{hyphenat}
 \hyphenation{he-lio-trope opos-sum}
-\tracingparagraphs=1
+%\tracingparagraphs=1
 \tolerance=1000
 \emergencystretch=3em
 %Hyphenation in Devanāgarī of the edition still missing? Probably this needs to be modified in babel-iast package? 
@@ -97,14 +97,33 @@
 \PassOptionsToPackage{hyphens}{url}
 
 \usepackage{pdflscape} % oder lscape
+\usepackage{afterpage}
 \usepackage{graphicx}
+\usepackage{rotating}
 %\usepackage{amsmath}
 \usepackage{url}
 \urlstyle{same}
 \usepackage{microtype}
 \usepackage{lineno}
 \usepackage{array}
+
 \usepackage{tabularx}
+\usepackage{multicol}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\newenvironment{tablistcols}[1]
+  {\begin{minipage}[t]{\linewidth}\vspace{0pt}\raggedright
+   \setlength{\multicolsep}{0pt}\setlength{\columnsep}{1.5em}%
+   \begin{multicols}{#1}\raggedcolumns
+   \begin{list}{\textbullet}{%
+     \setlength{\leftmargin}{0.9em}\setlength{\labelwidth}{0.5em}%
+     \setlength{\labelsep}{0.4em}\setlength{\itemsep}{1.5pt}%
+     \setlength{\parsep}{0pt}\setlength{\topsep}{0pt}%
+     \setlength{\partopsep}{0pt}}}
+  {\end{list}\end{multicols}\end{minipage}}
+
+\newcommand\tybrow[1]{\begin{minipage}[t]{1.4cm}\vspace{0pt}\bfseries TYB \uproman{#1}\end{minipage}}
+
 \usepackage{multirow}
 \usepackage[singlelinecheck=false]{caption}
 \usepackage{ragged2e}
@@ -365,7 +384,7 @@ hpbmk = \textcolor{red}{hpb}
 \def\blfootnote{\gdef\@thefnmark{}\@footnotetext}
 \makeatother
 %%%%%%%%%%%%%%%%%%%%%%%%%%
-
+\input{index-fn}
 
 % Macros and Definitions for the Print of Sigla
 \def\acpc#1#2#3{{#1}\rlap{\textrm{\textsuperscript{#3}}}\textsubscript{\textrm{#2}}\space}
@@ -716,7 +735,7 @@ surname=Liersch]
 \hypersetup{
   pdftitle    = {The Tattvayogabindu of Rāmacandra: A Critical Edition and Annotated Translation of an Early Modern Text on Rājayoga, with a Comparative Analysis of the Complex Yoga Taxonomies from the Same Period},
   pdfauthor   = {Nils Jacob Liersch},
-  pdfsubject  = {Dissertation, Philipps-Universität Marburg},
+  pdfsubject  = {Collection Indologie, Haṭha Yoga Series},
   pdfkeywords = {Tattvayogabindu, Rāmacandra, Rājayoga, Haṭhayoga, yoga taxonomies, critical edition, Sanskrit},
   pdflang     = {en-GB},
 }

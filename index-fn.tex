@@ -1,0 +1,46 @@
+%%% ---------------------------------------------------------------
+%%% Index: Fußnoten-Lokatoren "Seite n.Nummer" wie im HP-Index.
+%%% In die Präambel NACH \makeindex (und nach der Definition von \blfootnote) einfügen:
+%%%   \input{index-fn}
+%%% \fnindex{...} wird wie \index{...} benutzt, aber nur in Fußnoten.
+%%% In \blfootnote (Fortsetzung einer überlangen Fußnote) erhält der Eintrag
+%%% die Nummer der zuletzt vorangehenden nummerierten Fußnote.
+%%% ---------------------------------------------------------------
+\makeatletter
+\gdef\TYB@lastfnmark{}
+% \blfootnote wie bisher, merkt sich aber die Nummer der vorangehenden Fußnote
+\def\blfootnote{\ifx\@thefnmark\@empty\else\xdef\TYB@lastfnmark{\@thefnmark}\fi\gdef\@thefnmark{}\@footnotetext}
+\DeclareRobustCommand\fnindex[1]{%
+  \protected@edef\TYB@fnnum{\@thefnmark}%
+  \ifx\TYB@fnnum\@empty \let\TYB@fnnum\TYB@lastfnmark \fi
+  \ifx\TYB@fnnum\@empty \index{#1}\else
+    % vierstellig auffüllen, damit n.9 vor n.10 sortiert wird
+    \edef\TYB@fnpad{\ifnum\TYB@fnnum<1000 0\fi\ifnum\TYB@fnnum<100 0\fi\ifnum\TYB@fnnum<10 0\fi\TYB@fnnum}%
+    \begingroup\edef\x{\endgroup\noexpand\index{\unexpanded{#1}|tybfn{\TYB@fnpad}}}\x
+  \fi}
+% Ausgabe: "37 n.12"; folgt auf derselben Seite eine weitere Fußnote: "n.13";
+% läuft eine Fußnote über mehrere Seiten (\blfootnote): "37–38 n.12"
+\gdef\TYB@lastfnpage{}
+\def\TYB@split#1--#2--#3\@nil{%
+  \ifx\TYB@first\@empty\def\TYB@first{#1}\fi
+  \def\TYB@tmp{#2}\ifx\TYB@tmp\@empty\def\TYB@last{#1}\else\def\TYB@last{#2}\fi}
+\newcommand\tybfn[2]{%
+  \def\TYB@first{}\def\TYB@last{}%
+  \edef\TYB@pages{\zap@space#2 \@empty}%
+  \@for\TYB@it:=\TYB@pages\do{\expandafter\TYB@split\TYB@it----\@nil}%
+  \ifx\TYB@first\TYB@last
+    \ifx\TYB@first\TYB@lastfnpage\else\hyperpage{\TYB@first}\ \fi
+  \else \hyperpage{\TYB@first}--\hyperpage{\TYB@last}\ \fi
+  n.\number#1\relax
+  \global\let\TYB@lastfnpage\TYB@last}
+% bei jedem neuen Eintrag und Untereintrag zurücksetzen
+\let\TYB@orig@idxitem\@idxitem
+\def\@idxitem{\global\let\TYB@lastfnpage\@empty\TYB@orig@idxitem}
+\let\TYB@orig@subitem\subitem
+\def\subitem{\global\let\TYB@lastfnpage\@empty\TYB@orig@subitem}
+\let\TYB@orig@subsubitem\subsubitem
+\def\subsubitem{\global\let\TYB@lastfnpage\@empty\TYB@orig@subsubitem}
+\makeatother
+% Index im Flattersatz (verhindert große Wortabstände in den schmalen Spalten)
+\RequirePackage{etoolbox}
+\AtBeginEnvironment{theindex}{\raggedright}

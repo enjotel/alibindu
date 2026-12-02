@@ -19,68 +19,434 @@
 
 \refsection{0}
   \datalist[entry]{sanskrit/global//global/global/global}
-    \entry{spandakarika}{misc}{}{}
+    \entry{powell2023}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=54457c057fdd3ef422843b280970fe27}{%
+           family={Powell},
+           familyi={P\bibinitperiod},
+           given={Seth\bibnamedelima David},
+           giveni={S\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Harvard University}%
+      }
+      \list{location}{1}{%
+        {Cambridge, Massachusetts}%
+      }
+      \strng{namehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{fullhash}{54457c057fdd3ef422843b280970fe27}
+      \strng{fullhashraw}{54457c057fdd3ef422843b280970fe27}
+      \strng{bibnamehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authorbibnamehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authornamehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authorfullhash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authorfullhashraw}{54457c057fdd3ef422843b280970fe27}
+      \field{sortinit}{अ}
+      \field{sortinithash}{6a59bcf97b98fae2d5ed038c19a6f9fe}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Dissertation as submitted on April 2023}
+      \field{title}{A Lamp on Śivayoga: The Union of Yoga, Ritual, and Devotion in the Śivayogapradīpikā}
+      \field{type}{phdthesis}
+      \field{year}{2023}
+      \keyw{seclit}
+    \endentry
+    \entry{ramatosana}{misc}{}{}
       \name{editor}{1}{}{%
-        {{hash=09a2dd85669ae5116864679504de86fd}{%
-           family={Shastri},
-           familyi={S\bibinitperiod},
-           given={M.\bibnamedelimi K.},
-           giveni={M\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=1bffbea7d86a57af82498f8e0ba5a636}{%
+           family={Vidyāsāgara},
+           familyi={V\bibinitperiod},
+           given={Jīvānanda},
+           giveni={J\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
-        {Kashmir Pratap Steam Press}%
+        {Vidyāsāgara, Jīvānanda}%
       }
-      \strng{namehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{fullhash}{09a2dd85669ae5116864679504de86fd}
-      \strng{fullhashraw}{09a2dd85669ae5116864679504de86fd}
-      \strng{bibnamehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editorbibnamehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editornamehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editorfullhash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editorfullhashraw}{09a2dd85669ae5116864679504de86fd}
-      \field{sortinit}{स्}
-      \field{sortinithash}{ffb574dc8dbc09891a707ceed8d140c1}
+      \strng{namehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{bibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorbibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editornamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \field{sortinit}{प्}
+      \field{sortinithash}{79925451611d9c51bb24133943e90bdc}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Kashmir Series of Texts and Studies, No. XLII}
       \field{langid}{sanskrit}
-      \field{note}{Srinagar}
-      \field{subtitle}{The Spandakarikas of Vasugupta with the Nirnaya by Ksemaraja}
-      \field{title}{Spandakārikā}
-      \field{year}{1925}
+      \field{note}{Calcutta}
+      \field{subtitle}{Prāṇatoṣiṇī of Rāmatoṣaṇa}
+      \field{title}{Prāṇatoṣiṇī}
+      \field{year}{1898}
+      \keyw{primary}
+    \endentry
+    \entry{vasudeva2004}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=09cd2bd788d48ae9337acf04a2b4a3f3}{%
+           family={Vasudeva},
+           familyi={V\bibinitperiod},
+           given={Somadeva},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {École française d’Extrême-Orient}%
+      }
+      \strng{namehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{fullhash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{fullhashraw}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{bibnamehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editorbibnamehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editornamehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editorfullhash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editorfullhashraw}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \field{sortinit}{मा}
+      \field{sortinithash}{8a91b527f91759d7ef92a9df30b3a6dd}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Collection Indologie - 97}
+      \field{langid}{sanskrit}
+      \field{note}{Pondicherry}
+      \field{subtitle}{The Yoga of the Mālinīvijayottaratantra, Chapters 1--4, 7, 11--17: Critical Edition, Translation and Notes}
+      \field{title}{Mālinīvijayottaratantra}
+      \field{year}{2004}
+      \keyw{primary}
+    \endentry
+    \entry{white2021}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=6931adfd9bf4e657cbdfc0f7ff3085a1}{%
+           family={White},
+           familyi={W\bibinitperiod},
+           given={David\bibnamedelima Gordon},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=0581526c5b328fc52450314c84aa8b81}{%
+           family={Odorisio},
+           familyi={O\bibinitperiod},
+           given={David\bibnamedelima M.},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Louisville, KY}%
+      }
+      \list{publisher}{1}{%
+        {Fons Vitae}%
+      }
+      \strng{namehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{fullhash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{fullhashraw}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{bibnamehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authorbibnamehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authornamehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authorfullhash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authorfullhashraw}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{editorbibnamehash}{0581526c5b328fc52450314c84aa8b81}
+      \strng{editornamehash}{0581526c5b328fc52450314c84aa8b81}
+      \strng{editorfullhash}{0581526c5b328fc52450314c84aa8b81}
+      \strng{editorfullhashraw}{0581526c5b328fc52450314c84aa8b81}
+      \field{sortinit}{यो}
+      \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Merton and Hinduism: The Yoga of the Heart}
+      \field{langid}{sanskrit}
+      \field{title}{Yoga, The One and the Many}
+      \field{year}{2021}
+      \field{pages}{10\bibrangedash 39}
+      \range{pages}{30}
+      \keyw{seclit}
+    \endentry
+    \entry{yogakarnika}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=4c5122996f3c04be2e42da01f1f1609f}{%
+           family={Nath\bibnamedelima Sharma},
+           familyi={N\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Narendra},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Eastern Book Linkers}%
+      }
+      \strng{namehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{fullhash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{fullhashraw}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{bibnamehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editorbibnamehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editornamehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editorfullhash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editorfullhashraw}{4c5122996f3c04be2e42da01f1f1609f}
+      \field{sortinit}{यो}
+      \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Delhi}
+      \field{subtitle}{Yogakarṇikā (An Ancient Treatise on Yoga)}
+      \field{title}{Yogakarṇikā}
+      \field{year}{2004}
+      \keyw{primary}
+    \endentry
+    \entry{shivayogapradipika}{misc}{}{}
+      \field{sortinit}{शि}
+      \field{sortinithash}{2eab4d1f867cb87095e5e04bb431ae5f}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{See Ph.D. Dissertation by Seth David Powell (2023), pp. 268--313}
+      \field{langid}{sanskrit}
+      \field{subtitle}{A Lamp on Śivayoga: The Union of Yoga, Ritual, and Devotion in the Śivayogapradīpikā}
+      \field{title}{Śivayogapradīpikā}
+      \keyw{primary}
+    \endentry
+    \entry{ssplonavla}{misc}{}{}
+      \name{editor}{2}{}{%
+        {{hash=a8fd9ed37648f6d67da8bb9eea3e73ce}{%
+           family={Gharote},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=56318a2403e91f7afa7e1ebe3917a5f1}{%
+           family={Pai},
+           familyi={P\bibinitperiod},
+           given={G.\bibnamedelimi K.},
+           giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {The Lonavla Yoga Institute}%
+      }
+      \strng{namehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{bibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorbibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editornamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \field{sortinit}{सि}
+      \field{sortinithash}{19af46e905e1ee6c3328a25123ab0429}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Lonavla}
+      \field{subtitle}{Siddhasiddhāntapaddhatiḥ: A treatise on the Nātha philosophy by Gorakṣanātha}
+      \field{title}{Siddhasiddhāntapaddhati}
+      \field{year}{2010}
       \keyw{primary}
     \endentry
   \enddatalist
   \datalist[entry]{nyt/global//global/global/global}
-    \entry{spandakarika}{misc}{}{}
-      \name{editor}{1}{}{%
-        {{hash=09a2dd85669ae5116864679504de86fd}{%
-           family={Shastri},
-           familyi={S\bibinitperiod},
-           given={M.\bibnamedelimi K.},
-           giveni={M\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+    \entry{ssplonavla}{misc}{}{}
+      \name{editor}{2}{}{%
+        {{hash=a8fd9ed37648f6d67da8bb9eea3e73ce}{%
+           family={Gharote},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=56318a2403e91f7afa7e1ebe3917a5f1}{%
+           family={Pai},
+           familyi={P\bibinitperiod},
+           given={G.\bibnamedelimi K.},
+           giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
-        {Kashmir Pratap Steam Press}%
+        {The Lonavla Yoga Institute}%
       }
-      \strng{namehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{fullhash}{09a2dd85669ae5116864679504de86fd}
-      \strng{fullhashraw}{09a2dd85669ae5116864679504de86fd}
-      \strng{bibnamehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editorbibnamehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editornamehash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editorfullhash}{09a2dd85669ae5116864679504de86fd}
-      \strng{editorfullhashraw}{09a2dd85669ae5116864679504de86fd}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \strng{namehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{bibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorbibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editornamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Kashmir Series of Texts and Studies, No. XLII}
       \field{langid}{sanskrit}
-      \field{note}{Srinagar}
-      \field{subtitle}{The Spandakarikas of Vasugupta with the Nirnaya by Ksemaraja}
-      \field{title}{Spandakārikā}
-      \field{year}{1925}
+      \field{note}{Lonavla}
+      \field{subtitle}{Siddhasiddhāntapaddhatiḥ: A treatise on the Nātha philosophy by Gorakṣanātha}
+      \field{title}{Siddhasiddhāntapaddhati}
+      \field{year}{2010}
+      \keyw{primary}
+    \endentry
+    \entry{yogakarnika}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=4c5122996f3c04be2e42da01f1f1609f}{%
+           family={Nath\bibnamedelima Sharma},
+           familyi={N\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Narendra},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Eastern Book Linkers}%
+      }
+      \strng{namehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{fullhash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{fullhashraw}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{bibnamehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editorbibnamehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editornamehash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editorfullhash}{4c5122996f3c04be2e42da01f1f1609f}
+      \strng{editorfullhashraw}{4c5122996f3c04be2e42da01f1f1609f}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Delhi}
+      \field{subtitle}{Yogakarṇikā (An Ancient Treatise on Yoga)}
+      \field{title}{Yogakarṇikā}
+      \field{year}{2004}
+      \keyw{primary}
+    \endentry
+    \entry{powell2023}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=54457c057fdd3ef422843b280970fe27}{%
+           family={Powell},
+           familyi={P\bibinitperiod},
+           given={Seth\bibnamedelima David},
+           giveni={S\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Harvard University}%
+      }
+      \list{location}{1}{%
+        {Cambridge, Massachusetts}%
+      }
+      \strng{namehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{fullhash}{54457c057fdd3ef422843b280970fe27}
+      \strng{fullhashraw}{54457c057fdd3ef422843b280970fe27}
+      \strng{bibnamehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authorbibnamehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authornamehash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authorfullhash}{54457c057fdd3ef422843b280970fe27}
+      \strng{authorfullhashraw}{54457c057fdd3ef422843b280970fe27}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Dissertation as submitted on April 2023}
+      \field{title}{A Lamp on Śivayoga: The Union of Yoga, Ritual, and Devotion in the Śivayogapradīpikā}
+      \field{type}{phdthesis}
+      \field{year}{2023}
+      \keyw{seclit}
+    \endentry
+    \entry{vasudeva2004}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=09cd2bd788d48ae9337acf04a2b4a3f3}{%
+           family={Vasudeva},
+           familyi={V\bibinitperiod},
+           given={Somadeva},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {École française d’Extrême-Orient}%
+      }
+      \strng{namehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{fullhash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{fullhashraw}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{bibnamehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editorbibnamehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editornamehash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editorfullhash}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \strng{editorfullhashraw}{09cd2bd788d48ae9337acf04a2b4a3f3}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Collection Indologie - 97}
+      \field{langid}{sanskrit}
+      \field{note}{Pondicherry}
+      \field{subtitle}{The Yoga of the Mālinīvijayottaratantra, Chapters 1--4, 7, 11--17: Critical Edition, Translation and Notes}
+      \field{title}{Mālinīvijayottaratantra}
+      \field{year}{2004}
+      \keyw{primary}
+    \endentry
+    \entry{ramatosana}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=1bffbea7d86a57af82498f8e0ba5a636}{%
+           family={Vidyāsāgara},
+           familyi={V\bibinitperiod},
+           given={Jīvānanda},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Vidyāsāgara, Jīvānanda}%
+      }
+      \strng{namehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{bibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorbibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editornamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Calcutta}
+      \field{subtitle}{Prāṇatoṣiṇī of Rāmatoṣaṇa}
+      \field{title}{Prāṇatoṣiṇī}
+      \field{year}{1898}
+      \keyw{primary}
+    \endentry
+    \entry{white2021}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=6931adfd9bf4e657cbdfc0f7ff3085a1}{%
+           family={White},
+           familyi={W\bibinitperiod},
+           given={David\bibnamedelima Gordon},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=0581526c5b328fc52450314c84aa8b81}{%
+           family={Odorisio},
+           familyi={O\bibinitperiod},
+           given={David\bibnamedelima M.},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Louisville, KY}%
+      }
+      \list{publisher}{1}{%
+        {Fons Vitae}%
+      }
+      \strng{namehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{fullhash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{fullhashraw}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{bibnamehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authorbibnamehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authornamehash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authorfullhash}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{authorfullhashraw}{6931adfd9bf4e657cbdfc0f7ff3085a1}
+      \strng{editorbibnamehash}{0581526c5b328fc52450314c84aa8b81}
+      \strng{editornamehash}{0581526c5b328fc52450314c84aa8b81}
+      \strng{editorfullhash}{0581526c5b328fc52450314c84aa8b81}
+      \strng{editorfullhashraw}{0581526c5b328fc52450314c84aa8b81}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Merton and Hinduism: The Yoga of the Heart}
+      \field{langid}{sanskrit}
+      \field{title}{Yoga, The One and the Many}
+      \field{year}{2021}
+      \field{pages}{10\bibrangedash 39}
+      \range{pages}{30}
+      \keyw{seclit}
+    \endentry
+    \entry{shivayogapradipika}{misc}{}{}
+      \field{sortinit}{शि}
+      \field{sortinithash}{2eab4d1f867cb87095e5e04bb431ae5f}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{See Ph.D. Dissertation by Seth David Powell (2023), pp. 268--313}
+      \field{langid}{sanskrit}
+      \field{subtitle}{A Lamp on Śivayoga: The Union of Yoga, Ritual, and Devotion in the Śivayogapradīpikā}
+      \field{title}{Śivayogapradīpikā}
       \keyw{primary}
     \endentry
   \enddatalist

@@ -35,7 +35,7 @@
            giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
       }
       \list{location}{2}{%
-        {Princeton}%
+        {New Jersey}%
         {Oxford}%
       }
       \list{publisher}{1}{%
@@ -67,8 +67,8 @@
       \keyw{seclit}
     \endentry
     \entry{nepal14}{misc}{}{}
-      \field{sortinit}{शि}
-      \field{sortinithash}{2eab4d1f867cb87095e5e04bb431ae5f}
+      \field{sortinit}{Ī}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
       \field{labeltitlesource}{title}
       \field{howpublished}{NGMPP Reel No. A 471-3. National Archives of Nepal, Kathmandu}
       \field{langid}{sanskrit}
@@ -76,6 +76,220 @@
       \field{title}{(Śivaprokta) Īśvarasahasranāmastotra}
       \true{nocite}
       \keyw{primary}
+    \endentry
+    \entry{newcataloguscatalogorum8}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
+           family={Narang},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
+           family={Bhattacharya},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chennai}%
+      }
+      \list{publisher}{1}{%
+        {Madras University}%
+      }
+      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \field{extraname}{1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 8}
+      \field{year}{2007}
+      \keyw{catalogues}
+    \endentry
+    \entry{newcataloguscatalogorum9}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
+           family={Narang},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
+           family={Bhattacharya},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chennai}%
+      }
+      \list{publisher}{1}{%
+        {Madras University}%
+      }
+      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \field{extraname}{2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 9}
+      \field{year}{2007}
+      \true{nocite}
+      \keyw{catalogues}
+    \endentry
+    \entry{newcataloguscatalogorum10}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
+           family={Narang},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
+           family={Bhattacharya},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chennai}%
+      }
+      \list{publisher}{1}{%
+        {Madras University}%
+      }
+      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \field{extraname}{3}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 10}
+      \field{year}{2007}
+      \true{nocite}
+      \keyw{catalogues}
+    \endentry
+    \entry{newcataloguscatalogorum15}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
+           family={Narang},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
+           family={Bhattacharya},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chennai}%
+      }
+      \list{publisher}{1}{%
+        {Madras University}%
+      }
+      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \field{extraname}{4}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 15}
+      \field{year}{2007}
+      \true{nocite}
+      \keyw{catalogues}
+    \endentry
+    \entry{newcataloguscatalogorum22}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
+           family={Narang},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
+           family={Bhattacharya},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chennai}%
+      }
+      \list{publisher}{1}{%
+        {Madras University}%
+      }
+      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \field{extraname}{5}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 22}
+      \field{year}{2007}
+      \true{nocite}
+      \keyw{catalogues}
     \endentry
     \entry{lucknow2021}{book}{}{}
       \name{editor}{3}{}{%
@@ -513,8 +727,9 @@
       \field{sortinithash}{6a59bcf97b98fae2d5ed038c19a6f9fe}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
+      \field{howpublished}{Revised, enlarged, and improved from Chintamani Shastri Thatte's edition of 1882; published under the superintendence of R. G. Bhandarkar}
       \field{langid}{sanskrit}
-      \field{note}{Bombay. Revised, enlarged, and improved from Chintamani Shastri Thatte's edition of 1882; published under the superintendence of R. G. Bhandarkar}
+      \field{note}{Bombay}
       \field{subtitle}{Amarakośa with the Commentary of Maheśvara, Enlarged by Raghunath Shastri Talekar}
       \field{title}{Amarakośa}
       \field{year}{1896}
@@ -679,7 +894,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Delhi}
-      \field{subtitle}{Aṣṭāvakragītā (The Song of the Self Supreme): The Classical Text of Ātmādvaita by Aṣṭavakra with an Introductory Essay, Sanskrit Text, English Translation, Annotation and Glossarial Index}
+      \field{subtitle}{Aṣṭāvakragītā (The Song of the Self Supreme): The Classical Text of Ātmādvaita by Aṣṭāvakra with an Introductory Essay, Sanskrit Text, English Translation, Annotation and Glossarial Index}
       \field{title}{Aṣṭāvakragītā}
       \field{year}{1997}
       \keyw{primary}
@@ -959,7 +1174,7 @@
       \field{sortinithash}{daa5194d9c14845dd283325d8948ff1b}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{edition}{3rd}
+      \field{edition}{3}
       \field{langid}{sanskrit}
       \field{title}{Introduction to Algorithms}
       \field{year}{2009}
@@ -1084,7 +1299,7 @@
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{note}{Sriranga}
+      \field{note}{Srirangam}
       \field{subtitle}{Uttara Gita With Explanation By Gaudapadacharya}
       \field{title}{Uttaragītā}
       \field{year}{1926}
@@ -1464,7 +1679,7 @@
       \field{langid}{sanskrit}
       \field{note}{Allahabad}
       \field{subtitle}{Kathopanishad: With the Sanskrit Text, Anvaya, Vritti, Word Meaning, Translation, Notes and Index}
-      \field{title}{Kathopaniṣad}
+      \field{title}{Kaṭhopaniṣad}
       \field{year}{1905}
       \keyw{primary}
     \endentry
@@ -1503,23 +1718,23 @@
     \endentry
     \entry{kashikhanda1998}{misc}{}{}
       \name{editor}{1}{}{%
-        {{hash=cf8b71ae960882e0fafab0d893765ba0}{%
+        {{hash=00559e3331c8da074682c6347dfedafd}{%
            family={Tripāṭhī},
            familyi={T\bibinitperiod},
-           given={Karuṇāpaṭī},
+           given={Karuṇāpati},
            giveni={K\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
         {Sampūrnānand Sanskrit University}%
       }
-      \strng{namehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{fullhash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{fullhashraw}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{bibnamehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editorbibnamehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editornamehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editorfullhash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editorfullhashraw}{cf8b71ae960882e0fafab0d893765ba0}
+      \strng{namehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{fullhash}{00559e3331c8da074682c6347dfedafd}
+      \strng{fullhashraw}{00559e3331c8da074682c6347dfedafd}
+      \strng{bibnamehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editorbibnamehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editornamehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editorfullhash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editorfullhashraw}{00559e3331c8da074682c6347dfedafd}
       \field{sortinit}{का}
       \field{sortinithash}{f5bcb6f44b2352f1eefa3c9c0140546e}
       \field{labelnamesource}{editor}
@@ -1541,10 +1756,10 @@
            giveni={P\bibinitperiod}}}%
       }
       \name{editor}{2}{}{%
-        {{hash=50f49ee34ceac9b6d4cc36a675cc6174}{%
+        {{hash=084ba676fa2ed012528d03838574c4c6}{%
            family={Takacs},
            familyi={T\bibinitperiod},
-           given={Axek},
+           given={Axel},
            giveni={A\bibinitperiod}}}%
         {{hash=5b4c7f738b06b79a436c3fca9ff0b2b3}{%
            family={Kimmel},
@@ -1566,10 +1781,10 @@
       \strng{authornamehash}{7a507d2991bf42ec3f6769789956a0ca}
       \strng{authorfullhash}{7a507d2991bf42ec3f6769789956a0ca}
       \strng{authorfullhashraw}{7a507d2991bf42ec3f6769789956a0ca}
-      \strng{editorbibnamehash}{24339b03feed4b40a52756834187fecc}
-      \strng{editornamehash}{24339b03feed4b40a52756834187fecc}
-      \strng{editorfullhash}{24339b03feed4b40a52756834187fecc}
-      \strng{editorfullhashraw}{24339b03feed4b40a52756834187fecc}
+      \strng{editorbibnamehash}{522297c4c47358c212d27af1800feafe}
+      \strng{editornamehash}{522297c4c47358c212d27af1800feafe}
+      \strng{editorfullhash}{522297c4c47358c212d27af1800feafe}
+      \strng{editorfullhashraw}{522297c4c47358c212d27af1800feafe}
       \field{sortinit}{कि}
       \field{sortinithash}{757636cd2940a920ea0506c3e49ab52f}
       \field{labelnamesource}{author}
@@ -1612,11 +1827,21 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{series}{Studia Indologica Universitatis Halensis, Vol. 7}
-      \field{title}{Kingship in Kaśmīr (AD 1148-1459). From the Pen of Jonarāja, Court Paṇḍit to Sulṭān Zayn al-Ābidīn. Critically Edited by Walter Slaje with an Annotated Translation, Indexes and Maps}
+      \field{title}{Kingship in Kaśmīr (AD 1148--1459). From the Pen of Jonarāja, Court Paṇḍit to Sulṭān Zayn al-Ābidīn. Critically Edited by Walter Slaje with an Annotated Translation, Indexes and Maps}
       \field{year}{2014}
       \keyw{seclit}
     \endentry
     \entry{kiranatantra1998}{misc}{}{}
+      \field{sortinit}{कि}
+      \field{sortinithash}{757636cd2940a920ea0506c3e49ab52f}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{See Kiraṇavṛtti}
+      \field{langid}{sanskrit}
+      \field{subtitle}{Kiraṇatantra}
+      \field{title}{Kiraṇatantra}
+      \keyw{primary}
+    \endentry
+    \entry{goodall1998}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
            family={Goodall},
@@ -1644,40 +1869,7 @@
       \field{howpublished}{Publications du Département d'Indologie - 86.1}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{Chapters 1--6 with the Commentary of Rāmakaṇṭha. Based on the Edition by Dominic Goodall: Bhaṭṭa Rāmakaṇṭha's Commentary on the Kiraṇatantra, Vol. I, Chapters 1--6. Critical Edition and Annotated Translation}
-      \field{title}{Kiraṇatantra}
-      \field{year}{1998}
-      \keyw{primary}
-    \endentry
-    \entry{goodall1998}{misc}{}{}
-      \name{editor}{1}{}{%
-        {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
-           family={Goodall},
-           familyi={G\bibinitperiod},
-           given={Dominic},
-           giveni={D\bibinitperiod}}}%
-      }
-      \list{publisher}{2}{%
-        {Institut Français de Pondichéry}%
-        {École française d’Extrême-Orient}%
-      }
-      \strng{namehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{fullhash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{fullhashraw}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{bibnamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editorbibnamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editornamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editorfullhash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editorfullhashraw}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \field{extraname}{2}
-      \field{sortinit}{कि}
-      \field{sortinithash}{757636cd2940a920ea0506c3e49ab52f}
-      \field{labelnamesource}{editor}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{Publications du Département d'Indologie - 86.1}
-      \field{langid}{sanskrit}
-      \field{note}{Pondicherry}
-      \field{subtitle}{Bhaṭṭa Rāmakaṇṭha's Commentary on the Kiraṇatantra. Vol. I: Chapters 1--6}
+      \field{subtitle}{Bhaṭṭa Rāmakaṇṭha's Commentary on the Kiraṇatantra. Vol. I: Chapters 1--6. Critical Edition and Annotated Translation}
       \field{title}{Kiraṇavṛtti}
       \field{year}{1998}
       \keyw{primary}
@@ -1742,10 +1934,10 @@
       \field{sortinithash}{f2c2f40490ae050da63583f5efff260d}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Gonda Indological Studies, Band 16}
+      \field{howpublished}{Orientalia Rheno-Traiectina, Vol. 30}
       \field{langid}{sanskrit}
       \field{note}{Leiden | New York}
-      \field{subtitle}{Kubjikāmatatantra}
+      \field{subtitle}{Kubjikāmatatantra: Kulālikāmnāya Version}
       \field{title}{Kubjikāmatatantra}
       \field{year}{1988}
       \keyw{primary}
@@ -1873,16 +2065,16 @@
     \endentry
     \entry{kriyayogalowenstein}{book}{}{}
       \name{author}{2}{}{%
-        {{hash=353779c9ecf89fc93c2c52afecefa6cc}{%
+        {{hash=74f84a7ca5c1e2412d1d5ba7bb49cc52}{%
            family={Lowenstein},
            familyi={L\bibinitperiod},
-           given={Keith\bibnamedelimb G.\bibnamedelimi (M.D.)},
-           giveni={K\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim (\bibinitperiod}}}%
-        {{hash=be7c37b6e931b26d54dbc8b0f795ca7f}{%
+           given={Keith\bibnamedelima G.},
+           giveni={K\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=45032987a90817c79af20dac56ae0583}{%
            family={Lett},
            familyi={L\bibinitperiod},
-           given={Andrea\bibnamedelimb J.\bibnamedelimi (M.A.)},
-           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim (\bibinitperiod}}}%
+           given={Andrea\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Rochester}%
@@ -1890,14 +2082,14 @@
       \list{publisher}{1}{%
         {Inner Traditions}%
       }
-      \strng{namehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{fullhash}{63bc3c121384c412e67cc0156c487981}
-      \strng{fullhashraw}{63bc3c121384c412e67cc0156c487981}
-      \strng{bibnamehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authorbibnamehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authornamehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authorfullhash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authorfullhashraw}{63bc3c121384c412e67cc0156c487981}
+      \strng{namehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{fullhash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{fullhashraw}{426d0e4c009d27929a8ad194e043c754}
+      \strng{bibnamehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authorbibnamehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authornamehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authorfullhash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authorfullhashraw}{426d0e4c009d27929a8ad194e043c754}
       \field{sortinit}{क्}
       \field{sortinithash}{01c8bb39397f097bc1d77bb37137e5ba}
       \field{labelnamesource}{author}
@@ -1906,6 +2098,7 @@
       \field{subtitle}{Practices for Deep States of Meditation}
       \field{title}{Kriya Yoga for Self-Discovery}
       \field{year}{2021}
+      \field{dateera}{ce}
       \keyw{seclit}
     \endentry
     \entry{kriyakrama}{online}{}{}
@@ -2188,7 +2381,7 @@
       }
       \list{publisher}{2}{%
         {Department of Indian}%
-        {Tibetan Studies, Asien-Afrika- Institut, Universität Hamburg}%
+        {Tibetan Studies, Asien-Afrika-Institut, Universität Hamburg}%
       }
       \strng{namehash}{2f8d8c01ce09913117ffbfdfacbd8c00}
       \strng{fullhash}{2f8d8c01ce09913117ffbfdfacbd8c00}
@@ -2204,7 +2397,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{series}{Indian and Tibetan Studies, Vol 1.}
-      \field{title}{God, Reason, and Yoga: A Critical Edition and Translation of the Commentary Ascribed to Śaṅkara on Pātañjalayogaśāstra 1.23—28}
+      \field{title}{God, Reason, and Yoga: A Critical Edition and Translation of the Commentary Ascribed to Śaṅkara on Pātañjalayogaśāstra 1.23--28}
       \field{year}{2014}
       \keyw{seclit}
     \endentry
@@ -2578,7 +2771,7 @@
         {Rom}%
       }
       \list{publisher}{1}{%
-        {di Bretschneider}%
+        {L'Erma di Bretschneider}%
       }
       \strng{namehash}{9b5abc14389fd7b51d03707d4c84dd88}
       \strng{fullhash}{9b5abc14389fd7b51d03707d4c84dd88}
@@ -2633,13 +2826,11 @@
            giveni={J\bibinithyphendelim B\bibinitperiod}}}%
       }
       \name{editor}{1}{}{%
-        {{hash=94b25303e4f4a2b64e4b7f1fdc020abc}{%
-           family={Zundert},
-           familyi={Z\bibinitperiod},
-           given={Joris},
-           giveni={J\bibinitperiod},
-           prefix={van},
-           prefixi={v\bibinitperiod}}}%
+        {{hash=a64fd414c3ba49a34bab5179ebb832a3}{%
+           family={Roelli},
+           familyi={R\bibinitperiod},
+           given={Philipp},
+           giveni={P\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Berlin | Boston}%
@@ -2655,10 +2846,10 @@
       \strng{authornamehash}{f2ba69edf752018296b73cc1a24b7138}
       \strng{authorfullhash}{f2ba69edf752018296b73cc1a24b7138}
       \strng{authorfullhashraw}{f2ba69edf752018296b73cc1a24b7138}
-      \strng{editorbibnamehash}{94b25303e4f4a2b64e4b7f1fdc020abc}
-      \strng{editornamehash}{94b25303e4f4a2b64e4b7f1fdc020abc}
-      \strng{editorfullhash}{94b25303e4f4a2b64e4b7f1fdc020abc}
-      \strng{editorfullhashraw}{94b25303e4f4a2b64e4b7f1fdc020abc}
+      \strng{editorbibnamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editornamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhashraw}{a64fd414c3ba49a34bab5179ebb832a3}
       \field{sortinit}{चो}
       \field{sortinithash}{45e3e3112b2482ea82c92cdb6693b433}
       \field{labelnamesource}{author}
@@ -2698,9 +2889,9 @@
       \field{sortinithash}{45e3e3112b2482ea82c92cdb6693b433}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Vienna Journal of South Asian Studies 2009-2010}
+      \field{journaltitle}{Vienna Journal of South Asian Studies 2009--2010}
       \field{langid}{sanskrit}
-      \field{title}{Computer Aided Stemmatics — The Case of Fifty-Two Text Versions of Carakasaṃhitā Vimānasthāna 8.67-157}
+      \field{title}{Computer Aided Stemmatics — The Case of Fifty-Two Text Versions of Carakasaṃhitā Vimānasthāna 8.67--157}
       \field{volume}{52/53 Text Genealogy, Textual Criticism and Editorial Technique}
       \field{year}{2009}
       \field{pages}{63\bibrangedash 119}
@@ -2767,6 +2958,13 @@
            given={Jean-Baptiste},
            giveni={J\bibinithyphendelim B\bibinitperiod}}}%
       }
+      \name{editor}{1}{}{%
+        {{hash=a64fd414c3ba49a34bab5179ebb832a3}{%
+           family={Roelli},
+           familyi={R\bibinitperiod},
+           given={Philipp},
+           giveni={P\bibinitperiod}}}%
+      }
       \list{location}{1}{%
         {Berlin | Boston}%
       }
@@ -2781,6 +2979,10 @@
       \strng{authornamehash}{75f9e61e9b8a7b7dc1f9d76b6384a39f}
       \strng{authorfullhash}{75f9e61e9b8a7b7dc1f9d76b6384a39f}
       \strng{authorfullhashraw}{75f9e61e9b8a7b7dc1f9d76b6384a39f}
+      \strng{editorbibnamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editornamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhashraw}{a64fd414c3ba49a34bab5179ebb832a3}
       \field{sortinit}{च्}
       \field{sortinithash}{013b66104ab33d96bb0645aaf7f2ca31}
       \field{labelnamesource}{author}
@@ -2856,58 +3058,6 @@
       \field{series}{Disputationes Rheno-Trajectinae. Disputationes instituti ad linguas orientales docendas atque investigandas in universitate Rheno-Trajectina Conditi - IX}
       \field{title}{Change and Continuity in Indian Religion}
       \field{year}{1965}
-      \keyw{seclit}
-    \endentry
-    \entry{ernst2013}{incollection}{}{}
-      \name{author}{1}{}{%
-        {{hash=114e2221e6e00031f545c99341bbd074}{%
-           family={Ernst},
-           familyi={E\bibinitperiod},
-           given={Carl},
-           giveni={C\bibinitperiod}}}%
-      }
-      \name{editor}{2}{}{%
-        {{hash=9c127ea597caa12d9c19f6db12e958d8}{%
-           family={Diamond},
-           familyi={D\bibinitperiod},
-           given={Debra},
-           giveni={D\bibinitperiod}}}%
-        {{hash=79c2f83d2cbd893e4ecece14b9bdf2b9}{%
-           family={Aitken},
-           familyi={A\bibinitperiod},
-           given={Molly\bibnamedelima Emma},
-           giveni={M\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Washington, D.C.}%
-      }
-      \list{publisher}{1}{%
-        {Smithsonian Institution}%
-      }
-      \strng{namehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{fullhash}{114e2221e6e00031f545c99341bbd074}
-      \strng{fullhashraw}{114e2221e6e00031f545c99341bbd074}
-      \strng{bibnamehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authorbibnamehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authornamehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authorfullhash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authorfullhashraw}{114e2221e6e00031f545c99341bbd074}
-      \strng{editorbibnamehash}{47d7861797963f4c24489e199a045aea}
-      \strng{editornamehash}{47d7861797963f4c24489e199a045aea}
-      \strng{editorfullhash}{47d7861797963f4c24489e199a045aea}
-      \strng{editorfullhashraw}{47d7861797963f4c24489e199a045aea}
-      \field{extraname}{1}
-      \field{sortinit}{छ}
-      \field{sortinithash}{f3a9f3384bbf9d537565b9a8e9a18b2b}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{booktitle}{Yoga: The Art of Transformation}
-      \field{langid}{sanskrit}
-      \field{note}{An adjunct to the Smithsonian exhibit, "Yoga: The Art of Transformation"}
-      \field{title}{Chapter iv of the Bahr al-hayat}
-      \field{year}{2013}
-      \field{pages}{59\bibrangedash 69}
-      \range{pages}{11}
       \keyw{seclit}
     \endentry
     \entry{jogpradipyaka}{misc}{}{}
@@ -3014,7 +3164,7 @@
       \field{sortinit}{त}
       \field{sortinithash}{2a33a5eb5fdaa0ea63102ef92edb18ec}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Ms. No. D 4587. Bodleian Library, Oxford}
+      \field{howpublished}{Ms. No. CSS d. 458 (7). Bodleian Library, Oxford}
       \field{langid}{sanskrit}
       \field{subtitle}{Tatvabiṃduyoga}
       \field{title}{Tatvabiṃduyoga}
@@ -3200,7 +3350,7 @@
       \field{sortinithash}{2a33a5eb5fdaa0ea63102ef92edb18ec}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Kashmir Series of Text and Studies, No. XXIII}
+      \field{howpublished}{Kashmir Series of Texts and Studies, No. XXIII}
       \field{langid}{sanskrit}
       \field{note}{Allahabad}
       \field{subtitle}{The Tantrāloka of Abhinava Gupta with the Commentary of Rājānaka Jayaratha. All volumes.}
@@ -3223,7 +3373,7 @@
            giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
       }
       \list{location}{1}{%
-        {California}%
+        {Berkeley}%
       }
       \list{publisher}{1}{%
         {University of California Press}%
@@ -3561,7 +3711,7 @@
       \strng{authornamehash}{114e2221e6e00031f545c99341bbd074}
       \strng{authorfullhash}{114e2221e6e00031f545c99341bbd074}
       \strng{authorfullhashraw}{114e2221e6e00031f545c99341bbd074}
-      \field{extraname}{2}
+      \field{extraname}{1}
       \field{sortinit}{थे}
       \field{sortinithash}{bddc64b121ac90e93277b7459c0a1ae1}
       \field{labelnamesource}{author}
@@ -3607,7 +3757,7 @@
       \field{title}{The Kālacakra Tantra on the Sādhana and Maṇḍala}
       \field{volume}{22}
       \field{year}{2012}
-      \field{pages}{439\bibrangedash 63}
+      \field{pages}{439\bibrangedash 463}
       \range{pages}{25}
       \keyw{seclit}
     \endentry
@@ -4551,7 +4701,7 @@
       \field{pages}{443\bibrangedash 463}
       \range{pages}{21}
       \verb{doi}
-      \verb doi.org/10.1093/llc/fqn023
+      \verb 10.1093/llc/fqn023
       \endverb
       \keyw{seclit}
     \endentry
@@ -4907,7 +5057,7 @@
       \field{sortinit}{ध्}
       \field{sortinithash}{e76b2882086ec6e8c4bc6338317a8633}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Dhyānabindu Upaniṣad}
       \field{title}{Dhyānabindopaniṣad}
@@ -4952,9 +5102,6 @@
       \field{langid}{sanskrit}
       \field{title}{Nath Yogis and their ‘Amazing Apparel’ in Early Material and Textual Sources}
       \field{year}{2021}
-      \verb{doi}
-      \verb 10.1093/oso/9780190123963.003.0004
-      \endverb
       \keyw{seclit}
     \endentry
     \entry{nadicakra}{misc}{}{}
@@ -5053,220 +5200,6 @@
       \field{year}{2015}
       \keyw{primary}
     \endentry
-    \entry{newcataloguscatalogorum10}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod}}}%
-        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
-           family={Narang},
-           familyi={N\bibinitperiod},
-           given={S.\bibnamedelimi P.},
-           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
-           family={Bhattacharya},
-           familyi={B\bibinitperiod},
-           given={D.\bibnamedelimi C.},
-           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chennai}%
-      }
-      \list{publisher}{1}{%
-        {Madras University}%
-      }
-      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{1}
-      \field{sortinit}{ने}
-      \field{sortinithash}{992066a280b0705457025e38f77510ed}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 10}
-      \field{year}{2007}
-      \true{nocite}
-      \keyw{catalogues}
-    \endentry
-    \entry{newcataloguscatalogorum15}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod}}}%
-        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
-           family={Narang},
-           familyi={N\bibinitperiod},
-           given={S.\bibnamedelimi P.},
-           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
-           family={Bhattacharya},
-           familyi={B\bibinitperiod},
-           given={D.\bibnamedelimi C.},
-           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chennai}%
-      }
-      \list{publisher}{1}{%
-        {Madras University}%
-      }
-      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{2}
-      \field{sortinit}{ने}
-      \field{sortinithash}{992066a280b0705457025e38f77510ed}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 15}
-      \field{year}{2007}
-      \true{nocite}
-      \keyw{catalogues}
-    \endentry
-    \entry{newcataloguscatalogorum22}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod}}}%
-        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
-           family={Narang},
-           familyi={N\bibinitperiod},
-           given={S.\bibnamedelimi P.},
-           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
-           family={Bhattacharya},
-           familyi={B\bibinitperiod},
-           given={D.\bibnamedelimi C.},
-           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chennai}%
-      }
-      \list{publisher}{1}{%
-        {Madras University}%
-      }
-      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{3}
-      \field{sortinit}{ने}
-      \field{sortinithash}{992066a280b0705457025e38f77510ed}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 22}
-      \field{year}{2007}
-      \true{nocite}
-      \keyw{catalogues}
-    \endentry
-    \entry{newcataloguscatalogorum8}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod}}}%
-        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
-           family={Narang},
-           familyi={N\bibinitperiod},
-           given={S.\bibnamedelimi P.},
-           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
-           family={Bhattacharya},
-           familyi={B\bibinitperiod},
-           given={D.\bibnamedelimi C.},
-           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chennai}%
-      }
-      \list{publisher}{1}{%
-        {Madras University}%
-      }
-      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{4}
-      \field{sortinit}{ने}
-      \field{sortinithash}{992066a280b0705457025e38f77510ed}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 8}
-      \field{year}{2007}
-      \keyw{catalogues}
-    \endentry
-    \entry{newcataloguscatalogorum9}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod}}}%
-        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
-           family={Narang},
-           familyi={N\bibinitperiod},
-           given={S.\bibnamedelimi P.},
-           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
-           family={Bhattacharya},
-           familyi={B\bibinitperiod},
-           given={D.\bibnamedelimi C.},
-           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chennai}%
-      }
-      \list{publisher}{1}{%
-        {Madras University}%
-      }
-      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{5}
-      \field{sortinit}{ने}
-      \field{sortinithash}{992066a280b0705457025e38f77510ed}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 9}
-      \field{year}{2007}
-      \true{nocite}
-      \keyw{catalogues}
-    \endentry
     \entry{bäumernetra}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=8a0f72bf65d3329b3c2773ff0374bae2}{%
@@ -5329,11 +5262,11 @@
     \endentry
     \entry{jayasi1998}{book}{}{}
       \name{author}{1}{}{%
-        {{hash=6335450a54650165bc66f7c388ae4944}{%
-           family={Muhammad\bibnamedelima Jāyasī},
-           familyi={M\bibinitperiod\bibinitdelim J\bibinitperiod},
-           given={Mālik},
-           giveni={M\bibinitperiod}}}%
+        {{hash=76755ff2733bc9af27baa234c8f9515f}{%
+           family={Jāyasī},
+           familyi={J\bibinitperiod},
+           given={Mālik\bibnamedelima Muhammad},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
       }
       \name{editor}{1}{}{%
         {{hash=bbbe22dc06ecb980ab4af9ab10899e8f}{%
@@ -5348,14 +5281,14 @@
       \list{publisher}{1}{%
         {Sahitya Sadan}%
       }
-      \strng{namehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{fullhash}{6335450a54650165bc66f7c388ae4944}
-      \strng{fullhashraw}{6335450a54650165bc66f7c388ae4944}
-      \strng{bibnamehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authorbibnamehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authornamehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authorfullhash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authorfullhashraw}{6335450a54650165bc66f7c388ae4944}
+      \strng{namehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{fullhash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{fullhashraw}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{bibnamehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authorbibnamehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authornamehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authorfullhash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authorfullhashraw}{76755ff2733bc9af27baa234c8f9515f}
       \strng{editorbibnamehash}{bbbe22dc06ecb980ab4af9ab10899e8f}
       \strng{editornamehash}{bbbe22dc06ecb980ab4af9ab10899e8f}
       \strng{editorfullhash}{bbbe22dc06ecb980ab4af9ab10899e8f}
@@ -5389,7 +5322,7 @@
       \strng{editornamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
       \strng{editorfullhash}{10f29d8b6d6fc551f7bbe6f907ce168b}
       \strng{editorfullhashraw}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \field{extraname}{3}
+      \field{extraname}{2}
       \field{sortinit}{प}
       \field{sortinithash}{33579bd1617abe90e0b32fda1684d85f}
       \field{labelnamesource}{editor}
@@ -5476,13 +5409,13 @@
     \endentry
     \entry{patanjalabhasyavartika}{misc}{}{}
       \list{publisher}{1}{%
-        {Meḍikalhālnāmake yantrālaye saṃmudrā prakāśitam}%
+        {Meḍikalhālnāmake yantrālaye saṃmudrya prakāśitam}%
       }
       \field{sortinit}{पा}
       \field{sortinithash}{fe6e75f0cdb99bde106815eda7c2b965}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{subtitle}{Yogavārtikam Mahāmahopāyādhyāyaśrīvijñānabhikṣuviracitaṃ Yogabhāṣyavyākhyārūpaṃ Kāśīstharājakīapradhānapāṭhaśālāyāṃ sāṅkhyayogādhāpakena tātyāśāstryaparanāmnā paṭavardhanopanāmakena rāmakṛṣṇaśāstriṇā jyautiṣaśāstrādhyāpakena keśavaśāstriṇā ca pariṣkṛtya saṃśodhitaṃ tayor saṃmatyā ca Śrīmatā ḍākṛralājarasākhyasāhibena}
+      \field{subtitle}{Yogavārtikam Mahāmahopādhyāyaśrīvijñānabhikṣuviracitaṃ Yogabhāṣyavyākhyārūpaṃ Kāśīstharājakīyapradhānapāṭhaśālāyāṃ sāṅkhyayogādhyāpakena tātyāśāstryaparanāmnā paṭavardhanopanāmakena rāmakṛṣṇaśāstriṇā jyautiṣaśāstrādhyāpakena keśavaśāstriṇā ca pariṣkṛtya saṃśodhitaṃ tayoḥ saṃmatyā ca Śrīmatā ḍākṛralājarasākhyasāhibena}
       \field{title}{Pātañjalabhāṣyavārttika}
       \field{year}{1884}
       \keyw{primary}
@@ -5935,7 +5868,7 @@
       \field{sortinithash}{baf56cfed3f918f43bd3de5a15d225a6}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Vol. 1-5}
+      \field{howpublished}{Vol. 1--5}
       \field{langid}{sanskrit}
       \field{note}{New Delhi}
       \field{subtitle}{Bhāgavata Purāṇa}
@@ -6029,7 +5962,7 @@
       \field{howpublished}{Collection Indologie - 146, Haṭha Yoga Series - 1}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{The Yoga of the Matsyendrasaṃhitā - A Critical Edition and Annotated Translation of Chapters 1-13 and 55}
+      \field{subtitle}{The Yoga of the Matsyendrasaṃhitā - A Critical Edition and Annotated Translation of Chapters 1--13 and 55}
       \field{title}{Matsyendrasaṃhitā}
       \field{year}{2021}
       \keyw{primary}
@@ -6067,6 +6000,72 @@
       \field{year}{2009}
       \keyw{primary}
     \endentry
+    \entry{mahabharata}{misc}{}{}
+      \name{editor}{2}{}{%
+        {{hash=2063524ff30ba2fc82b63f998525ea89}{%
+           family={Sukthankar},
+           familyi={S\bibinitperiod},
+           given={V.S.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=8a6fa3c89fb46b3f812a5907d065f8af}{%
+           family={Belvalkar},
+           familyi={B\bibinitperiod},
+           given={S.\bibnamedelimi K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Bhandarkar Oriental Research Institute}%
+      }
+      \strng{namehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{fullhash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{fullhashraw}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{bibnamehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editorbibnamehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editornamehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editorfullhash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editorfullhashraw}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \field{sortinit}{म}
+      \field{sortinithash}{7c83905cc0d332fb708f64f13b3b48d9}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Poona}
+      \field{subtitle}{The Mahābhārata: For the first time Critically Edited, 19 Volumes}
+      \field{title}{Mahābhārata}
+      \field{year}{1969}
+      \keyw{primary}
+    \endentry
+    \entry{mahasubhasita}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=08209cd165f0c55744cb2e1ed8974767}{%
+           family={Sternbach},
+           familyi={S\bibinitperiod},
+           given={Ludwik},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Vishveshvaranand Vedic Research Institute}%
+      }
+      \strng{namehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{fullhash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{fullhashraw}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{bibnamehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editorbibnamehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editornamehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editorfullhash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editorfullhashraw}{08209cd165f0c55744cb2e1ed8974767}
+      \field{sortinit}{म}
+      \field{sortinithash}{7c83905cc0d332fb708f64f13b3b48d9}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Vishveshvaranand Indological Series, Vol. 64}
+      \field{langid}{sanskrit}
+      \field{note}{Hoshiarpur}
+      \field{subtitle}{Mahā-subhāṣita-saṃgraha: Being an Extensive Collection of Wise Sayings in Sanskrit. Vol. I}
+      \field{title}{Mahāsubhāṣitasaṃgraha}
+      \field{year}{1974}
+      \keyw{primary}
+    \endentry
     \entry{nepal2}{misc}{}{}
       \field{sortinit}{मा}
       \field{sortinithash}{8a91b527f91759d7ef92a9df30b3a6dd}
@@ -6087,7 +6086,7 @@
            giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
-        {Vol. II. Baroda Oriental Institute. Bombay Vaibhav Press}%
+        {Oriental Institute}%
       }
       \strng{namehash}{c42e8453871c5fc297363a9eb5478893}
       \strng{fullhash}{c42e8453871c5fc297363a9eb5478893}
@@ -6103,8 +6102,8 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{Gaekwad's Oriental Series, No. LXXXIV}
       \field{langid}{sanskrit}
-      \field{note}{Mumbai}
-      \field{subtitle}{Mānasollāsa of King Someśvara}
+      \field{note}{Baroda}
+      \field{subtitle}{Mānasollāsa of King Someśvara (Vol. II)}
       \field{title}{Mānasollāsa}
       \field{year}{1939}
       \keyw{primary}
@@ -6196,7 +6195,7 @@
       \field{howpublished}{Collection Indologie - 97}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{The Yoga of the Mālinīvijayottaratantra, Chapters 1-4, 7, 11-17: Critical Edition, Translation and Notes}
+      \field{subtitle}{The Yoga of the Mālinīvijayottaratantra, Chapters 1--4, 7, 11--17: Critical Edition, Translation and Notes}
       \field{title}{Mālinīvijayottaratantra}
       \field{year}{2004}
       \keyw{primary}
@@ -6229,6 +6228,53 @@
       \field{title}{Mālinīvijayottaratantra}
       \field{year}{1922}
       \keyw{primary}
+    \endentry
+    \entry{ernst2013}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=550734ea53114ec137f67b34812f6c91}{%
+           family={Ernst},
+           familyi={E\bibinitperiod},
+           given={Carl\bibnamedelima W.},
+           giveni={C\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=9c127ea597caa12d9c19f6db12e958d8}{%
+           family={Diamond},
+           familyi={D\bibinitperiod},
+           given={Debra},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Washington, D.C.}%
+      }
+      \list{publisher}{2}{%
+        {Freer Gallery of Art}%
+        {Arthur M. Sackler Gallery, Smithsonian Institution}%
+      }
+      \strng{namehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{fullhash}{550734ea53114ec137f67b34812f6c91}
+      \strng{fullhashraw}{550734ea53114ec137f67b34812f6c91}
+      \strng{bibnamehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authorbibnamehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authornamehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authorfullhash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authorfullhashraw}{550734ea53114ec137f67b34812f6c91}
+      \strng{editorbibnamehash}{9c127ea597caa12d9c19f6db12e958d8}
+      \strng{editornamehash}{9c127ea597caa12d9c19f6db12e958d8}
+      \strng{editorfullhash}{9c127ea597caa12d9c19f6db12e958d8}
+      \strng{editorfullhashraw}{9c127ea597caa12d9c19f6db12e958d8}
+      \field{extraname}{2}
+      \field{sortinit}{मु}
+      \field{sortinithash}{193ac5cd38bd21a2e011ae834d7a8913}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Yoga: The Art of Transformation}
+      \field{langid}{sanskrit}
+      \field{title}{Muslim Interpreters of Yoga}
+      \field{year}{2013}
+      \field{pages}{59\bibrangedash 69}
+      \range{pages}{11}
+      \keyw{seclit}
     \endentry
     \entry{mrgendrahulin1980}{misc}{}{}
       \name{editor}{1}{}{%
@@ -6288,7 +6334,7 @@
       \field{howpublished}{Publications de L'institut Français D'Indologie, N° 23}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{Mṛgendrāgama (Kriyāpāda et Caryāpāda) avec le commentaire de Bhaṭṭa-Nārāyaṇa Kaṇṭha}
+      \field{subtitle}{Mṛgendrāgama (Kriyāpāda et Caryāpāda) avec le commentaire de Bhaṭṭa Nārāyaṇakaṇṭha}
       \field{title}{Mṛgendrāgama}
       \field{year}{1962}
       \keyw{primary}
@@ -6342,8 +6388,8 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{See Saṃnyāsa Upaniṣads}
-      \field{subtitle}{Maitreyopaniṣat}
-      \field{title}{Maitreyopaniṣat}
+      \field{subtitle}{Maitreyopaniṣad}
+      \field{title}{Maitreyopaniṣad}
       \field{pages}{199\bibrangedash 219}
       \range{pages}{21}
       \keyw{primary}
@@ -6374,7 +6420,7 @@
       \field{howpublished}{Anonymus Casmiriensis: Mokṣopāya. LXXV, 199. Veröffentlichungen der Indologischen Kommission. Akademie der Wissenschaften und der Literatur, Mainz}
       \field{langid}{sanskrit}
       \field{note}{Wiesbaden}
-      \field{subtitle}{Mokṣopāya. Textedition, Teil 1. Das Erste und Zweite Buch: Vairāgyaprakaraṇa, Mumukṣuvyahāraprakaraṇa.}
+      \field{subtitle}{Mokṣopāya. Textedition, Teil 1. Das Erste und Zweite Buch: Vairāgyaprakaraṇa, Mumukṣuvyavahāraprakaraṇa.}
       \field{title}{Mokṣopāya}
       \field{year}{2014}
       \true{nocite}
@@ -6679,10 +6725,20 @@
       \field{sortinit}{यो}
       \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Yogakuṇḍalinī Upaniṣad}
       \field{title}{Yogakuṇḍalinyopaniṣad}
+      \keyw{primary}
+    \endentry
+    \entry{yogacintamanilahore}{misc}{}{}
+      \field{sortinit}{यो}
+      \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Ms. No. 6922. Panjab University Library, Lahore}
+      \field{langid}{sanskrit}
+      \field{subtitle}{Yogacintāmaṇi of Śivānandasarasvatī}
+      \field{title}{Yogacintāmaṇi}
       \keyw{primary}
     \endentry
     \entry{yogacintamani}{misc}{}{}
@@ -6714,22 +6770,11 @@
       \field{title}{Yogacintāmaṇi}
       \keyw{primary}
     \endentry
-    \entry{yogacintamanilahore}{misc}{}{}
-      \field{sortinit}{यो}
-      \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{Ms. No. 6922. Panjab University Library, Lahore}
-      \field{langid}{sanskrit}
-      \field{note}{Lahore}
-      \field{subtitle}{Yogacintāmani of Śivānandasarasvatī}
-      \field{title}{Yogacintāmani}
-      \keyw{primary}
-    \endentry
     \entry{yogacudamani}{misc}{}{}
       \field{sortinit}{यो}
       \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Yogacūḍāmaṇi Upaniṣad}
       \field{title}{Yogacūḍāmaṇyupaniṣad}
@@ -6801,7 +6846,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Varanasi}
-      \field{subtitle}{Śrīmacchaṅkarābhagavatpādaviracitā Yogatārāvalī}
+      \field{subtitle}{Śrīmacchaṅkarabhagavatpādaviracitā Yogatārāvalī}
       \field{title}{Yogatārāvalī}
       \field{year}{1987}
       \keyw{primary}
@@ -6896,7 +6941,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Bombay}
-      \field{subtitle}{The Yogavāsiṣṭha of Vālmīki with the commentary Vāsiṣṭhamahārāmayanatātparyaprakāśa}
+      \field{subtitle}{The Yogavāsiṣṭha of Vālmīki with the commentary Vāsiṣṭhamahārāmāyaṇatātparyaprakāśa}
       \field{title}{Yogavāsiṣṭha}
       \field{year}{1918}
       \keyw{primary}
@@ -6905,7 +6950,7 @@
       \field{sortinit}{यो}
       \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Yogaśikha Upaniṣad}
       \field{title}{Yogaśikhopaniṣad}
@@ -6934,23 +6979,23 @@
     \endentry
     \entry{yogacandrika}{misc}{}{}
       \name{editor}{1}{}{%
-        {{hash=df58e386f60b9cf3f9ed1f238ac5d26e}{%
-           family={Vimala},
-           familyi={V\bibinitperiod},
-           given={Karnatak},
-           giveni={K\bibinitperiod}}}%
+        {{hash=a35eb9f5ec1a91440554ed1f0f9d6fca}{%
+           family={Karnatak},
+           familyi={K\bibinitperiod},
+           given={Vimala},
+           giveni={V\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
         {Chowkhamba Sanskrit Series Office}%
       }
-      \strng{namehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{fullhash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{fullhashraw}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{bibnamehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editorbibnamehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editornamehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editorfullhash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editorfullhashraw}{df58e386f60b9cf3f9ed1f238ac5d26e}
+      \strng{namehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{bibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorbibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editornamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
       \field{sortinit}{यो}
       \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
       \field{labelnamesource}{editor}
@@ -7066,7 +7111,7 @@
     \endentry
     \entry{ratirahasya}{misc}{}{}
       \list{publisher}{1}{%
-        {Laṃvapurīya - "mumbai saṃskṛta" mudraṇayantrālaye mudritaṃ}%
+        {Laṃvapurīya - ``mumbai saṃskṛta'' mudraṇayantrālaye mudritaṃ}%
       }
       \field{sortinit}{र}
       \field{sortinithash}{70f2a718a44f48546fb56a3ab8866346}
@@ -7185,6 +7230,37 @@
       \true{nocite}
       \keyw{primary}
     \endentry
+    \entry{ramayana}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=f6e462549dbb09a844f515e9199f0c29}{%
+           family={Bhatt},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi H.},
+           giveni={G\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oriental Institute Vadodara}%
+      }
+      \strng{namehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{fullhash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{fullhashraw}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{bibnamehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editorbibnamehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editornamehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editorfullhash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editorfullhashraw}{f6e462549dbb09a844f515e9199f0c29}
+      \field{extraname}{2}
+      \field{sortinit}{रा}
+      \field{sortinithash}{d376b571c49e5569dbb8247ad95c67b6}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Baroda}
+      \field{subtitle}{The Vālmīki - Rāmāyaṇa: Critical Edition}
+      \field{title}{Rāmāyaṇa}
+      \field{year}{2001}
+      \keyw{primary}
+    \endentry
     \entry{kropf2005}{thesis}{}{}
       \name{author}{1}{}{%
         {{hash=da293ca972010e7e4af5f2fc832fb319}{%
@@ -7210,7 +7286,6 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://fid4sa-repository.ub.uni-heidelberg.de/24/2/Text_Kropf.pdf}}
       \field{langid}{sanskrit}
-      \field{note}{Dissertation}
       \field{title}{Rituelle Traditionen der Planetengottheiten (Navagraha) im Kathmandutal. Strukturen – Praktiken – Weltbilder}
       \field{type}{phdthesis}
       \field{year}{2005}
@@ -7241,8 +7316,8 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Calcutta}
-      \field{subtitle}{Rudrayamalam: uttara-tantram}
-      \field{title}{Rudrayamalam uttaratantram}
+      \field{subtitle}{Rudrayāmalam: uttara-tantram}
+      \field{title}{Rudrayāmalam uttaratantram}
       \field{year}{1937}
       \keyw{primary}
     \endentry
@@ -7305,7 +7380,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{title}{Report on the Search for Sanskrit Manuscripts (1901-1902 to 1905-1906)}
+      \field{title}{Report on the Search for Sanskrit Manuscripts (1901--1902 to 1905--1906)}
       \field{year}{1905}
       \verb{urlraw}
       \verb http://gretil.sub.uni-goettingen.de/gretil_elib/SHP905__ShastriHP_Report_on_the_Search_for_Sanskrit_Mss_1901-2_1905-6.pdf
@@ -7571,7 +7646,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{title}{Lal Chand Research Indological Research Center Manuscript Catalog - DAV College Chandigarh}
+      \field{title}{Lal Chand Indological Research Center Manuscript Catalog - DAV College Chandigarh}
       \field{year}{2017}
       \keyw{catalogues}
     \endentry
@@ -7629,23 +7704,23 @@
            familyi={S\bibinitperiod},
            given={R.\bibnamedelimi K.},
            giveni={R\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
-        {{hash=33c6d225fcb42077050790ad13c8c497}{%
-           family={K.},
-           familyi={K\bibinitperiod},
-           given={Bodhe\bibnamedelima E.},
-           giveni={B\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=f32128fa7a622d7c18d0baa9083019c2}{%
+           family={Bodhe},
+           familyi={B\bibinitperiod},
+           given={R.\bibnamedelimi K.},
+           giveni={R\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
         {Kaivalyadhāma Śrīmanmādhav Yogamandir Samiti}%
       }
-      \strng{namehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{fullhash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{fullhashraw}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{bibnamehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editorbibnamehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editornamehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editorfullhash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editorfullhashraw}{49ea1aee4766ffb0a7ade1cf84af0af5}
+      \strng{namehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{fullhash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{fullhashraw}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{bibnamehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editorbibnamehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editornamehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editorfullhash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editorfullhashraw}{291bfd2d21c06114a35c5ed1bb43f9f0}
       \field{sortinit}{व}
       \field{sortinithash}{b940a79007bf0103aebd049d2c8506ea}
       \field{labelnamesource}{editor}
@@ -7655,34 +7730,6 @@
       \field{subtitle}{Vasiṣṭhasaṃhitā (revised edition)}
       \field{title}{Vasiṣṭhasaṃhitā}
       \field{year}{2005}
-      \keyw{primary}
-    \endentry
-    \entry{vivekadarpana}{misc}{}{}
-      \name{editor}{1}{}{%
-        {{hash=f1580ce050c4f5dde82cc1bb9393e208}{%
-           family={Kulkarṇī},
-           familyi={K\bibinitperiod},
-           given={P.\bibnamedelimi V.\bibnamedelimi D.},
-           giveni={P\bibinitperiod\bibinitdelim V\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
-      }
-      \strng{namehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{fullhash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{fullhashraw}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{bibnamehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editorbibnamehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editornamehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editorfullhash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editorfullhashraw}{f1580ce050c4f5dde82cc1bb9393e208}
-      \field{sortinit}{वि}
-      \field{sortinithash}{5c7def8ec3636c76c7ab0302c3a8439b}
-      \field{labelnamesource}{editor}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{Marathi Journal, Osmania University, Vol. VI, pp. 15--26 and 85--127}
-      \field{langid}{sanskrit}
-      \field{note}{Hyderabad}
-      \field{subtitle}{Nāthaparaṃparātīla gadya granth ‘Vivekadarpaṇa’ (Gorakh-Amarnātha-Saṃvāda)}
-      \field{title}{Vivekadarpaṇa}
-      \field{year}{1971}
       \keyw{primary}
     \endentry
     \entry{vivekamartandaolda}{misc}{}{}
@@ -7784,7 +7831,7 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.theluminescent.org/2020/08/visual-evidence-for-royal-yogins.html}}
       \field{langid}{sanskrit}
-      \field{note}{\url{https://web.archive.org/web/20240514091726/https://www.theluminescent.org/2020/08/visual-evidence-for-royal-yogins.html}; saved on archive.org on 22 July 2024}
+      \field{note}{\url{https://web.archive.org/web/20240514091726/https://www.theluminescent.org/2020/08/visual-evidence-for-royal-yogins.html}; saved on archive.org on 14 May 2024}
       \field{title}{Visual Evidence for Royal Yogins}
       \field{year}{2020}
       \keyw{onlinesource}
@@ -7868,7 +7915,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{note}{Masterthesis. Betreuerin: Mag. Dr. Marion Rastelli (IKGA, ÖAW; ISTB, Universität Wien). Die Nummerierung der Verse in der Übersetzung wurde im vorliegenden Dokument weggelassen. Accessed 30 December 2025}
+      \field{note}{Accessed 30 December 2025}
       \field{title}{Vom Feueraltar zum Yoga. Kohärenz und Konzept der Kaṭha-Upaniṣad}
       \field{type}{mathesis}
       \field{year}{2018}
@@ -7892,11 +7939,11 @@
            familyi={E\bibinitperiod},
            given={Robert},
            giveni={R\bibinitperiod}}}%
-        {{hash=4c54e7daefd18b53030cb6764bcf1736}{%
-           family={Nageswara},
-           familyi={N\bibinitperiod},
-           given={Rao},
-           giveni={R\bibinitperiod}}}%
+        {{hash=26ea004d1e69693633b7d59a6fdc17a3}{%
+           family={Rao},
+           familyi={R\bibinitperiod},
+           given={Nageswara},
+           giveni={N\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Headington}%
@@ -7904,14 +7951,14 @@
       \list{publisher}{1}{%
         {Pergamon Journals Ltd}%
       }
-      \strng{namehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{fullhash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{fullhashraw}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{bibnamehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authorbibnamehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authornamehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authorfullhash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authorfullhashraw}{3455adb0970a9458c6f2a75204c73eab}
+      \strng{namehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{fullhash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{fullhashraw}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{bibnamehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authorbibnamehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authornamehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authorfullhash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authorfullhashraw}{0fb8ef66ae6458fcc75dc9be8f05ac12}
       \field{sortinit}{वो}
       \field{sortinithash}{b97c618156711b3b5f206a4b223403d3}
       \field{labelnamesource}{author}
@@ -7928,33 +7975,33 @@
     \endentry
     \entry{shabdakalpadruma}{misc}{}{}
       \name{editor}{3}{}{%
-        {{hash=3b5354ecac0743b4c3b69dc3a52e6081}{%
-           family={Radhakanta},
-           familyi={R\bibinitperiod},
-           given={Deva},
-           giveni={D\bibinitperiod}}}%
-        {{hash=3d2ae28ccd5fbd87c672b03c27b9d91c}{%
-           family={Varadaprasada},
+        {{hash=7424db5bace1e36b10b7aad0d177b7b1}{%
+           family={Deva},
+           familyi={D\bibinitperiod},
+           given={Radhakanta},
+           giveni={R\bibinitperiod}}}%
+        {{hash=58f25f12315219ac4c7bd0be7e7a0d47}{%
+           family={Vasu},
            familyi={V\bibinitperiod},
-           given={Vasu},
+           given={Varadaprasada},
            giveni={V\bibinitperiod}}}%
-        {{hash=dbe32274e5bdffd12cebe6f908184171}{%
-           family={Haricana},
-           familyi={H\bibinitperiod},
-           given={Vasu},
-           giveni={V\bibinitperiod}}}%
+        {{hash=48fec070ee674c04b32d099944d6b937}{%
+           family={Vasu},
+           familyi={V\bibinitperiod},
+           given={Haricarana},
+           giveni={H\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
         {Varanasi Caukhamba Samskrita Sirija Aphisa}%
       }
-      \strng{namehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{fullhash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{fullhashraw}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{bibnamehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editorbibnamehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editornamehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editorfullhash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editorfullhashraw}{d8aa3cb713c49b7fcc068195bd602372}
+      \strng{namehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{fullhash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{fullhashraw}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{bibnamehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editorbibnamehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editornamehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editorfullhash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editorfullhashraw}{1c21de0cdfc8b388cf4bf8475a5061cb}
       \field{sortinit}{श}
       \field{sortinithash}{fa00d5adc3282d32265abe442d343462}
       \field{labelnamesource}{editor}
@@ -7962,7 +8009,7 @@
       \field{howpublished}{The Chowkhamba Sanskrit Series, Work No. 93.}
       \field{langid}{sanskrit}
       \field{note}{Varanasi}
-      \field{subtitle}{Śabdakalpadruma (Vol 5.)}
+      \field{subtitle}{Śabdakalpadruma (Vol. 5.)}
       \field{title}{Śabdakalpadruma}
       \field{year}{1967}
       \keyw{primary}
@@ -8032,7 +8079,7 @@
       \field{howpublished}{Bombay Sanskrit Series, No. XXXVII, Vol. I}
       \field{langid}{sanskrit}
       \field{note}{Bombay}
-      \field{subtitle}{The Paddhati of Śārngadhara: A Sanskrit Anthology}
+      \field{subtitle}{The Paddhati of Śārṅgadhara: A Sanskrit Anthology}
       \field{title}{Śārṅgadharapaddhati}
       \field{year}{1888}
       \verb{urlraw}
@@ -8041,6 +8088,68 @@
       \verb{url}
       \verb https://archive.org/details/in.ernet.dli.2015.283591
       \endverb
+      \keyw{primary}
+    \endentry
+    \entry{sivatattvaratnakara1964}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=62d54a471f8b4428bf6c823c7ee87980}{%
+           family={Sastry},
+           familyi={S\bibinitperiod},
+           given={Vidwan\bibnamedelimb S.\bibnamedelimi Narayanaswamy},
+           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oriental Research Institute, University of Mysore}%
+      }
+      \strng{namehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{fullhash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{fullhashraw}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{bibnamehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editorbibnamehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editornamehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editorfullhash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editorfullhashraw}{62d54a471f8b4428bf6c823c7ee87980}
+      \field{sortinit}{शि}
+      \field{sortinithash}{2eab4d1f867cb87095e5e04bb431ae5f}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Mysore}
+      \field{subtitle}{Śivatattva Ratnākara of Basavarāja of Keḷadi. Vol. 1}
+      \field{title}{Śivatattvaratnākara (Vol. 1)}
+      \field{year}{1964}
+      \true{nocite}
+      \keyw{primary}
+    \endentry
+    \entry{sivatattvaratnakara1969}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=3532f7dfed527e1f25a1ff1f020cc080}{%
+           family={Shastry},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi Rama},
+           giveni={R\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oriental Research Institute, University of Mysore}%
+      }
+      \strng{namehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{fullhash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{fullhashraw}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{bibnamehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editorbibnamehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editornamehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editorfullhash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editorfullhashraw}{3532f7dfed527e1f25a1ff1f020cc080}
+      \field{sortinit}{शि}
+      \field{sortinithash}{2eab4d1f867cb87095e5e04bb431ae5f}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Mysore}
+      \field{subtitle}{Śivatattva Ratnākara of Basavarāja of Keḷadi. Vol. 2}
+      \field{title}{Śivatattvaratnākara (Vol. 2)}
+      \field{year}{1969}
+      \true{nocite}
       \keyw{primary}
     \endentry
     \entry{shivapura}{misc}{}{}
@@ -8065,36 +8174,6 @@
       \field{langid}{sanskrit}
       \field{subtitle}{A Lamp on Śivayoga: The Union of Yoga, Ritual, and Devotion in the Śivayogapradīpikā}
       \field{title}{Śivayogapradīpikā}
-      \keyw{primary}
-    \endentry
-    \entry{sivayogasaramu1927}{misc}{}{}
-      \name{author}{1}{}{%
-        {{hash=faad16413acdd5e68f80809538bb62a9}{%
-           family={Gaṇapatideva},
-           familyi={G\bibinitperiod},
-           given={Kŏlani},
-           giveni={K\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Jangamwadi Maṭh}%
-      }
-      \strng{namehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{fullhash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{fullhashraw}{faad16413acdd5e68f80809538bb62a9}
-      \strng{bibnamehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authorbibnamehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authornamehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authorfullhash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authorfullhashraw}{faad16413acdd5e68f80809538bb62a9}
-      \field{sortinit}{शि}
-      \field{sortinithash}{2eab4d1f867cb87095e5e04bb431ae5f}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{note}{Varanasi}
-      \field{subtitle}{Śivayogasāramu (uttarabhāgamu, caturthāśvāsamu)}
-      \field{title}{Śivayogasāramu}
-      \field{year}{1927}
       \keyw{primary}
     \endentry
     \entry{mallinson2007}{misc}{}{}
@@ -8206,8 +8285,8 @@
       \field{title}{Śaiva Exegesis of Kashmir}
       \field{volume}{Collection Indologie - 106}
       \field{year}{2007}
-      \field{pages}{231--442 and (bibliography) pp. 551\bibrangedash 582}
-      \range{pages}{-1}
+      \field{pages}{231\bibrangedash 442\bibrangessep 551\bibrangedash 582}
+      \range{pages}{244}
       \keyw{seclit}
     \endentry
     \entry{saivaratnakara1992}{misc}{}{}
@@ -8290,7 +8369,7 @@
       \field{sortinithash}{3e77565692bddafeb47942f523f33743}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{note}{see The Serpent Power}
+      \field{note}{See The Serpent Power}
       \field{subtitle}{Ṣaṭcakranirūpaṇa}
       \field{title}{Ṣaṭcakranirūpaṇa}
       \keyw{primary}
@@ -8321,7 +8400,7 @@
       \field{howpublished}{Serie Orientale Roma, Vol. LXXXV}
       \field{langid}{sanskrit}
       \field{note}{Rome}
-      \field{subtitle}{The Ṣaḍaṅgayoga by Anupamarakṣita: With Raviśrījñana's Guṇabharaṇīnāmaṣaḍangayogaṭippaṇī: Text and annotated translation}
+      \field{subtitle}{The Ṣaḍaṅgayoga by Anupamarakṣita: With Raviśrījñāna's Guṇabharaṇīnāmaṣaḍaṅgayogaṭippaṇī: Text and annotated translation}
       \field{title}{Ṣaḍaṅgayoga}
       \field{year}{2000}
       \keyw{primary}
@@ -8352,7 +8431,7 @@
       \field{howpublished}{The Adyar Library Series, No. 43}
       \field{langid}{sanskrit}
       \field{note}{Chennai}
-      \field{subtitle}{Saṃgītaratnākara of Śārṅgadeva: with the Kalānidhi of Kallinātha and the Sudhākara of Siṃhabhūpāla (Vol. 2, Adhyāyas 2-4)}
+      \field{subtitle}{Saṃgītaratnākara of Śārṅgadeva: with the Kalānidhi of Kallinātha and the Sudhākara of Siṃhabhūpāla (Vol. 2, Adhyāyas 2--4)}
       \field{title}{Saṃgītaratnākara}
       \field{year}{1944}
       \keyw{primary}
@@ -8751,9 +8830,6 @@
            given={N.\bibnamedelimi R.},
            giveni={N\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
       }
-      \list{location}{1}{%
-        {Pondicherry}%
-      }
       \list{publisher}{1}{%
         {Institut Français de Pondichéry}%
       }
@@ -8765,13 +8841,14 @@
       \strng{editornamehash}{3cb46e7d958210a36a844e1555676e38}
       \strng{editorfullhash}{3cb46e7d958210a36a844e1555676e38}
       \strng{editorfullhashraw}{3cb46e7d958210a36a844e1555676e38}
-      \field{extraname}{2}
+      \field{extraname}{3}
       \field{sortinit}{सा}
       \field{sortinithash}{4ecb7b4363f0fb2a2495f3f326494d06}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
       \field{howpublished}{Collection Indologie - 61}
       \field{langid}{sanskrit}
+      \field{note}{Pondicherry}
       \field{subtitle}{Sārdhatriśatikālottara}
       \field{title}{Sārdhatriśatikālottara}
       \field{year}{1979}
@@ -8980,23 +9057,23 @@
     \endentry
     \entry{saubhagya}{online}{}{}
       \name{editor}{1}{}{%
-        {{hash=d60a5f9420373bd9e3536f9799c21818}{%
-           family={Ḥattangadi},
-           familyi={Ḥ\bibinitperiod},
-           given={Ṣunder},
-           giveni={Ṣ\bibinitperiod}}}%
+        {{hash=b56d1c34eafffecd049f9708789f206d}{%
+           family={Hattangadi},
+           familyi={H\bibinitperiod},
+           given={Sunder},
+           giveni={S\bibinitperiod}}}%
       }
       \list{organization}{1}{%
         {sanskritdocuments.org}%
       }
-      \strng{namehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{fullhash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{fullhashraw}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{bibnamehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editorbibnamehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editornamehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editorfullhash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editorfullhashraw}{d60a5f9420373bd9e3536f9799c21818}
+      \strng{namehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{fullhash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{fullhashraw}{b56d1c34eafffecd049f9708789f206d}
+      \strng{bibnamehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editorbibnamehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editornamehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editorfullhash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editorfullhashraw}{b56d1c34eafffecd049f9708789f206d}
       \field{sortinit}{सौ}
       \field{sortinithash}{42a460e17967f901303a4c0e98b72d37}
       \field{labelnamesource}{editor}
@@ -9069,7 +9146,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{series}{Zeitschrift der Deutschen Morgenländischen Gesellschaft, Vol. 160}
+      \field{series}{Abhandlungen für die Kunde des Morgenlandes, Vol. 58}
       \field{title}{Studies on the Mokṣopāya}
       \field{year}{2006}
       \keyw{seclit}
@@ -9215,7 +9292,7 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://web.archive.org/web/20240516171430/http://hyp.soas.ac.uk/}}
       \field{langid}{sanskrit}
-      \field{note}{\url{https://web.archive.org/web/20240516171430/http://hyp.soas.ac.uk/}; saved on archive.org on 4 October 2023}
+      \field{note}{\url{https://web.archive.org/web/20240516171430/http://hyp.soas.ac.uk/}; saved on archive.org on 16 May 2024}
       \field{title}{Haṭha Yoga Project}
       \keyw{onlinesource}
     \endentry
@@ -9308,7 +9385,7 @@
       \field{note}{Pondicherry}
       \field{subtitle}{Light on Haṭha: Haṭhapradīpikā - Critical Edition and annotated Translation (Printed Ed. Forthcoming)}
       \field{title}{Haṭhapradīpikā}
-      \field{year}{2024}
+      \field{year}{2027}
       \keyw{primary}
     \endentry
     \entry{hp}{misc}{}{}
@@ -9341,7 +9418,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Lonavla}
-      \field{subtitle}{Haṭhapradīpikā of Svātmarāma}
+      \field{subtitle}{Haṭhapradīpikā of Svātmārāma}
       \field{title}{Haṭhapradīpikā}
       \field{year}{1970}
       \keyw{primary}
@@ -9427,10 +9504,10 @@
            giveni={J\bibinitperiod}}}%
       }
       \name{editor}{4}{}{%
-        {{hash=ff863efd43be331a70ff164a6aba279c}{%
+        {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
            family={Goodall},
            familyi={G\bibinitperiod},
-           given={Dominik},
+           given={Dominic},
            giveni={D\bibinitperiod}}}%
         {{hash=a94ba32a633b50034383ac36d2407030}{%
            family={Hatley},
@@ -9462,10 +9539,10 @@
       \strng{authornamehash}{9d71a355381fe882ea730ea2133cbcb7}
       \strng{authorfullhash}{9d71a355381fe882ea730ea2133cbcb7}
       \strng{authorfullhashraw}{9d71a355381fe882ea730ea2133cbcb7}
-      \strng{editorbibnamehash}{852ec8015bf4a8d672a954209fd9e0f1}
-      \strng{editornamehash}{852ec8015bf4a8d672a954209fd9e0f1}
-      \strng{editorfullhash}{852ec8015bf4a8d672a954209fd9e0f1}
-      \strng{editorfullhashraw}{852ec8015bf4a8d672a954209fd9e0f1}
+      \strng{editorbibnamehash}{017f0e73d47be8f23515e962aea63fa3}
+      \strng{editornamehash}{017f0e73d47be8f23515e962aea63fa3}
+      \strng{editorfullhash}{017f0e73d47be8f23515e962aea63fa3}
+      \strng{editorfullhashraw}{017f0e73d47be8f23515e962aea63fa3}
       \field{extraname}{9}
       \field{sortinit}{ह}
       \field{sortinithash}{6d70db54cc80b0809692e51028d2c087}
@@ -9566,7 +9643,7 @@
       \field{howpublished}{Ms. No. 2244. Man Singh Pustak Prakash Library, Jodhpur}
       \field{langid}{sanskrit}
       \field{subtitle}{Haṭhasaṅketacandrikā of Sundaradeva}
-      \field{title}{Haṭhasaṃketacandrikā}
+      \field{title}{Haṭhasaṅketacandrikā}
       \keyw{primary}
     \endentry
     \entry{hathasamketacandrikachennai}{misc}{}{}
@@ -9576,7 +9653,7 @@
       \field{howpublished}{Ms. No. R3239. Government Oriental Manuscript Library, Chennai}
       \field{langid}{sanskrit}
       \field{subtitle}{Haṭhasaṅketacandrikā of Sundaradeva}
-      \field{title}{Haṭhasaṃketacandrikā}
+      \field{title}{Haṭhasaṅketacandrikā}
       \keyw{primary}
     \endentry
     \entry{hathasamketacandrikamysore}{misc}{}{}
@@ -9586,7 +9663,7 @@
       \field{howpublished}{Ms. No. B220. Oriental Research Institute, University of Mysore}
       \field{langid}{sanskrit}
       \field{subtitle}{Haṭhasaṅketacandrikā of Sundaradeva}
-      \field{title}{Haṭhasaṃketacandrikā}
+      \field{title}{Haṭhasaṅketacandrikā}
       \keyw{primary}
     \endentry
     \entry{hbp}{misc}{}{}
@@ -9641,7 +9718,7 @@
       \field{year}{2025}
       \keyw{primary}
     \endentry
-    \entry{haag2012}{inbook}{}{}
+    \entry{haag2011}{incollection}{}{}
       \name{author}{1}{}{%
         {{hash=7ebbf7e942af814b5e084ad1e30cd1c0}{%
            family={Haag},
@@ -9678,9 +9755,9 @@
       \field{sortinithash}{111b85db6f03d1e0e369fa15c1c9b933}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
+      \field{booktitle}{The Routledge Companion to Religion and Science}
       \field{chapter}{11}
       \field{langid}{sanskrit}
-      \field{series}{The Routledge Companion to Religion and Science}
       \field{title}{Hindu Cosmogony/Cosmology}
       \field{year}{2011}
       \keyw{seclit}
@@ -9817,7 +9894,7 @@
       \strng{editornamehash}{37e9d6ddbc863a85cb14f6a88d10be03}
       \strng{editorfullhash}{37e9d6ddbc863a85cb14f6a88d10be03}
       \strng{editorfullhashraw}{37e9d6ddbc863a85cb14f6a88d10be03}
-      \field{extraname}{4}
+      \field{extraname}{3}
       \field{sortinit}{हो}
       \field{sortinithash}{d9a2e30985e385c539a731be3495fe69}
       \field{labelnamesource}{author}
@@ -9833,17 +9910,6 @@
     \endentry
   \enddatalist
   \datalist[entry]{nyt/global//global/global/global}
-    \entry{nepal14}{misc}{}{}
-      \field{sortinit}{शि}
-      \field{sortinithash}{2eab4d1f867cb87095e5e04bb431ae5f}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{NGMPP Reel No. A 471-3. National Archives of Nepal, Kathmandu}
-      \field{langid}{sanskrit}
-      \field{subtitle}{(Śivaprokta) Īśvarasahasranāmastotra}
-      \field{title}{(Śivaprokta) Īśvarasahasranāmastotra}
-      \true{nocite}
-      \keyw{primary}
-    \endentry
     \entry{hathayogasamhita1921}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=1d2c4548c7137fb26da1f8b96112d23a}{%
@@ -9961,7 +10027,7 @@
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{note}{Sriranga}
+      \field{note}{Srirangam}
       \field{subtitle}{Uttara Gita With Explanation By Gaudapadacharya}
       \field{title}{Uttaragītā}
       \field{year}{1926}
@@ -10289,6 +10355,37 @@
       \field{year}{1883}
       \keyw{catalogues}
     \endentry
+    \entry{ramayana}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=f6e462549dbb09a844f515e9199f0c29}{%
+           family={Bhatt},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi H.},
+           giveni={G\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oriental Institute Vadodara}%
+      }
+      \strng{namehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{fullhash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{fullhashraw}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{bibnamehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editorbibnamehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editornamehash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editorfullhash}{f6e462549dbb09a844f515e9199f0c29}
+      \strng{editorfullhashraw}{f6e462549dbb09a844f515e9199f0c29}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Baroda}
+      \field{subtitle}{The Vālmīki - Rāmāyaṇa: Critical Edition}
+      \field{title}{Rāmāyaṇa}
+      \field{year}{2001}
+      \keyw{primary}
+    \endentry
     \entry{mrgendragama}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=3cb46e7d958210a36a844e1555676e38}{%
@@ -10308,7 +10405,7 @@
       \strng{editornamehash}{3cb46e7d958210a36a844e1555676e38}
       \strng{editorfullhash}{3cb46e7d958210a36a844e1555676e38}
       \strng{editorfullhashraw}{3cb46e7d958210a36a844e1555676e38}
-      \field{extraname}{1}
+      \field{extraname}{2}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{labelnamesource}{editor}
@@ -10316,7 +10413,7 @@
       \field{howpublished}{Publications de L'institut Français D'Indologie, N° 23}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{Mṛgendrāgama (Kriyāpāda et Caryāpāda) avec le commentaire de Bhaṭṭa-Nārāyaṇa Kaṇṭha}
+      \field{subtitle}{Mṛgendrāgama (Kriyāpāda et Caryāpāda) avec le commentaire de Bhaṭṭa Nārāyaṇakaṇṭha}
       \field{title}{Mṛgendrāgama}
       \field{year}{1962}
       \keyw{primary}
@@ -10329,9 +10426,6 @@
            given={N.\bibnamedelimi R.},
            giveni={N\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
       }
-      \list{location}{1}{%
-        {Pondicherry}%
-      }
       \list{publisher}{1}{%
         {Institut Français de Pondichéry}%
       }
@@ -10343,13 +10437,14 @@
       \strng{editornamehash}{3cb46e7d958210a36a844e1555676e38}
       \strng{editorfullhash}{3cb46e7d958210a36a844e1555676e38}
       \strng{editorfullhashraw}{3cb46e7d958210a36a844e1555676e38}
-      \field{extraname}{2}
+      \field{extraname}{3}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
       \field{howpublished}{Collection Indologie - 61}
       \field{langid}{sanskrit}
+      \field{note}{Pondicherry}
       \field{subtitle}{Sārdhatriśatikālottara}
       \field{title}{Sārdhatriśatikālottara}
       \field{year}{1979}
@@ -10479,10 +10574,10 @@
            giveni={J\bibinitperiod}}}%
       }
       \name{editor}{4}{}{%
-        {{hash=ff863efd43be331a70ff164a6aba279c}{%
+        {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
            family={Goodall},
            familyi={G\bibinitperiod},
-           given={Dominik},
+           given={Dominic},
            giveni={D\bibinitperiod}}}%
         {{hash=a94ba32a633b50034383ac36d2407030}{%
            family={Hatley},
@@ -10514,10 +10609,10 @@
       \strng{authornamehash}{9d71a355381fe882ea730ea2133cbcb7}
       \strng{authorfullhash}{9d71a355381fe882ea730ea2133cbcb7}
       \strng{authorfullhashraw}{9d71a355381fe882ea730ea2133cbcb7}
-      \strng{editorbibnamehash}{852ec8015bf4a8d672a954209fd9e0f1}
-      \strng{editornamehash}{852ec8015bf4a8d672a954209fd9e0f1}
-      \strng{editorfullhash}{852ec8015bf4a8d672a954209fd9e0f1}
-      \strng{editorfullhashraw}{852ec8015bf4a8d672a954209fd9e0f1}
+      \strng{editorbibnamehash}{017f0e73d47be8f23515e962aea63fa3}
+      \strng{editornamehash}{017f0e73d47be8f23515e962aea63fa3}
+      \strng{editorfullhash}{017f0e73d47be8f23515e962aea63fa3}
+      \strng{editorfullhashraw}{017f0e73d47be8f23515e962aea63fa3}
       \field{extraname}{3}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -11453,7 +11548,7 @@
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{edition}{3rd}
+      \field{edition}{3}
       \field{langid}{sanskrit}
       \field{title}{Introduction to Algorithms}
       \field{year}{2009}
@@ -11588,6 +11683,47 @@
       \field{year}{2004}
       \keyw{seclit}
     \endentry
+    \entry{shabdakalpadruma}{misc}{}{}
+      \name{editor}{3}{}{%
+        {{hash=7424db5bace1e36b10b7aad0d177b7b1}{%
+           family={Deva},
+           familyi={D\bibinitperiod},
+           given={Radhakanta},
+           giveni={R\bibinitperiod}}}%
+        {{hash=58f25f12315219ac4c7bd0be7e7a0d47}{%
+           family={Vasu},
+           familyi={V\bibinitperiod},
+           given={Varadaprasada},
+           giveni={V\bibinitperiod}}}%
+        {{hash=48fec070ee674c04b32d099944d6b937}{%
+           family={Vasu},
+           familyi={V\bibinitperiod},
+           given={Haricarana},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Varanasi Caukhamba Samskrita Sirija Aphisa}%
+      }
+      \strng{namehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{fullhash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{fullhashraw}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{bibnamehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editorbibnamehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editornamehash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editorfullhash}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \strng{editorfullhashraw}{1c21de0cdfc8b388cf4bf8475a5061cb}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{The Chowkhamba Sanskrit Series, Work No. 93.}
+      \field{langid}{sanskrit}
+      \field{note}{Varanasi}
+      \field{subtitle}{Śabdakalpadruma (Vol. 5.)}
+      \field{title}{Śabdakalpadruma}
+      \field{year}{1967}
+      \keyw{primary}
+    \endentry
     \entry{vasisthasamhita}{misc}{}{}
       \name{editor}{5}{}{%
         {{hash=ec3722d120f9d74cd3e93dab7f9cbf07}{%
@@ -11610,23 +11746,23 @@
            familyi={S\bibinitperiod},
            given={R.\bibnamedelimi K.},
            giveni={R\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
-        {{hash=33c6d225fcb42077050790ad13c8c497}{%
-           family={K.},
-           familyi={K\bibinitperiod},
-           given={Bodhe\bibnamedelima E.},
-           giveni={B\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=f32128fa7a622d7c18d0baa9083019c2}{%
+           family={Bodhe},
+           familyi={B\bibinitperiod},
+           given={R.\bibnamedelimi K.},
+           giveni={R\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
         {Kaivalyadhāma Śrīmanmādhav Yogamandir Samiti}%
       }
-      \strng{namehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{fullhash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{fullhashraw}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{bibnamehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editorbibnamehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editornamehash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editorfullhash}{49ea1aee4766ffb0a7ade1cf84af0af5}
-      \strng{editorfullhashraw}{49ea1aee4766ffb0a7ade1cf84af0af5}
+      \strng{namehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{fullhash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{fullhashraw}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{bibnamehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editorbibnamehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editornamehash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editorfullhash}{291bfd2d21c06114a35c5ed1bb43f9f0}
+      \strng{editorfullhashraw}{291bfd2d21c06114a35c5ed1bb43f9f0}
       \field{sortinit}{D}
       \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
       \field{labelnamesource}{editor}
@@ -11668,7 +11804,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Lonavla}
-      \field{subtitle}{Haṭhapradīpikā of Svātmarāma}
+      \field{subtitle}{Haṭhapradīpikā of Svātmārāma}
       \field{title}{Haṭhapradīpikā}
       \field{year}{1970}
       \keyw{primary}
@@ -12011,42 +12147,38 @@
     \endentry
     \entry{ernst2013}{incollection}{}{}
       \name{author}{1}{}{%
-        {{hash=114e2221e6e00031f545c99341bbd074}{%
+        {{hash=550734ea53114ec137f67b34812f6c91}{%
            family={Ernst},
            familyi={E\bibinitperiod},
-           given={Carl},
-           giveni={C\bibinitperiod}}}%
+           given={Carl\bibnamedelima W.},
+           giveni={C\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
       }
-      \name{editor}{2}{}{%
+      \name{editor}{1}{}{%
         {{hash=9c127ea597caa12d9c19f6db12e958d8}{%
            family={Diamond},
            familyi={D\bibinitperiod},
            given={Debra},
            giveni={D\bibinitperiod}}}%
-        {{hash=79c2f83d2cbd893e4ecece14b9bdf2b9}{%
-           family={Aitken},
-           familyi={A\bibinitperiod},
-           given={Molly\bibnamedelima Emma},
-           giveni={M\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Washington, D.C.}%
       }
-      \list{publisher}{1}{%
-        {Smithsonian Institution}%
+      \list{publisher}{2}{%
+        {Freer Gallery of Art}%
+        {Arthur M. Sackler Gallery, Smithsonian Institution}%
       }
-      \strng{namehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{fullhash}{114e2221e6e00031f545c99341bbd074}
-      \strng{fullhashraw}{114e2221e6e00031f545c99341bbd074}
-      \strng{bibnamehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authorbibnamehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authornamehash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authorfullhash}{114e2221e6e00031f545c99341bbd074}
-      \strng{authorfullhashraw}{114e2221e6e00031f545c99341bbd074}
-      \strng{editorbibnamehash}{47d7861797963f4c24489e199a045aea}
-      \strng{editornamehash}{47d7861797963f4c24489e199a045aea}
-      \strng{editorfullhash}{47d7861797963f4c24489e199a045aea}
-      \strng{editorfullhashraw}{47d7861797963f4c24489e199a045aea}
+      \strng{namehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{fullhash}{550734ea53114ec137f67b34812f6c91}
+      \strng{fullhashraw}{550734ea53114ec137f67b34812f6c91}
+      \strng{bibnamehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authorbibnamehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authornamehash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authorfullhash}{550734ea53114ec137f67b34812f6c91}
+      \strng{authorfullhashraw}{550734ea53114ec137f67b34812f6c91}
+      \strng{editorbibnamehash}{9c127ea597caa12d9c19f6db12e958d8}
+      \strng{editornamehash}{9c127ea597caa12d9c19f6db12e958d8}
+      \strng{editorfullhash}{9c127ea597caa12d9c19f6db12e958d8}
+      \strng{editorfullhashraw}{9c127ea597caa12d9c19f6db12e958d8}
       \field{extraname}{2}
       \field{sortinit}{E}
       \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
@@ -12054,8 +12186,7 @@
       \field{labeltitlesource}{title}
       \field{booktitle}{Yoga: The Art of Transformation}
       \field{langid}{sanskrit}
-      \field{note}{An adjunct to the Smithsonian exhibit, "Yoga: The Art of Transformation"}
-      \field{title}{Chapter iv of the Bahr al-hayat}
+      \field{title}{Muslim Interpreters of Yoga}
       \field{year}{2013}
       \field{pages}{59\bibrangedash 69}
       \range{pages}{11}
@@ -12173,36 +12304,6 @@
       \field{pages}{43\bibrangedash 117}
       \range{pages}{75}
       \keyw{seclit}
-    \endentry
-    \entry{sivayogasaramu1927}{misc}{}{}
-      \name{author}{1}{}{%
-        {{hash=faad16413acdd5e68f80809538bb62a9}{%
-           family={Gaṇapatideva},
-           familyi={G\bibinitperiod},
-           given={Kŏlani},
-           giveni={K\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Jangamwadi Maṭh}%
-      }
-      \strng{namehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{fullhash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{fullhashraw}{faad16413acdd5e68f80809538bb62a9}
-      \strng{bibnamehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authorbibnamehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authornamehash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authorfullhash}{faad16413acdd5e68f80809538bb62a9}
-      \strng{authorfullhashraw}{faad16413acdd5e68f80809538bb62a9}
-      \field{sortinit}{G}
-      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{note}{Varanasi}
-      \field{subtitle}{Śivayogasāramu (uttarabhāgamu, caturthāśvāsamu)}
-      \field{title}{Śivayogasāramu}
-      \field{year}{1927}
-      \keyw{primary}
     \endentry
     \entry{geldner1907}{book}{}{}
       \name{author}{1}{}{%
@@ -12666,7 +12767,7 @@
       \field{year}{1965}
       \keyw{seclit}
     \endentry
-    \entry{kiranatantra1998}{misc}{}{}
+    \entry{goodall1998}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
            family={Goodall},
@@ -12694,40 +12795,7 @@
       \field{howpublished}{Publications du Département d'Indologie - 86.1}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{Chapters 1--6 with the Commentary of Rāmakaṇṭha. Based on the Edition by Dominic Goodall: Bhaṭṭa Rāmakaṇṭha's Commentary on the Kiraṇatantra, Vol. I, Chapters 1--6. Critical Edition and Annotated Translation}
-      \field{title}{Kiraṇatantra}
-      \field{year}{1998}
-      \keyw{primary}
-    \endentry
-    \entry{goodall1998}{misc}{}{}
-      \name{editor}{1}{}{%
-        {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
-           family={Goodall},
-           familyi={G\bibinitperiod},
-           given={Dominic},
-           giveni={D\bibinitperiod}}}%
-      }
-      \list{publisher}{2}{%
-        {Institut Français de Pondichéry}%
-        {École française d’Extrême-Orient}%
-      }
-      \strng{namehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{fullhash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{fullhashraw}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{bibnamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editorbibnamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editornamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editorfullhash}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \strng{editorfullhashraw}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \field{extraname}{2}
-      \field{sortinit}{G}
-      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
-      \field{labelnamesource}{editor}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{Publications du Département d'Indologie - 86.1}
-      \field{langid}{sanskrit}
-      \field{note}{Pondicherry}
-      \field{subtitle}{Bhaṭṭa Rāmakaṇṭha's Commentary on the Kiraṇatantra. Vol. I: Chapters 1--6}
+      \field{subtitle}{Bhaṭṭa Rāmakaṇṭha's Commentary on the Kiraṇatantra. Vol. I: Chapters 1--6. Critical Edition and Annotated Translation}
       \field{title}{Kiraṇavṛtti}
       \field{year}{1998}
       \keyw{primary}
@@ -12751,7 +12819,7 @@
       \strng{editornamehash}{10f29d8b6d6fc551f7bbe6f907ce168b}
       \strng{editorfullhash}{10f29d8b6d6fc551f7bbe6f907ce168b}
       \strng{editorfullhashraw}{10f29d8b6d6fc551f7bbe6f907ce168b}
-      \field{extraname}{3}
+      \field{extraname}{2}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{labelnamesource}{editor}
@@ -12802,7 +12870,7 @@
       \strng{editornamehash}{37e9d6ddbc863a85cb14f6a88d10be03}
       \strng{editorfullhash}{37e9d6ddbc863a85cb14f6a88d10be03}
       \strng{editorfullhashraw}{37e9d6ddbc863a85cb14f6a88d10be03}
-      \field{extraname}{4}
+      \field{extraname}{3}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{labelnamesource}{author}
@@ -12924,10 +12992,10 @@
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Gonda Indological Studies, Band 16}
+      \field{howpublished}{Orientalia Rheno-Traiectina, Vol. 30}
       \field{langid}{sanskrit}
       \field{note}{Leiden | New York}
-      \field{subtitle}{Kubjikāmatatantra}
+      \field{subtitle}{Kubjikāmatatantra: Kulālikāmnāya Version}
       \field{title}{Kubjikāmatatantra}
       \field{year}{1988}
       \keyw{primary}
@@ -12972,6 +13040,13 @@
            given={Jean-Baptiste},
            giveni={J\bibinithyphendelim B\bibinitperiod}}}%
       }
+      \name{editor}{1}{}{%
+        {{hash=a64fd414c3ba49a34bab5179ebb832a3}{%
+           family={Roelli},
+           familyi={R\bibinitperiod},
+           given={Philipp},
+           giveni={P\bibinitperiod}}}%
+      }
       \list{location}{1}{%
         {Berlin | Boston}%
       }
@@ -12986,6 +13061,10 @@
       \strng{authornamehash}{75f9e61e9b8a7b7dc1f9d76b6384a39f}
       \strng{authorfullhash}{75f9e61e9b8a7b7dc1f9d76b6384a39f}
       \strng{authorfullhashraw}{75f9e61e9b8a7b7dc1f9d76b6384a39f}
+      \strng{editorbibnamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editornamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhashraw}{a64fd414c3ba49a34bab5179ebb832a3}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{labelnamesource}{author}
@@ -12998,7 +13077,7 @@
       \range{pages}{18}
       \keyw{seclit}
     \endentry
-    \entry{haag2012}{inbook}{}{}
+    \entry{haag2011}{incollection}{}{}
       \name{author}{1}{}{%
         {{hash=7ebbf7e942af814b5e084ad1e30cd1c0}{%
            family={Haag},
@@ -13035,9 +13114,9 @@
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
+      \field{booktitle}{The Routledge Companion to Religion and Science}
       \field{chapter}{11}
       \field{langid}{sanskrit}
-      \field{series}{The Routledge Companion to Religion and Science}
       \field{title}{Hindu Cosmogony/Cosmology}
       \field{year}{2011}
       \keyw{seclit}
@@ -13067,7 +13146,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{note}{Masterthesis. Betreuerin: Mag. Dr. Marion Rastelli (IKGA, ÖAW; ISTB, Universität Wien). Die Nummerierung der Verse in der Übersetzung wurde im vorliegenden Dokument weggelassen. Accessed 30 December 2025}
+      \field{note}{Accessed 30 December 2025}
       \field{title}{Vom Feueraltar zum Yoga. Kohärenz und Konzept der Kaṭha-Upaniṣad}
       \field{type}{mathesis}
       \field{year}{2018}
@@ -13186,7 +13265,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{series}{Zeitschrift der Deutschen Morgenländischen Gesellschaft, Vol. 160}
+      \field{series}{Abhandlungen für die Kunde des Morgenlandes, Vol. 58}
       \field{title}{Studies on the Mokṣopāya}
       \field{year}{2006}
       \keyw{seclit}
@@ -13216,7 +13295,7 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.theluminescent.org/2020/08/visual-evidence-for-royal-yogins.html}}
       \field{langid}{sanskrit}
-      \field{note}{\url{https://web.archive.org/web/20240514091726/https://www.theluminescent.org/2020/08/visual-evidence-for-royal-yogins.html}; saved on archive.org on 22 July 2024}
+      \field{note}{\url{https://web.archive.org/web/20240514091726/https://www.theluminescent.org/2020/08/visual-evidence-for-royal-yogins.html}; saved on archive.org on 14 May 2024}
       \field{title}{Visual Evidence for Royal Yogins}
       \field{year}{2020}
       \keyw{onlinesource}
@@ -13266,7 +13345,7 @@
       }
       \list{publisher}{2}{%
         {Department of Indian}%
-        {Tibetan Studies, Asien-Afrika- Institut, Universität Hamburg}%
+        {Tibetan Studies, Asien-Afrika-Institut, Universität Hamburg}%
       }
       \strng{namehash}{2f8d8c01ce09913117ffbfdfacbd8c00}
       \strng{fullhash}{2f8d8c01ce09913117ffbfdfacbd8c00}
@@ -13282,30 +13361,30 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{series}{Indian and Tibetan Studies, Vol 1.}
-      \field{title}{God, Reason, and Yoga: A Critical Edition and Translation of the Commentary Ascribed to Śaṅkara on Pātañjalayogaśāstra 1.23—28}
+      \field{title}{God, Reason, and Yoga: A Critical Edition and Translation of the Commentary Ascribed to Śaṅkara on Pātañjalayogaśāstra 1.23--28}
       \field{year}{2014}
       \keyw{seclit}
     \endentry
     \entry{saubhagya}{online}{}{}
       \name{editor}{1}{}{%
-        {{hash=d60a5f9420373bd9e3536f9799c21818}{%
-           family={Ḥattangadi},
-           familyi={Ḥ\bibinitperiod},
-           given={Ṣunder},
-           giveni={Ṣ\bibinitperiod}}}%
+        {{hash=b56d1c34eafffecd049f9708789f206d}{%
+           family={Hattangadi},
+           familyi={H\bibinitperiod},
+           given={Sunder},
+           giveni={S\bibinitperiod}}}%
       }
       \list{organization}{1}{%
         {sanskritdocuments.org}%
       }
-      \strng{namehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{fullhash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{fullhashraw}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{bibnamehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editorbibnamehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editornamehash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editorfullhash}{d60a5f9420373bd9e3536f9799c21818}
-      \strng{editorfullhashraw}{d60a5f9420373bd9e3536f9799c21818}
-      \field{sortinit}{Ḥ}
+      \strng{namehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{fullhash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{fullhashraw}{b56d1c34eafffecd049f9708789f206d}
+      \strng{bibnamehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editorbibnamehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editornamehash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editorfullhash}{b56d1c34eafffecd049f9708789f206d}
+      \strng{editorfullhashraw}{b56d1c34eafffecd049f9708789f206d}
+      \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
@@ -13359,11 +13438,11 @@
            familyi={E\bibinitperiod},
            given={Robert},
            giveni={R\bibinitperiod}}}%
-        {{hash=4c54e7daefd18b53030cb6764bcf1736}{%
-           family={Nageswara},
-           familyi={N\bibinitperiod},
-           given={Rao},
-           giveni={R\bibinitperiod}}}%
+        {{hash=26ea004d1e69693633b7d59a6fdc17a3}{%
+           family={Rao},
+           familyi={R\bibinitperiod},
+           given={Nageswara},
+           giveni={N\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Headington}%
@@ -13371,14 +13450,14 @@
       \list{publisher}{1}{%
         {Pergamon Journals Ltd}%
       }
-      \strng{namehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{fullhash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{fullhashraw}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{bibnamehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authorbibnamehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authornamehash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authorfullhash}{3455adb0970a9458c6f2a75204c73eab}
-      \strng{authorfullhashraw}{3455adb0970a9458c6f2a75204c73eab}
+      \strng{namehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{fullhash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{fullhashraw}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{bibnamehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authorbibnamehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authornamehash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authorfullhash}{0fb8ef66ae6458fcc75dc9be8f05ac12}
+      \strng{authorfullhashraw}{0fb8ef66ae6458fcc75dc9be8f05ac12}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{labelnamesource}{author}
@@ -13454,13 +13533,11 @@
            giveni={J\bibinithyphendelim B\bibinitperiod}}}%
       }
       \name{editor}{1}{}{%
-        {{hash=94b25303e4f4a2b64e4b7f1fdc020abc}{%
-           family={Zundert},
-           familyi={Z\bibinitperiod},
-           given={Joris},
-           giveni={J\bibinitperiod},
-           prefix={van},
-           prefixi={v\bibinitperiod}}}%
+        {{hash=a64fd414c3ba49a34bab5179ebb832a3}{%
+           family={Roelli},
+           familyi={R\bibinitperiod},
+           given={Philipp},
+           giveni={P\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Berlin | Boston}%
@@ -13476,10 +13553,10 @@
       \strng{authornamehash}{f2ba69edf752018296b73cc1a24b7138}
       \strng{authorfullhash}{f2ba69edf752018296b73cc1a24b7138}
       \strng{authorfullhashraw}{f2ba69edf752018296b73cc1a24b7138}
-      \strng{editorbibnamehash}{94b25303e4f4a2b64e4b7f1fdc020abc}
-      \strng{editornamehash}{94b25303e4f4a2b64e4b7f1fdc020abc}
-      \strng{editorfullhash}{94b25303e4f4a2b64e4b7f1fdc020abc}
-      \strng{editorfullhashraw}{94b25303e4f4a2b64e4b7f1fdc020abc}
+      \strng{editorbibnamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editornamehash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhash}{a64fd414c3ba49a34bab5179ebb832a3}
+      \strng{editorfullhashraw}{a64fd414c3ba49a34bab5179ebb832a3}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{labelnamesource}{author}
@@ -13511,7 +13588,7 @@
         {Rom}%
       }
       \list{publisher}{1}{%
-        {di Bretschneider}%
+        {L'Erma di Bretschneider}%
       }
       \strng{namehash}{9b5abc14389fd7b51d03707d4c84dd88}
       \strng{fullhash}{9b5abc14389fd7b51d03707d4c84dd88}
@@ -13750,6 +13827,17 @@
       \field{year}{2014}
       \keyw{primary}
     \endentry
+    \entry{nepal14}{misc}{}{}
+      \field{sortinit}{Ī}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{NGMPP Reel No. A 471-3. National Archives of Nepal, Kathmandu}
+      \field{langid}{sanskrit}
+      \field{subtitle}{(Śivaprokta) Īśvarasahasranāmastotra}
+      \field{title}{(Śivaprokta) Īśvarasahasranāmastotra}
+      \true{nocite}
+      \keyw{primary}
+    \endentry
     \entry{yogapowers2017}{book}{}{}
       \name{editor}{1}{}{%
         {{hash=e0cc4315f8007b99d8c25c856b97bb6d}{%
@@ -13781,6 +13869,49 @@
       \field{title}{Yoga Powers: Extraordinary Capacities Attained Through Meditation and Concentration}
       \field{year}{2012}
       \keyw{seclit}
+    \endentry
+    \entry{jayasi1998}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=76755ff2733bc9af27baa234c8f9515f}{%
+           family={Jāyasī},
+           familyi={J\bibinitperiod},
+           given={Mālik\bibnamedelima Muhammad},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=bbbe22dc06ecb980ab4af9ab10899e8f}{%
+           family={Agrawal},
+           familyi={A\bibinitperiod},
+           given={V.\bibnamedelimi S.},
+           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chirgaon}%
+      }
+      \list{publisher}{1}{%
+        {Sahitya Sadan}%
+      }
+      \strng{namehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{fullhash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{fullhashraw}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{bibnamehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authorbibnamehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authornamehash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authorfullhash}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{authorfullhashraw}{76755ff2733bc9af27baa234c8f9515f}
+      \strng{editorbibnamehash}{bbbe22dc06ecb980ab4af9ab10899e8f}
+      \strng{editornamehash}{bbbe22dc06ecb980ab4af9ab10899e8f}
+      \strng{editorfullhash}{bbbe22dc06ecb980ab4af9ab10899e8f}
+      \strng{editorfullhashraw}{bbbe22dc06ecb980ab4af9ab10899e8f}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{Padmāvat: Mālik Muhammad Jāyasī Kṛt Mahākāvya}
+      \field{year}{1998}
+      \true{nocite}
+      \keyw{primary}
     \endentry
     \entry{siddharoma}{misc}{}{}
       \name{editor}{1}{}{%
@@ -13951,6 +14082,37 @@
       \range{pages}{29}
       \keyw{seclit}
     \endentry
+    \entry{yogacandrika}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=a35eb9f5ec1a91440554ed1f0f9d6fca}{%
+           family={Karnatak},
+           familyi={K\bibinitperiod},
+           given={Vimala},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Chowkhamba Sanskrit Series Office}%
+      }
+      \strng{namehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{bibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorbibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editornamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Chowkhambā Sanskrit Series, No. 108}
+      \field{langid}{sanskrit}
+      \field{note}{Varanasi}
+      \field{subtitle}{Yogasiddhāntacandrikā of Nārāyaṇatīrtha (A Critical Edition)}
+      \field{title}{Yogasiddhāntacandrikā}
+      \field{year}{2000}
+      \keyw{primary}
+    \endentry
     \entry{kaushik1993}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=3209f8707956ffbfdddad314407366fd}{%
@@ -14036,7 +14198,7 @@
            giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
       }
       \list{location}{1}{%
-        {California}%
+        {Berkeley}%
       }
       \list{publisher}{1}{%
         {University of California Press}%
@@ -14148,7 +14310,7 @@
       \field{howpublished}{Collection Indologie - 146, Haṭha Yoga Series - 1}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{The Yoga of the Matsyendrasaṃhitā - A Critical Edition and Annotated Translation of Chapters 1-13 and 55}
+      \field{subtitle}{The Yoga of the Matsyendrasaṃhitā - A Critical Edition and Annotated Translation of Chapters 1--13 and 55}
       \field{title}{Matsyendrasaṃhitā}
       \field{year}{2021}
       \keyw{primary}
@@ -14179,7 +14341,7 @@
       \field{howpublished}{Anonymus Casmiriensis: Mokṣopāya. LXXV, 199. Veröffentlichungen der Indologischen Kommission. Akademie der Wissenschaften und der Literatur, Mainz}
       \field{langid}{sanskrit}
       \field{note}{Wiesbaden}
-      \field{subtitle}{Mokṣopāya. Textedition, Teil 1. Das Erste und Zweite Buch: Vairāgyaprakaraṇa, Mumukṣuvyahāraprakaraṇa.}
+      \field{subtitle}{Mokṣopāya. Textedition, Teil 1. Das Erste und Zweite Buch: Vairāgyaprakaraṇa, Mumukṣuvyavahāraprakaraṇa.}
       \field{title}{Mokṣopāya}
       \field{year}{2014}
       \true{nocite}
@@ -14241,39 +14403,10 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://fid4sa-repository.ub.uni-heidelberg.de/24/2/Text_Kropf.pdf}}
       \field{langid}{sanskrit}
-      \field{note}{Dissertation}
       \field{title}{Rituelle Traditionen der Planetengottheiten (Navagraha) im Kathmandutal. Strukturen – Praktiken – Weltbilder}
       \field{type}{phdthesis}
       \field{year}{2005}
       \keyw{seclit}
-    \endentry
-    \entry{vivekadarpana}{misc}{}{}
-      \name{editor}{1}{}{%
-        {{hash=f1580ce050c4f5dde82cc1bb9393e208}{%
-           family={Kulkarṇī},
-           familyi={K\bibinitperiod},
-           given={P.\bibnamedelimi V.\bibnamedelimi D.},
-           giveni={P\bibinitperiod\bibinitdelim V\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
-      }
-      \strng{namehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{fullhash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{fullhashraw}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{bibnamehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editorbibnamehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editornamehash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editorfullhash}{f1580ce050c4f5dde82cc1bb9393e208}
-      \strng{editorfullhashraw}{f1580ce050c4f5dde82cc1bb9393e208}
-      \field{sortinit}{K}
-      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
-      \field{labelnamesource}{editor}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{Marathi Journal, Osmania University, Vol. VI, pp. 15--26 and 85--127}
-      \field{langid}{sanskrit}
-      \field{note}{Hyderabad}
-      \field{subtitle}{Nāthaparaṃparātīla gadya granth ‘Vivekadarpaṇa’ (Gorakh-Amarnātha-Saṃvāda)}
-      \field{title}{Vivekadarpaṇa}
-      \field{year}{1971}
-      \keyw{primary}
     \endentry
     \entry{liersch2026}{misc}{}{}
       \name{editor}{1}{}{%
@@ -14306,16 +14439,16 @@
     \endentry
     \entry{kriyayogalowenstein}{book}{}{}
       \name{author}{2}{}{%
-        {{hash=353779c9ecf89fc93c2c52afecefa6cc}{%
+        {{hash=74f84a7ca5c1e2412d1d5ba7bb49cc52}{%
            family={Lowenstein},
            familyi={L\bibinitperiod},
-           given={Keith\bibnamedelimb G.\bibnamedelimi (M.D.)},
-           giveni={K\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim (\bibinitperiod}}}%
-        {{hash=be7c37b6e931b26d54dbc8b0f795ca7f}{%
+           given={Keith\bibnamedelima G.},
+           giveni={K\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=45032987a90817c79af20dac56ae0583}{%
            family={Lett},
            familyi={L\bibinitperiod},
-           given={Andrea\bibnamedelimb J.\bibnamedelimi (M.A.)},
-           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim (\bibinitperiod}}}%
+           given={Andrea\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Rochester}%
@@ -14323,14 +14456,14 @@
       \list{publisher}{1}{%
         {Inner Traditions}%
       }
-      \strng{namehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{fullhash}{63bc3c121384c412e67cc0156c487981}
-      \strng{fullhashraw}{63bc3c121384c412e67cc0156c487981}
-      \strng{bibnamehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authorbibnamehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authornamehash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authorfullhash}{63bc3c121384c412e67cc0156c487981}
-      \strng{authorfullhashraw}{63bc3c121384c412e67cc0156c487981}
+      \strng{namehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{fullhash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{fullhashraw}{426d0e4c009d27929a8ad194e043c754}
+      \strng{bibnamehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authorbibnamehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authornamehash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authorfullhash}{426d0e4c009d27929a8ad194e043c754}
+      \strng{authorfullhashraw}{426d0e4c009d27929a8ad194e043c754}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{labelnamesource}{author}
@@ -14339,6 +14472,7 @@
       \field{subtitle}{Practices for Deep States of Meditation}
       \field{title}{Kriya Yoga for Self-Discovery}
       \field{year}{2021}
+      \field{dateera}{ce}
       \keyw{seclit}
     \endentry
     \entry{maas2009}{incollection}{}{}
@@ -14420,9 +14554,9 @@
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Vienna Journal of South Asian Studies 2009-2010}
+      \field{journaltitle}{Vienna Journal of South Asian Studies 2009--2010}
       \field{langid}{sanskrit}
-      \field{title}{Computer Aided Stemmatics — The Case of Fifty-Two Text Versions of Carakasaṃhitā Vimānasthāna 8.67-157}
+      \field{title}{Computer Aided Stemmatics — The Case of Fifty-Two Text Versions of Carakasaṃhitā Vimānasthāna 8.67--157}
       \field{volume}{52/53 Text Genealogy, Textual Criticism and Editorial Technique}
       \field{year}{2009}
       \field{pages}{63\bibrangedash 119}
@@ -14708,7 +14842,7 @@
            giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
       }
       \list{location}{2}{%
-        {Princeton}%
+        {New Jersey}%
         {Oxford}%
       }
       \list{publisher}{1}{%
@@ -14913,9 +15047,6 @@
       \field{langid}{sanskrit}
       \field{title}{Nath Yogis and their ‘Amazing Apparel’ in Early Material and Textual Sources}
       \field{year}{2021}
-      \verb{doi}
-      \verb 10.1093/oso/9780190123963.003.0004
-      \endverb
       \keyw{seclit}
     \endentry
     \entry{datta2024}{misc}{}{}
@@ -14998,7 +15129,7 @@
       \field{note}{Pondicherry}
       \field{subtitle}{Light on Haṭha: Haṭhapradīpikā - Critical Edition and annotated Translation (Printed Ed. Forthcoming)}
       \field{title}{Haṭhapradīpikā}
-      \field{year}{2024}
+      \field{year}{2027}
       \keyw{primary}
     \endentry
     \entry{hyp-website}{online}{}{}
@@ -15046,7 +15177,7 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://web.archive.org/web/20240516171430/http://hyp.soas.ac.uk/}}
       \field{langid}{sanskrit}
-      \field{note}{\url{https://web.archive.org/web/20240516171430/http://hyp.soas.ac.uk/}; saved on archive.org on 4 October 2023}
+      \field{note}{\url{https://web.archive.org/web/20240516171430/http://hyp.soas.ac.uk/}; saved on archive.org on 16 May 2024}
       \field{title}{Haṭha Yoga Project}
       \keyw{onlinesource}
     \endentry
@@ -15311,49 +15442,6 @@
       \field{year}{1899}
       \keyw{seclit}
     \endentry
-    \entry{jayasi1998}{book}{}{}
-      \name{author}{1}{}{%
-        {{hash=6335450a54650165bc66f7c388ae4944}{%
-           family={Muhammad\bibnamedelima Jāyasī},
-           familyi={M\bibinitperiod\bibinitdelim J\bibinitperiod},
-           given={Mālik},
-           giveni={M\bibinitperiod}}}%
-      }
-      \name{editor}{1}{}{%
-        {{hash=bbbe22dc06ecb980ab4af9ab10899e8f}{%
-           family={Agrawal},
-           familyi={A\bibinitperiod},
-           given={V.\bibnamedelimi S.},
-           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chirgaon}%
-      }
-      \list{publisher}{1}{%
-        {Sahitya Sadan}%
-      }
-      \strng{namehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{fullhash}{6335450a54650165bc66f7c388ae4944}
-      \strng{fullhashraw}{6335450a54650165bc66f7c388ae4944}
-      \strng{bibnamehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authorbibnamehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authornamehash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authorfullhash}{6335450a54650165bc66f7c388ae4944}
-      \strng{authorfullhashraw}{6335450a54650165bc66f7c388ae4944}
-      \strng{editorbibnamehash}{bbbe22dc06ecb980ab4af9ab10899e8f}
-      \strng{editornamehash}{bbbe22dc06ecb980ab4af9ab10899e8f}
-      \strng{editorfullhash}{bbbe22dc06ecb980ab4af9ab10899e8f}
-      \strng{editorfullhashraw}{bbbe22dc06ecb980ab4af9ab10899e8f}
-      \field{sortinit}{M}
-      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{Padmāvat: Mālik Muhammad Jāyasī Kṛt Mahākāvya}
-      \field{year}{1998}
-      \true{nocite}
-      \keyw{primary}
-    \endentry
     \entry{astavakragita1997}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=ada9ec035db030699a808385fcc2ef7d}{%
@@ -15379,7 +15467,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Delhi}
-      \field{subtitle}{Aṣṭāvakragītā (The Song of the Self Supreme): The Classical Text of Ātmādvaita by Aṣṭavakra with an Introductory Essay, Sanskrit Text, English Translation, Annotation and Glossarial Index}
+      \field{subtitle}{Aṣṭāvakragītā (The Song of the Self Supreme): The Classical Text of Ātmādvaita by Aṣṭāvakra with an Introductory Essay, Sanskrit Text, English Translation, Annotation and Glossarial Index}
       \field{title}{Aṣṭāvakragītā}
       \field{year}{1997}
       \keyw{primary}
@@ -15820,7 +15908,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Bombay}
-      \field{subtitle}{The Yogavāsiṣṭha of Vālmīki with the commentary Vāsiṣṭhamahārāmayanatātparyaprakāśa}
+      \field{subtitle}{The Yogavāsiṣṭha of Vālmīki with the commentary Vāsiṣṭhamahārāmāyaṇatātparyaprakāśa}
       \field{title}{Yogavāsiṣṭha}
       \field{year}{1918}
       \keyw{primary}
@@ -15982,47 +16070,6 @@
       \field{year}{2012}
       \keyw{primary}
     \endentry
-    \entry{shabdakalpadruma}{misc}{}{}
-      \name{editor}{3}{}{%
-        {{hash=3b5354ecac0743b4c3b69dc3a52e6081}{%
-           family={Radhakanta},
-           familyi={R\bibinitperiod},
-           given={Deva},
-           giveni={D\bibinitperiod}}}%
-        {{hash=3d2ae28ccd5fbd87c672b03c27b9d91c}{%
-           family={Varadaprasada},
-           familyi={V\bibinitperiod},
-           given={Vasu},
-           giveni={V\bibinitperiod}}}%
-        {{hash=dbe32274e5bdffd12cebe6f908184171}{%
-           family={Haricana},
-           familyi={H\bibinitperiod},
-           given={Vasu},
-           giveni={V\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Varanasi Caukhamba Samskrita Sirija Aphisa}%
-      }
-      \strng{namehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{fullhash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{fullhashraw}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{bibnamehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editorbibnamehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editornamehash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editorfullhash}{d8aa3cb713c49b7fcc068195bd602372}
-      \strng{editorfullhashraw}{d8aa3cb713c49b7fcc068195bd602372}
-      \field{sortinit}{R}
-      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
-      \field{labelnamesource}{editor}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{The Chowkhamba Sanskrit Series, Work No. 93.}
-      \field{langid}{sanskrit}
-      \field{note}{Varanasi}
-      \field{subtitle}{Śabdakalpadruma (Vol 5.)}
-      \field{title}{Śabdakalpadruma}
-      \field{year}{1967}
-      \keyw{primary}
-    \endentry
     \entry{anandakanda}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=52d5833fe059be2463566421d3858a74}{%
@@ -16052,6 +16099,91 @@
       \field{title}{Ānandakanda}
       \field{year}{1952}
       \keyw{primary}
+    \endentry
+    \entry{newcataloguscatalogorum8}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
+           family={Narang},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
+           family={Bhattacharya},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chennai}%
+      }
+      \list{publisher}{1}{%
+        {Madras University}%
+      }
+      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \field{extraname}{1}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 8}
+      \field{year}{2007}
+      \keyw{catalogues}
+    \endentry
+    \entry{newcataloguscatalogorum9}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
+           family={Narang},
+           familyi={N\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
+           family={Bhattacharya},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Chennai}%
+      }
+      \list{publisher}{1}{%
+        {Madras University}%
+      }
+      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
+      \field{extraname}{2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 9}
+      \field{year}{2007}
+      \true{nocite}
+      \keyw{catalogues}
     \endentry
     \entry{newcataloguscatalogorum10}{book}{}{}
       \name{author}{3}{}{%
@@ -16085,7 +16217,7 @@
       \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
       \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
       \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{1}
+      \field{extraname}{3}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
       \field{labelnamesource}{author}
@@ -16128,7 +16260,7 @@
       \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
       \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
       \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{2}
+      \field{extraname}{4}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
       \field{labelnamesource}{author}
@@ -16171,98 +16303,13 @@
       \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
       \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
       \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{3}
-      \field{sortinit}{R}
-      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 22}
-      \field{year}{2007}
-      \true{nocite}
-      \keyw{catalogues}
-    \endentry
-    \entry{newcataloguscatalogorum8}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod}}}%
-        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
-           family={Narang},
-           familyi={N\bibinitperiod},
-           given={S.\bibnamedelimi P.},
-           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
-           family={Bhattacharya},
-           familyi={B\bibinitperiod},
-           given={D.\bibnamedelimi C.},
-           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chennai}%
-      }
-      \list{publisher}{1}{%
-        {Madras University}%
-      }
-      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \field{extraname}{4}
-      \field{sortinit}{R}
-      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 8}
-      \field{year}{2007}
-      \keyw{catalogues}
-    \endentry
-    \entry{newcataloguscatalogorum9}{book}{}{}
-      \name{author}{3}{}{%
-        {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod}}}%
-        {{hash=e622e7101ef1310d95b4d52668ad5aff}{%
-           family={Narang},
-           familyi={N\bibinitperiod},
-           given={S.\bibnamedelimi P.},
-           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=75df70fe87b10995f619b44cb4d87dd9}{%
-           family={Bhattacharya},
-           familyi={B\bibinitperiod},
-           given={D.\bibnamedelimi C.},
-           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chennai}%
-      }
-      \list{publisher}{1}{%
-        {Madras University}%
-      }
-      \strng{namehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{fullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{bibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorbibnamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authornamehash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhash}{facbf9cc29cbcef0d319edd97e2b08fd}
-      \strng{authorfullhashraw}{facbf9cc29cbcef0d319edd97e2b08fd}
       \field{extraname}{5}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 9}
+      \field{title}{New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors, Vol. 22}
       \field{year}{2007}
       \true{nocite}
       \keyw{catalogues}
@@ -16406,7 +16453,7 @@
       \field{title}{The Kālacakra Tantra on the Sādhana and Maṇḍala}
       \field{volume}{22}
       \field{year}{2012}
-      \field{pages}{439\bibrangedash 63}
+      \field{pages}{439\bibrangedash 463}
       \range{pages}{25}
       \keyw{seclit}
     \endentry
@@ -16419,10 +16466,10 @@
            giveni={P\bibinitperiod}}}%
       }
       \name{editor}{2}{}{%
-        {{hash=50f49ee34ceac9b6d4cc36a675cc6174}{%
+        {{hash=084ba676fa2ed012528d03838574c4c6}{%
            family={Takacs},
            familyi={T\bibinitperiod},
-           given={Axek},
+           given={Axel},
            giveni={A\bibinitperiod}}}%
         {{hash=5b4c7f738b06b79a436c3fca9ff0b2b3}{%
            family={Kimmel},
@@ -16444,10 +16491,10 @@
       \strng{authornamehash}{7a507d2991bf42ec3f6769789956a0ca}
       \strng{authorfullhash}{7a507d2991bf42ec3f6769789956a0ca}
       \strng{authorfullhashraw}{7a507d2991bf42ec3f6769789956a0ca}
-      \strng{editorbibnamehash}{24339b03feed4b40a52756834187fecc}
-      \strng{editornamehash}{24339b03feed4b40a52756834187fecc}
-      \strng{editorfullhash}{24339b03feed4b40a52756834187fecc}
-      \strng{editorfullhashraw}{24339b03feed4b40a52756834187fecc}
+      \strng{editorbibnamehash}{522297c4c47358c212d27af1800feafe}
+      \strng{editornamehash}{522297c4c47358c212d27af1800feafe}
+      \strng{editorfullhash}{522297c4c47358c212d27af1800feafe}
+      \strng{editorfullhashraw}{522297c4c47358c212d27af1800feafe}
       \field{sortinit}{R}
       \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
       \field{labelnamesource}{author}
@@ -16685,8 +16732,8 @@
       \field{title}{Śaiva Exegesis of Kashmir}
       \field{volume}{Collection Indologie - 106}
       \field{year}{2007}
-      \field{pages}{231--442 and (bibliography) pp. 551\bibrangedash 582}
-      \range{pages}{-1}
+      \field{pages}{231\bibrangedash 442\bibrangessep 551\bibrangedash 582}
+      \range{pages}{244}
       \keyw{seclit}
     \endentry
     \entry{yogacintamani}{misc}{}{}
@@ -16753,7 +16800,7 @@
       \field{howpublished}{Bombay Sanskrit Series, No. XXXVII, Vol. I}
       \field{langid}{sanskrit}
       \field{note}{Bombay}
-      \field{subtitle}{The Paddhati of Śārngadhara: A Sanskrit Anthology}
+      \field{subtitle}{The Paddhati of Śārṅgadhara: A Sanskrit Anthology}
       \field{title}{Śārṅgadharapaddhati}
       \field{year}{1888}
       \verb{urlraw}
@@ -17009,7 +17056,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Varanasi}
-      \field{subtitle}{Śrīmacchaṅkarābhagavatpādaviracitā Yogatārāvalī}
+      \field{subtitle}{Śrīmacchaṅkarabhagavatpādaviracitā Yogatārāvalī}
       \field{title}{Yogatārāvalī}
       \field{year}{1987}
       \keyw{primary}
@@ -17076,6 +17123,37 @@
       \field{year}{1973}
       \keyw{primary}
     \endentry
+    \entry{sivatattvaratnakara1964}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=62d54a471f8b4428bf6c823c7ee87980}{%
+           family={Sastry},
+           familyi={S\bibinitperiod},
+           given={Vidwan\bibnamedelimb S.\bibnamedelimi Narayanaswamy},
+           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oriental Research Institute, University of Mysore}%
+      }
+      \strng{namehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{fullhash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{fullhashraw}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{bibnamehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editorbibnamehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editornamehash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editorfullhash}{62d54a471f8b4428bf6c823c7ee87980}
+      \strng{editorfullhashraw}{62d54a471f8b4428bf6c823c7ee87980}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Mysore}
+      \field{subtitle}{Śivatattva Ratnākara of Basavarāja of Keḷadi. Vol. 1}
+      \field{title}{Śivatattvaratnākara (Vol. 1)}
+      \field{year}{1964}
+      \true{nocite}
+      \keyw{primary}
+    \endentry
     \entry{kriyayogasarasvati1981}{book}{}{}
       \name{author}{1}{}{%
         {{hash=1006093add60bbceec4461316003a8ff}{%
@@ -17133,7 +17211,7 @@
       \field{howpublished}{Serie Orientale Roma, Vol. LXXXV}
       \field{langid}{sanskrit}
       \field{note}{Rome}
-      \field{subtitle}{The Ṣaḍaṅgayoga by Anupamarakṣita: With Raviśrījñana's Guṇabharaṇīnāmaṣaḍangayogaṭippaṇī: Text and annotated translation}
+      \field{subtitle}{The Ṣaḍaṅgayoga by Anupamarakṣita: With Raviśrījñāna's Guṇabharaṇīnāmaṣaḍaṅgayogaṭippaṇī: Text and annotated translation}
       \field{title}{Ṣaḍaṅgayoga}
       \field{year}{2000}
       \keyw{primary}
@@ -17161,8 +17239,9 @@
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
+      \field{howpublished}{Revised, enlarged, and improved from Chintamani Shastri Thatte's edition of 1882; published under the superintendence of R. G. Bhandarkar}
       \field{langid}{sanskrit}
-      \field{note}{Bombay. Revised, enlarged, and improved from Chintamani Shastri Thatte's edition of 1882; published under the superintendence of R. G. Bhandarkar}
+      \field{note}{Bombay}
       \field{subtitle}{Amarakośa with the Commentary of Maheśvara, Enlarged by Raghunath Shastri Talekar}
       \field{title}{Amarakośa}
       \field{year}{1896}
@@ -17196,7 +17275,7 @@
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Vol. 1-5}
+      \field{howpublished}{Vol. 1--5}
       \field{langid}{sanskrit}
       \field{note}{New Delhi}
       \field{subtitle}{Bhāgavata Purāṇa}
@@ -17294,7 +17373,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{title}{Report on the Search for Sanskrit Manuscripts (1901-1902 to 1905-1906)}
+      \field{title}{Report on the Search for Sanskrit Manuscripts (1901--1902 to 1905--1906)}
       \field{year}{1905}
       \verb{urlraw}
       \verb http://gretil.sub.uni-goettingen.de/gretil_elib/SHP905__ShastriHP_Report_on_the_Search_for_Sanskrit_Mss_1901-2_1905-6.pdf
@@ -17327,7 +17406,7 @@
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Kashmir Series of Text and Studies, No. XXIII}
+      \field{howpublished}{Kashmir Series of Texts and Studies, No. XXIII}
       \field{langid}{sanskrit}
       \field{note}{Allahabad}
       \field{subtitle}{The Tantrāloka of Abhinava Gupta with the Commentary of Rājānaka Jayaratha. All volumes.}
@@ -17341,6 +17420,37 @@
       \endverb
       \keyw{primary}
     \endentry
+    \entry{sivatattvaratnakara1969}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=3532f7dfed527e1f25a1ff1f020cc080}{%
+           family={Shastry},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi Rama},
+           giveni={R\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oriental Research Institute, University of Mysore}%
+      }
+      \strng{namehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{fullhash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{fullhashraw}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{bibnamehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editorbibnamehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editornamehash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editorfullhash}{3532f7dfed527e1f25a1ff1f020cc080}
+      \strng{editorfullhashraw}{3532f7dfed527e1f25a1ff1f020cc080}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Mysore}
+      \field{subtitle}{Śivatattva Ratnākara of Basavarāja of Keḷadi. Vol. 2}
+      \field{title}{Śivatattvaratnākara (Vol. 2)}
+      \field{year}{1969}
+      \true{nocite}
+      \keyw{primary}
+    \endentry
     \entry{manasollasa}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=c42e8453871c5fc297363a9eb5478893}{%
@@ -17350,7 +17460,7 @@
            giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
-        {Vol. II. Baroda Oriental Institute. Bombay Vaibhav Press}%
+        {Oriental Institute}%
       }
       \strng{namehash}{c42e8453871c5fc297363a9eb5478893}
       \strng{fullhash}{c42e8453871c5fc297363a9eb5478893}
@@ -17366,8 +17476,8 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{Gaekwad's Oriental Series, No. LXXXIV}
       \field{langid}{sanskrit}
-      \field{note}{Mumbai}
-      \field{subtitle}{Mānasollāsa of King Someśvara}
+      \field{note}{Baroda}
+      \field{subtitle}{Mānasollāsa of King Someśvara (Vol. II)}
       \field{title}{Mānasollāsa}
       \field{year}{1939}
       \keyw{primary}
@@ -17642,7 +17752,7 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{series}{Studia Indologica Universitatis Halensis, Vol. 7}
-      \field{title}{Kingship in Kaśmīr (AD 1148-1459). From the Pen of Jonarāja, Court Paṇḍit to Sulṭān Zayn al-Ābidīn. Critically Edited by Walter Slaje with an Annotated Translation, Indexes and Maps}
+      \field{title}{Kingship in Kaśmīr (AD 1148--1459). From the Pen of Jonarāja, Court Paṇḍit to Sulṭān Zayn al-Ābidīn. Critically Edited by Walter Slaje with an Annotated Translation, Indexes and Maps}
       \field{year}{2014}
       \keyw{seclit}
     \endentry
@@ -17884,7 +17994,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{title}{Lal Chand Research Indological Research Center Manuscript Catalog - DAV College Chandigarh}
+      \field{title}{Lal Chand Indological Research Center Manuscript Catalog - DAV College Chandigarh}
       \field{year}{2017}
       \keyw{catalogues}
     \endentry
@@ -17917,6 +18027,37 @@
       \field{subtitle}{The Yoga of the Netra Tantra. Third Eye and Overcoming Death}
       \field{title}{Netratantra (I, VII, VIII)}
       \field{year}{2019}
+      \keyw{primary}
+    \endentry
+    \entry{mahasubhasita}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=08209cd165f0c55744cb2e1ed8974767}{%
+           family={Sternbach},
+           familyi={S\bibinitperiod},
+           given={Ludwik},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Vishveshvaranand Vedic Research Institute}%
+      }
+      \strng{namehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{fullhash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{fullhashraw}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{bibnamehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editorbibnamehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editornamehash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editorfullhash}{08209cd165f0c55744cb2e1ed8974767}
+      \strng{editorfullhashraw}{08209cd165f0c55744cb2e1ed8974767}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Vishveshvaranand Indological Series, Vol. 64}
+      \field{langid}{sanskrit}
+      \field{note}{Hoshiarpur}
+      \field{subtitle}{Mahā-subhāṣita-saṃgraha: Being an Extensive Collection of Wise Sayings in Sanskrit. Vol. I}
+      \field{title}{Mahāsubhāṣitasaṃgraha}
+      \field{year}{1974}
       \keyw{primary}
     \endentry
     \entry{stietencron1989}{incollection}{}{}
@@ -18031,7 +18172,7 @@
       \field{howpublished}{The Adyar Library Series, No. 43}
       \field{langid}{sanskrit}
       \field{note}{Chennai}
-      \field{subtitle}{Saṃgītaratnākara of Śārṅgadeva: with the Kalānidhi of Kallinātha and the Sudhākara of Siṃhabhūpāla (Vol. 2, Adhyāyas 2-4)}
+      \field{subtitle}{Saṃgītaratnākara of Śārṅgadeva: with the Kalānidhi of Kallinātha and the Sudhākara of Siṃhabhūpāla (Vol. 2, Adhyāyas 2--4)}
       \field{title}{Saṃgītaratnākara}
       \field{year}{1944}
       \keyw{primary}
@@ -18077,6 +18218,41 @@
       \field{title}{A Catalogue Of Manuscripts In Akhil Bharatiya Sanskrit Parishad}
       \field{year}{2021}
       \keyw{catalogues}
+    \endentry
+    \entry{mahabharata}{misc}{}{}
+      \name{editor}{2}{}{%
+        {{hash=2063524ff30ba2fc82b63f998525ea89}{%
+           family={Sukthankar},
+           familyi={S\bibinitperiod},
+           given={V.S.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=8a6fa3c89fb46b3f812a5907d065f8af}{%
+           family={Belvalkar},
+           familyi={B\bibinitperiod},
+           given={S.\bibnamedelimi K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Bhandarkar Oriental Research Institute}%
+      }
+      \strng{namehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{fullhash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{fullhashraw}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{bibnamehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editorbibnamehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editornamehash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editorfullhash}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \strng{editorfullhashraw}{2e40cd76a44739ad7d4f399cbbfefdc4}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Poona}
+      \field{subtitle}{The Mahābhārata: For the first time Critically Edited, 19 Volumes}
+      \field{title}{Mahābhārata}
+      \field{year}{1969}
+      \keyw{primary}
     \endentry
     \entry{jahangir1999}{book}{}{}
       \name{editor}{1}{}{%
@@ -18180,23 +18356,23 @@
     \endentry
     \entry{kashikhanda1998}{misc}{}{}
       \name{editor}{1}{}{%
-        {{hash=cf8b71ae960882e0fafab0d893765ba0}{%
+        {{hash=00559e3331c8da074682c6347dfedafd}{%
            family={Tripāṭhī},
            familyi={T\bibinitperiod},
-           given={Karuṇāpaṭī},
+           given={Karuṇāpati},
            giveni={K\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
         {Sampūrnānand Sanskrit University}%
       }
-      \strng{namehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{fullhash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{fullhashraw}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{bibnamehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editorbibnamehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editornamehash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editorfullhash}{cf8b71ae960882e0fafab0d893765ba0}
-      \strng{editorfullhashraw}{cf8b71ae960882e0fafab0d893765ba0}
+      \strng{namehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{fullhash}{00559e3331c8da074682c6347dfedafd}
+      \strng{fullhashraw}{00559e3331c8da074682c6347dfedafd}
+      \strng{bibnamehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editorbibnamehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editornamehash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editorfullhash}{00559e3331c8da074682c6347dfedafd}
+      \strng{editorfullhashraw}{00559e3331c8da074682c6347dfedafd}
       \field{sortinit}{T}
       \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
       \field{labelnamesource}{editor}
@@ -18334,7 +18510,7 @@
       \field{langid}{sanskrit}
       \field{note}{Allahabad}
       \field{subtitle}{Kathopanishad: With the Sanskrit Text, Anvaya, Vritti, Word Meaning, Translation, Notes and Index}
-      \field{title}{Kathopaniṣad}
+      \field{title}{Kaṭhopaniṣad}
       \field{year}{1905}
       \keyw{primary}
     \endentry
@@ -18364,7 +18540,7 @@
       \field{howpublished}{Collection Indologie - 97}
       \field{langid}{sanskrit}
       \field{note}{Pondicherry}
-      \field{subtitle}{The Yoga of the Mālinīvijayottaratantra, Chapters 1-4, 7, 11-17: Critical Edition, Translation and Notes}
+      \field{subtitle}{The Yoga of the Mālinīvijayottaratantra, Chapters 1--4, 7, 11--17: Critical Edition, Translation and Notes}
       \field{title}{Mālinīvijayottaratantra}
       \field{year}{2004}
       \keyw{primary}
@@ -18394,8 +18570,8 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{Calcutta}
-      \field{subtitle}{Rudrayamalam: uttara-tantram}
-      \field{title}{Rudrayamalam uttaratantram}
+      \field{subtitle}{Rudrayāmalam: uttara-tantram}
+      \field{title}{Rudrayāmalam uttaratantram}
       \field{year}{1937}
       \keyw{primary}
     \endentry
@@ -18427,37 +18603,6 @@
       \field{subtitle}{Prāṇatoṣiṇī of Rāmatoṣaṇa}
       \field{title}{Prāṇatoṣiṇī}
       \field{year}{1898}
-      \keyw{primary}
-    \endentry
-    \entry{yogacandrika}{misc}{}{}
-      \name{editor}{1}{}{%
-        {{hash=df58e386f60b9cf3f9ed1f238ac5d26e}{%
-           family={Vimala},
-           familyi={V\bibinitperiod},
-           given={Karnatak},
-           giveni={K\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Chowkhamba Sanskrit Series Office}%
-      }
-      \strng{namehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{fullhash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{fullhashraw}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{bibnamehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editorbibnamehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editornamehash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editorfullhash}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \strng{editorfullhashraw}{df58e386f60b9cf3f9ed1f238ac5d26e}
-      \field{sortinit}{V}
-      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
-      \field{labelnamesource}{editor}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{Chowkhambā Sanskrit Series, No. 108}
-      \field{langid}{sanskrit}
-      \field{note}{Varanasi}
-      \field{subtitle}{Yogasiddhāntacandrikā of Nārāyaṇatīrtha (A Critical Edition)}
-      \field{title}{Yogasiddhāntacandrikā}
-      \field{year}{2000}
       \keyw{primary}
     \endentry
     \entry{goraksapaddhati}{misc}{}{}
@@ -18837,7 +18982,7 @@
       \field{pages}{443\bibrangedash 463}
       \range{pages}{21}
       \verb{doi}
-      \verb doi.org/10.1093/llc/fqn023
+      \verb 10.1093/llc/fqn023
       \endverb
       \keyw{seclit}
     \endentry
@@ -19000,6 +19145,16 @@
       \true{nocite}
       \keyw{primary}
     \endentry
+    \entry{kiranatantra1998}{misc}{}{}
+      \field{sortinit}{कि}
+      \field{sortinithash}{757636cd2940a920ea0506c3e49ab52f}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{See Kiraṇavṛtti}
+      \field{langid}{sanskrit}
+      \field{subtitle}{Kiraṇatantra}
+      \field{title}{Kiraṇatantra}
+      \keyw{primary}
+    \endentry
     \entry{kriyababajiyoga}{online}{}{}
       \list{organization}{1}{%
         {Kriya Babaji Yoga Sangam}%
@@ -19093,7 +19248,7 @@
       \field{sortinit}{त}
       \field{sortinithash}{2a33a5eb5fdaa0ea63102ef92edb18ec}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Ms. No. D 4587. Bodleian Library, Oxford}
+      \field{howpublished}{Ms. No. CSS d. 458 (7). Bodleian Library, Oxford}
       \field{langid}{sanskrit}
       \field{subtitle}{Tatvabiṃduyoga}
       \field{title}{Tatvabiṃduyoga}
@@ -19192,7 +19347,7 @@
       \field{sortinit}{ध्}
       \field{sortinithash}{e76b2882086ec6e8c4bc6338317a8633}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Dhyānabindu Upaniṣad}
       \field{title}{Dhyānabindopaniṣad}
@@ -19220,13 +19375,13 @@
     \endentry
     \entry{patanjalabhasyavartika}{misc}{}{}
       \list{publisher}{1}{%
-        {Meḍikalhālnāmake yantrālaye saṃmudrā prakāśitam}%
+        {Meḍikalhālnāmake yantrālaye saṃmudrya prakāśitam}%
       }
       \field{sortinit}{पा}
       \field{sortinithash}{fe6e75f0cdb99bde106815eda7c2b965}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{subtitle}{Yogavārtikam Mahāmahopāyādhyāyaśrīvijñānabhikṣuviracitaṃ Yogabhāṣyavyākhyārūpaṃ Kāśīstharājakīapradhānapāṭhaśālāyāṃ sāṅkhyayogādhāpakena tātyāśāstryaparanāmnā paṭavardhanopanāmakena rāmakṛṣṇaśāstriṇā jyautiṣaśāstrādhyāpakena keśavaśāstriṇā ca pariṣkṛtya saṃśodhitaṃ tayor saṃmatyā ca Śrīmatā ḍākṛralājarasākhyasāhibena}
+      \field{subtitle}{Yogavārtikam Mahāmahopādhyāyaśrīvijñānabhikṣuviracitaṃ Yogabhāṣyavyākhyārūpaṃ Kāśīstharājakīyapradhānapāṭhaśālāyāṃ sāṅkhyayogādhyāpakena tātyāśāstryaparanāmnā paṭavardhanopanāmakena rāmakṛṣṇaśāstriṇā jyautiṣaśāstrādhyāpakena keśavaśāstriṇā ca pariṣkṛtya saṃśodhitaṃ tayoḥ saṃmatyā ca Śrīmatā ḍākṛralājarasākhyasāhibena}
       \field{title}{Pātañjalabhāṣyavārttika}
       \field{year}{1884}
       \keyw{primary}
@@ -19284,8 +19439,8 @@
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
       \field{note}{See Saṃnyāsa Upaniṣads}
-      \field{subtitle}{Maitreyopaniṣat}
-      \field{title}{Maitreyopaniṣat}
+      \field{subtitle}{Maitreyopaniṣad}
+      \field{title}{Maitreyopaniṣad}
       \field{pages}{199\bibrangedash 219}
       \range{pages}{21}
       \keyw{primary}
@@ -19294,7 +19449,7 @@
       \field{sortinit}{यो}
       \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Yogakuṇḍalinī Upaniṣad}
       \field{title}{Yogakuṇḍalinyopaniṣad}
@@ -19306,16 +19461,15 @@
       \field{labeltitlesource}{title}
       \field{howpublished}{Ms. No. 6922. Panjab University Library, Lahore}
       \field{langid}{sanskrit}
-      \field{note}{Lahore}
-      \field{subtitle}{Yogacintāmani of Śivānandasarasvatī}
-      \field{title}{Yogacintāmani}
+      \field{subtitle}{Yogacintāmaṇi of Śivānandasarasvatī}
+      \field{title}{Yogacintāmaṇi}
       \keyw{primary}
     \endentry
     \entry{yogacudamani}{misc}{}{}
       \field{sortinit}{यो}
       \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Yogacūḍāmaṇi Upaniṣad}
       \field{title}{Yogacūḍāmaṇyupaniṣad}
@@ -19335,7 +19489,7 @@
       \field{sortinit}{यो}
       \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
       \field{labeltitlesource}{title}
-      \field{howpublished}{see Yoga Upaniṣads}
+      \field{howpublished}{See Yoga Upaniṣads}
       \field{langid}{sanskrit}
       \field{subtitle}{Yogaśikha Upaniṣad}
       \field{title}{Yogaśikhopaniṣad}
@@ -19364,7 +19518,7 @@
     \endentry
     \entry{ratirahasya}{misc}{}{}
       \list{publisher}{1}{%
-        {Laṃvapurīya - "mumbai saṃskṛta" mudraṇayantrālaye mudritaṃ}%
+        {Laṃvapurīya - ``mumbai saṃskṛta'' mudraṇayantrālaye mudritaṃ}%
       }
       \field{sortinit}{र}
       \field{sortinithash}{70f2a718a44f48546fb56a3ab8866346}
@@ -19490,7 +19644,7 @@
       \field{sortinithash}{3e77565692bddafeb47942f523f33743}
       \field{labeltitlesource}{title}
       \field{langid}{sanskrit}
-      \field{note}{see The Serpent Power}
+      \field{note}{See The Serpent Power}
       \field{subtitle}{Ṣaṭcakranirūpaṇa}
       \field{title}{Ṣaṭcakranirūpaṇa}
       \keyw{primary}
@@ -19612,7 +19766,7 @@
       \field{howpublished}{Ms. No. 2244. Man Singh Pustak Prakash Library, Jodhpur}
       \field{langid}{sanskrit}
       \field{subtitle}{Haṭhasaṅketacandrikā of Sundaradeva}
-      \field{title}{Haṭhasaṃketacandrikā}
+      \field{title}{Haṭhasaṅketacandrikā}
       \keyw{primary}
     \endentry
     \entry{hathasamketacandrikachennai}{misc}{}{}
@@ -19622,7 +19776,7 @@
       \field{howpublished}{Ms. No. R3239. Government Oriental Manuscript Library, Chennai}
       \field{langid}{sanskrit}
       \field{subtitle}{Haṭhasaṅketacandrikā of Sundaradeva}
-      \field{title}{Haṭhasaṃketacandrikā}
+      \field{title}{Haṭhasaṅketacandrikā}
       \keyw{primary}
     \endentry
     \entry{hathasamketacandrikamysore}{misc}{}{}
@@ -19632,7 +19786,7 @@
       \field{howpublished}{Ms. No. B220. Oriental Research Institute, University of Mysore}
       \field{langid}{sanskrit}
       \field{subtitle}{Haṭhasaṅketacandrikā of Sundaradeva}
-      \field{title}{Haṭhasaṃketacandrikā}
+      \field{title}{Haṭhasaṅketacandrikā}
       \keyw{primary}
     \endentry
     \entry{hbp}{misc}{}{}

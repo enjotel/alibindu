@@ -5,16 +5,17 @@
                      '(("memoir" "11pt")))
    (TeX-add-to-alist 'LaTeX-provided-package-options
                      '(("hyphenat" "htt") ("babel" "english") ("caption" "singlelinecheck=false") ("xcolor" "dvipsnames") ("csquotes" "autostyle") ("nowidow" "defaultlines=2" "all") ("biblatex" "backend=biber" "sorting=nyt" "maxnames=99" "style=verbose" "doi=true" "isbn=false" "url=true") ("ekdosis" "teiexport=tidy" "parnotes=true") ("hyperref" "hyperfootnotes=false" "colorlinks=true" "linkcolor=black" "citecolor=black" "urlcolor=black")))
-   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "path")
-   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "url")
-   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "nolinkurl")
-   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperbaseurl")
-   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperimage")
-   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "href")
    (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperref")
+   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "href")
+   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperimage")
+   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "hyperbaseurl")
+   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "nolinkurl")
+   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "url")
+   (add-to-list 'LaTeX-verbatim-macros-with-braces-local "path")
    (add-to-list 'LaTeX-verbatim-macros-with-delims-local "path")
    (TeX-run-style-hooks
     "latex2e"
+    "index-fn"
     "memoir"
     "memoir11"
     "chngcntr"
@@ -22,12 +23,15 @@
     "babel"
     "babel-iast/babel-iast"
     "pdflscape"
+    "afterpage"
     "graphicx"
+    "rotating"
     "url"
     "microtype"
     "lineno"
     "array"
     "tabularx"
+    "multicol"
     "multirow"
     "caption"
     "ragged2e"
@@ -62,6 +66,7 @@
     '("myfn" 1)
     '("lowroman" 1)
     '("uproman" 1)
+    '("tybrow" 1)
     '("sectionmark" 1)
     '("chaptermark" 1)
     "TotalPrintedHeight"
@@ -147,6 +152,7 @@
     "cruxx"
     "unm")
    (LaTeX-add-environments
+    '("tablistcols" 1)
     "itquote"
     "itpars"
     "criticaledition")
@@ -154,6 +160,8 @@
     "intro")
    (LaTeX-add-lengths
     "savedtextfloatsep")
+   (LaTeX-add-array-newcolumntypes
+    "L")
    (LaTeX-add-babel-babelfonts
     "rm")
    (LaTeX-add-xparse-macros
