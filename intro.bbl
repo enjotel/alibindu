@@ -66,17 +66,6 @@
       \range{pages}{16}
       \keyw{seclit}
     \endentry
-    \entry{nepal14}{misc}{}{}
-      \field{sortinit}{Ī}
-      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{NGMPP Reel No. A 471-3. National Archives of Nepal, Kathmandu}
-      \field{langid}{sanskrit}
-      \field{subtitle}{(Śivaprokta) Īśvarasahasranāmastotra}
-      \field{title}{(Śivaprokta) Īśvarasahasranāmastotra}
-      \true{nocite}
-      \keyw{primary}
-    \endentry
     \entry{newcataloguscatalogorum8}{book}{}{}
       \name{author}{3}{}{%
         {{hash=0d37b6efcc7af24f0aefc9fc8335b671}{%
@@ -1274,6 +1263,17 @@
       \field{title}{Indische Handschriften, Teil 18: Die Śāradā-Handschriften der Sammlung Janert der Staatsbibliothek zu Berlin -- Preussischer Kulturbesitz}
       \field{year}{2012}
       \keyw{catalogues}
+    \endentry
+    \entry{nepal14}{misc}{}{}
+      \field{sortinit}{ई}
+      \field{sortinithash}{cd5fd9865cf97060f3fadee3327d4d8f}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{NGMPP Reel No. A 471-3. National Archives of Nepal, Kathmandu}
+      \field{langid}{sanskrit}
+      \field{subtitle}{(Śivaprokta) Īśvarasahasranāmastotra}
+      \field{title}{Īśvarasahasranāmastotra}
+      \true{nocite}
+      \keyw{primary}
     \endentry
     \entry{uttaragita1926}{misc}{}{}
       \name{editor}{1}{}{%
@@ -2689,6 +2689,37 @@
       \verb https://archive.org/details/jk-orl-srinagar-sanskrit
       \endverb
       \keyw{catalogues}
+    \endentry
+    \entry{camatkaracandrika}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=4c56eadb3ccd7810b62742cd23a2e0f4}{%
+           family={Sriramamurti},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Andhra University}%
+      }
+      \strng{namehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{fullhash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{fullhashraw}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{bibnamehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editorbibnamehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editornamehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editorfullhash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editorfullhashraw}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \field{sortinit}{च}
+      \field{sortinithash}{a3ecfc4f329046eba162666840e42793}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Andhra University Series, No. 84}
+      \field{langid}{sanskrit}
+      \field{note}{Waltair}
+      \field{subtitle}{Camatkāracandrikā of Viśveśvarakavicandra}
+      \field{title}{Camatkāracandrikā}
+      \field{year}{1969}
+      \keyw{primary}
     \endentry
     \entry{truschke2016}{book}{}{}
       \name{author}{1}{}{%
@@ -5104,6 +5135,36 @@
       \field{year}{2021}
       \keyw{seclit}
     \endentry
+    \entry{narasimhapurana}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=6a12b6aa9ef6913cbdac9d1254b5453b}{%
+           family={Jena},
+           familyi={J\bibinitperiod},
+           given={Siddheswar},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nag Publishers}%
+      }
+      \strng{namehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{fullhash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{fullhashraw}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{bibnamehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editorbibnamehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editornamehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editorfullhash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editorfullhashraw}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \field{sortinit}{न}
+      \field{sortinithash}{da3fc620e242a8548e94ea7c27dde3a8}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Delhi}
+      \field{subtitle}{Śrīnarasiṃhapurāṇam. The Narasiṃha Purāṇam: Text with English Translation and Notes}
+      \field{title}{Narasiṃhapurāṇa}
+      \field{year}{1987}
+      \keyw{primary}
+    \endentry
     \entry{nadicakra}{misc}{}{}
       \field{sortinit}{ना}
       \field{sortinithash}{a57abdaeaca7991b3e7384cdf1993538}
@@ -5561,6 +5622,33 @@
       \field{title}{Pure Yoga}
       \field{year}{1992}
       \keyw{seclit}
+    \endentry
+    \entry{satkarmapaddhati}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=2472a6ed517a55470d6c4b1cb80f4731}{%
+           family={Panda},
+           familyi={P\bibinitperiod},
+           given={Umakanta},
+           giveni={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{fullhash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{fullhashraw}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{bibnamehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editorbibnamehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editornamehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editorfullhash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editorfullhashraw}{2472a6ed517a55470d6c4b1cb80f4731}
+      \field{sortinit}{पै}
+      \field{sortinithash}{0815242a9cbf9faae18b4a4394844c1c}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Self-published with financial assistance from the Rashtriya Sanskrit Sansthan, New Delhi}
+      \field{langid}{sanskrit}
+      \field{note}{Balasore}
+      \field{title}{Paippalādavaśādiṣaṭkarmapaddhati}
+      \field{year}{2003}
+      \keyw{primary}
     \endentry
     \entry{ramatosana}{misc}{}{}
       \name{editor}{1}{}{%
@@ -13827,17 +13915,6 @@
       \field{year}{2014}
       \keyw{primary}
     \endentry
-    \entry{nepal14}{misc}{}{}
-      \field{sortinit}{Ī}
-      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{NGMPP Reel No. A 471-3. National Archives of Nepal, Kathmandu}
-      \field{langid}{sanskrit}
-      \field{subtitle}{(Śivaprokta) Īśvarasahasranāmastotra}
-      \field{title}{(Śivaprokta) Īśvarasahasranāmastotra}
-      \true{nocite}
-      \keyw{primary}
-    \endentry
     \entry{yogapowers2017}{book}{}{}
       \name{editor}{1}{}{%
         {{hash=e0cc4315f8007b99d8c25c856b97bb6d}{%
@@ -13911,6 +13988,36 @@
       \field{title}{Padmāvat: Mālik Muhammad Jāyasī Kṛt Mahākāvya}
       \field{year}{1998}
       \true{nocite}
+      \keyw{primary}
+    \endentry
+    \entry{narasimhapurana}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=6a12b6aa9ef6913cbdac9d1254b5453b}{%
+           family={Jena},
+           familyi={J\bibinitperiod},
+           given={Siddheswar},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nag Publishers}%
+      }
+      \strng{namehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{fullhash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{fullhashraw}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{bibnamehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editorbibnamehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editornamehash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editorfullhash}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \strng{editorfullhashraw}{6a12b6aa9ef6913cbdac9d1254b5453b}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Delhi}
+      \field{subtitle}{Śrīnarasiṃhapurāṇam. The Narasiṃha Purāṇam: Text with English Translation and Notes}
+      \field{title}{Narasiṃhapurāṇa}
+      \field{year}{1987}
       \keyw{primary}
     \endentry
     \entry{siddharoma}{misc}{}{}
@@ -15848,6 +15955,33 @@
       \field{subtitle}{Le Cœur de la Yoginī. Yoginīhṛdaya, avec le commentaire Dīpikā d'Amṛtānanda. Texte samskrit traduit et annoté.}
       \field{title}{Yoginīhṛdaya}
       \field{year}{1994}
+      \keyw{primary}
+    \endentry
+    \entry{satkarmapaddhati}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=2472a6ed517a55470d6c4b1cb80f4731}{%
+           family={Panda},
+           familyi={P\bibinitperiod},
+           given={Umakanta},
+           giveni={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{fullhash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{fullhashraw}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{bibnamehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editorbibnamehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editornamehash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editorfullhash}{2472a6ed517a55470d6c4b1cb80f4731}
+      \strng{editorfullhashraw}{2472a6ed517a55470d6c4b1cb80f4731}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Self-published with financial assistance from the Rashtriya Sanskrit Sansthan, New Delhi}
+      \field{langid}{sanskrit}
+      \field{note}{Balasore}
+      \field{title}{Paippalādavaśādiṣaṭkarmapaddhati}
+      \field{year}{2003}
       \keyw{primary}
     \endentry
     \entry{pandey1963}{book}{}{}
@@ -17937,6 +18071,37 @@
       \endverb
       \keyw{seclit}
     \endentry
+    \entry{camatkaracandrika}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=4c56eadb3ccd7810b62742cd23a2e0f4}{%
+           family={Sriramamurti},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Andhra University}%
+      }
+      \strng{namehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{fullhash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{fullhashraw}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{bibnamehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editorbibnamehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editornamehash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editorfullhash}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \strng{editorfullhashraw}{4c56eadb3ccd7810b62742cd23a2e0f4}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Andhra University Series, No. 84}
+      \field{langid}{sanskrit}
+      \field{note}{Waltair}
+      \field{subtitle}{Camatkāracandrikā of Viśveśvarakavicandra}
+      \field{title}{Camatkāracandrikā}
+      \field{year}{1969}
+      \keyw{primary}
+    \endentry
     \entry{yogabija}{misc}{}{}
       \name{editor}{1}{}{%
         {{hash=1deff5d35326857bb63879340c1be74f}{%
@@ -19087,6 +19252,17 @@
       \field{langid}{sanskrit}
       \field{subtitle}{Amanaska: King of All Yogas. A Critical Edition and Annotated Translation with a Monographic Introduction}
       \field{title}{Amanaska}
+      \keyw{primary}
+    \endentry
+    \entry{nepal14}{misc}{}{}
+      \field{sortinit}{ई}
+      \field{sortinithash}{cd5fd9865cf97060f3fadee3327d4d8f}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{NGMPP Reel No. A 471-3. National Archives of Nepal, Kathmandu}
+      \field{langid}{sanskrit}
+      \field{subtitle}{(Śivaprokta) Īśvarasahasranāmastotra}
+      \field{title}{Īśvarasahasranāmastotra}
+      \true{nocite}
       \keyw{primary}
     \endentry
     \entry{urmikaula}{misc}{}{}

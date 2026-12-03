@@ -16,5 +16,416 @@
   {}
 \endgroup
 
+
+\refsection{0}
+  \datalist[entry]{sanskrit/global//global/global/global}
+    \entry{nisvasa2015}{misc}{}{}
+      \name{editor}{3}{}{%
+        {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
+           family={Goodall},
+           familyi={G\bibinitperiod},
+           given={Dominic},
+           giveni={D\bibinitperiod}}}%
+        {{hash=beac1113e564369bfc971e3520e5bc83}{%
+           family={Sanderson},
+           familyi={S\bibinitperiod},
+           given={Alexis},
+           giveni={A\bibinitperiod}}}%
+        {{hash=10f0c0b6cd0cabd435041298b61d53c0}{%
+           family={Isaacson},
+           familyi={I\bibinitperiod},
+           given={Harunaga},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{publisher}{3}{%
+        {Institut Français de Pondichéry}%
+        {École française d'Extrême-Orient}%
+        {Asien-Afrika-Institut, Universität Hamburg}%
+      }
+      \strng{namehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{fullhash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{fullhashraw}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{bibnamehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editorbibnamehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editornamehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editorfullhash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editorfullhashraw}{5e5742ea898dceef80ceca362b217c0f}
+      \field{sortinit}{नि}
+      \field{sortinithash}{5e22bb747e2324be05beef66bf20afbf}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Collection Indologie - 128, Early Tantra Series - 1}
+      \field{langid}{sanskrit}
+      \field{note}{Pondicherry}
+      \field{subtitle}{The Earliest Surviving Śaiva Tantra. Vol. I: A Critical Edition and Annotated Translation of the Mūlasūtra, Uttarasūtra and Nayasūtra}
+      \field{title}{Niśvāsatattvasaṃhitā}
+      \field{year}{2015}
+      \keyw{primary}
+    \endentry
+    \entry{ramatosana}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=1bffbea7d86a57af82498f8e0ba5a636}{%
+           family={Vidyāsāgara},
+           familyi={V\bibinitperiod},
+           given={Jīvānanda},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Vidyāsāgara, Jīvānanda}%
+      }
+      \strng{namehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{bibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorbibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editornamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \field{sortinit}{प्}
+      \field{sortinithash}{79925451611d9c51bb24133943e90bdc}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Calcutta}
+      \field{subtitle}{Prāṇatoṣiṇī of Rāmatoṣaṇa}
+      \field{title}{Prāṇatoṣiṇī}
+      \field{year}{1898}
+      \keyw{primary}
+    \endentry
+    \entry{yogacandrika}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=a35eb9f5ec1a91440554ed1f0f9d6fca}{%
+           family={Karnatak},
+           familyi={K\bibinitperiod},
+           given={Vimala},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Chowkhamba Sanskrit Series Office}%
+      }
+      \strng{namehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{bibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorbibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editornamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \field{sortinit}{यो}
+      \field{sortinithash}{848d7712cce7a553a63c3d0dfac1e69c}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Chowkhambā Sanskrit Series, No. 108}
+      \field{langid}{sanskrit}
+      \field{note}{Varanasi}
+      \field{subtitle}{Yogasiddhāntacandrikā of Nārāyaṇatīrtha (A Critical Edition)}
+      \field{title}{Yogasiddhāntacandrikā}
+      \field{year}{2000}
+      \keyw{primary}
+    \endentry
+    \entry{birch2014}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=9d71a355381fe882ea730ea2133cbcb7}{%
+           family={Birch},
+           familyi={B\bibinitperiod},
+           given={Jason},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{fullhash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{fullhashraw}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{bibnamehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authorbibnamehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authornamehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authorfullhash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authorfullhashraw}{9d71a355381fe882ea730ea2133cbcb7}
+      \field{sortinit}{रा}
+      \field{sortinithash}{d376b571c49e5569dbb8247ad95c67b6}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Hindu Studies}
+      \field{langid}{sanskrit}
+      \field{number}{3}
+      \field{title}{Rājayoga: Reincarnations of the King of All Yogas}
+      \field{volume}{17}
+      \field{year}{2014}
+      \field{pages}{399\bibrangedash 442}
+      \range{pages}{44}
+      \keyw{seclit}
+    \endentry
+    \entry{sarvangayoga}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=bad728c888298d636658fff59c460a8a}{%
+           family={Misra},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Kitabghar}%
+      }
+      \strng{namehash}{bad728c888298d636658fff59c460a8a}
+      \strng{fullhash}{bad728c888298d636658fff59c460a8a}
+      \strng{fullhashraw}{bad728c888298d636658fff59c460a8a}
+      \strng{bibnamehash}{bad728c888298d636658fff59c460a8a}
+      \strng{editorbibnamehash}{bad728c888298d636658fff59c460a8a}
+      \strng{editornamehash}{bad728c888298d636658fff59c460a8a}
+      \strng{editorfullhash}{bad728c888298d636658fff59c460a8a}
+      \strng{editorfullhashraw}{bad728c888298d636658fff59c460a8a}
+      \field{sortinit}{स}
+      \field{sortinithash}{47f6bfbc16cd423ef0b5b33988bb2241}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Delhi}
+      \field{subtitle}{Sarvāṅgayogapradīpikā in the Sundargranthāvalī}
+      \field{title}{Sarvāṅgayogapradīpikā}
+      \field{year}{1992}
+      \keyw{primary}
+    \endentry
+    \entry{ssplonavla}{misc}{}{}
+      \name{editor}{2}{}{%
+        {{hash=a8fd9ed37648f6d67da8bb9eea3e73ce}{%
+           family={Gharote},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=56318a2403e91f7afa7e1ebe3917a5f1}{%
+           family={Pai},
+           familyi={P\bibinitperiod},
+           given={G.\bibnamedelimi K.},
+           giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {The Lonavla Yoga Institute}%
+      }
+      \strng{namehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{bibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorbibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editornamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \field{sortinit}{सि}
+      \field{sortinithash}{19af46e905e1ee6c3328a25123ab0429}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Lonavla}
+      \field{subtitle}{Siddhasiddhāntapaddhatiḥ: A treatise on the Nātha philosophy by Gorakṣanātha}
+      \field{title}{Siddhasiddhāntapaddhati}
+      \field{year}{2010}
+      \keyw{primary}
+    \endentry
+  \enddatalist
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{birch2014}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=9d71a355381fe882ea730ea2133cbcb7}{%
+           family={Birch},
+           familyi={B\bibinitperiod},
+           given={Jason},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{fullhash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{fullhashraw}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{bibnamehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authorbibnamehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authornamehash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authorfullhash}{9d71a355381fe882ea730ea2133cbcb7}
+      \strng{authorfullhashraw}{9d71a355381fe882ea730ea2133cbcb7}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Hindu Studies}
+      \field{langid}{sanskrit}
+      \field{number}{3}
+      \field{title}{Rājayoga: Reincarnations of the King of All Yogas}
+      \field{volume}{17}
+      \field{year}{2014}
+      \field{pages}{399\bibrangedash 442}
+      \range{pages}{44}
+      \keyw{seclit}
+    \endentry
+    \entry{ssplonavla}{misc}{}{}
+      \name{editor}{2}{}{%
+        {{hash=a8fd9ed37648f6d67da8bb9eea3e73ce}{%
+           family={Gharote},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=56318a2403e91f7afa7e1ebe3917a5f1}{%
+           family={Pai},
+           familyi={P\bibinitperiod},
+           given={G.\bibnamedelimi K.},
+           giveni={G\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {The Lonavla Yoga Institute}%
+      }
+      \strng{namehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{fullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{bibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorbibnamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editornamehash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhash}{6d576c43ed756fb944b4211349d15bf6}
+      \strng{editorfullhashraw}{6d576c43ed756fb944b4211349d15bf6}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Lonavla}
+      \field{subtitle}{Siddhasiddhāntapaddhatiḥ: A treatise on the Nātha philosophy by Gorakṣanātha}
+      \field{title}{Siddhasiddhāntapaddhati}
+      \field{year}{2010}
+      \keyw{primary}
+    \endentry
+    \entry{nisvasa2015}{misc}{}{}
+      \name{editor}{3}{}{%
+        {{hash=10f29d8b6d6fc551f7bbe6f907ce168b}{%
+           family={Goodall},
+           familyi={G\bibinitperiod},
+           given={Dominic},
+           giveni={D\bibinitperiod}}}%
+        {{hash=beac1113e564369bfc971e3520e5bc83}{%
+           family={Sanderson},
+           familyi={S\bibinitperiod},
+           given={Alexis},
+           giveni={A\bibinitperiod}}}%
+        {{hash=10f0c0b6cd0cabd435041298b61d53c0}{%
+           family={Isaacson},
+           familyi={I\bibinitperiod},
+           given={Harunaga},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{publisher}{3}{%
+        {Institut Français de Pondichéry}%
+        {École française d'Extrême-Orient}%
+        {Asien-Afrika-Institut, Universität Hamburg}%
+      }
+      \strng{namehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{fullhash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{fullhashraw}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{bibnamehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editorbibnamehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editornamehash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editorfullhash}{5e5742ea898dceef80ceca362b217c0f}
+      \strng{editorfullhashraw}{5e5742ea898dceef80ceca362b217c0f}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Collection Indologie - 128, Early Tantra Series - 1}
+      \field{langid}{sanskrit}
+      \field{note}{Pondicherry}
+      \field{subtitle}{The Earliest Surviving Śaiva Tantra. Vol. I: A Critical Edition and Annotated Translation of the Mūlasūtra, Uttarasūtra and Nayasūtra}
+      \field{title}{Niśvāsatattvasaṃhitā}
+      \field{year}{2015}
+      \keyw{primary}
+    \endentry
+    \entry{yogacandrika}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=a35eb9f5ec1a91440554ed1f0f9d6fca}{%
+           family={Karnatak},
+           familyi={K\bibinitperiod},
+           given={Vimala},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Chowkhamba Sanskrit Series Office}%
+      }
+      \strng{namehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{fullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{bibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorbibnamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editornamehash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhash}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \strng{editorfullhashraw}{a35eb9f5ec1a91440554ed1f0f9d6fca}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Chowkhambā Sanskrit Series, No. 108}
+      \field{langid}{sanskrit}
+      \field{note}{Varanasi}
+      \field{subtitle}{Yogasiddhāntacandrikā of Nārāyaṇatīrtha (A Critical Edition)}
+      \field{title}{Yogasiddhāntacandrikā}
+      \field{year}{2000}
+      \keyw{primary}
+    \endentry
+    \entry{sarvangayoga}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=bad728c888298d636658fff59c460a8a}{%
+           family={Misra},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Kitabghar}%
+      }
+      \strng{namehash}{bad728c888298d636658fff59c460a8a}
+      \strng{fullhash}{bad728c888298d636658fff59c460a8a}
+      \strng{fullhashraw}{bad728c888298d636658fff59c460a8a}
+      \strng{bibnamehash}{bad728c888298d636658fff59c460a8a}
+      \strng{editorbibnamehash}{bad728c888298d636658fff59c460a8a}
+      \strng{editornamehash}{bad728c888298d636658fff59c460a8a}
+      \strng{editorfullhash}{bad728c888298d636658fff59c460a8a}
+      \strng{editorfullhashraw}{bad728c888298d636658fff59c460a8a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Delhi}
+      \field{subtitle}{Sarvāṅgayogapradīpikā in the Sundargranthāvalī}
+      \field{title}{Sarvāṅgayogapradīpikā}
+      \field{year}{1992}
+      \keyw{primary}
+    \endentry
+    \entry{ramatosana}{misc}{}{}
+      \name{editor}{1}{}{%
+        {{hash=1bffbea7d86a57af82498f8e0ba5a636}{%
+           family={Vidyāsāgara},
+           familyi={V\bibinitperiod},
+           given={Jīvānanda},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Vidyāsāgara, Jīvānanda}%
+      }
+      \strng{namehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{fullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{bibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorbibnamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editornamehash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhash}{1bffbea7d86a57af82498f8e0ba5a636}
+      \strng{editorfullhashraw}{1bffbea7d86a57af82498f8e0ba5a636}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{sanskrit}
+      \field{note}{Calcutta}
+      \field{subtitle}{Prāṇatoṣiṇī of Rāmatoṣaṇa}
+      \field{title}{Prāṇatoṣiṇī}
+      \field{year}{1898}
+      \keyw{primary}
+    \endentry
+  \enddatalist
+\endrefsection
 \endinput
 

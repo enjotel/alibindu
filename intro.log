@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.4.13)  2 DEC 2026 16:12
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2024)  (format=lualatex 2024.4.13)  3 DEC 2026 14:17
  restricted system commands enabled.
 **intro.tex
 (./intro.tex
@@ -2092,7 +2092,7 @@ age=dflt;+tlig;family=rm;"
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 LaTeX Font Info:    Font shape `TU/Sanskrit2003(1)/m/n' will be
-(Font)              scaled to size 14.23502pt on input line 1854.
+(Font)              scaled to size 14.23502pt on input line 1861.
 
 (/usr/local/texlive/2024/texmf-dist/tex/generic/hyph-utf8/loadhyph/loadhyph-sa.
 tex UTF-8 Sanskrit hyphenation patterns
@@ -3458,11 +3458,6 @@ Overfull \hbox (0.71172pt too wide) detected at line 57251
  []
 
 
-Overfull \hbox (0.64603pt too wide) detected at line 57252
- \TU/Vollkorn(0)/m/n/10.95 520
- []
-
-
 Overfull \hbox (0.44894pt too wide) detected at line 57253
  \TU/Vollkorn(0)/m/n/10.95 534
  []
@@ -3590,109 +3585,110 @@ Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             Lettrine height = 21.82771pt (T);
 (lettrine.sty)             reported on input line 291.
  [12]
-Underfull \hbox (badness 10000) in paragraph at lines 297--299
+Underfull \hbox (badness 10000) in paragraph at lines 299--301
 
  []
 
 
-Underfull \hbox (badness 3049) in paragraph at lines 297--299
+Underfull \hbox (badness 3049) in paragraph at lines 299--301
 \TU/Vollkorn(0)/m/n/10.95 Now, the method of Rā-jayoga is laid down. This is th
 e
  []
 
 [13] [14] [15] [16]
-Underfull \hbox (badness 2951) in paragraph at lines 320--321
+Underfull \hbox (badness 2951) in paragraph at lines 322--323
 \TU/Vollkorn(0)/m/n/10.95 2 || \TU/Vollkorn(0)/m/it/10.95 ativip-ulā mṛdūt-t
 aracha-da-vatī śayyā \TU/Vollkorn(0)/m/n/10.95 3 || \TU/Vollkorn(0)/m/it/10.
 95 pad-minī tāruṇya-vatī
  []
 
 [17] [18]
-Underfull \hbox (badness 10000) in paragraph at lines 352--353
+Underfull \hbox (badness 10000) in paragraph at lines 354--355
 []\TU/Vollkorn(0)/m/it/10.95 vilās-inīnāṃ manohārigī-taśravaṇāt \TU/
 Vollkorn(0)/m/n/10.95 || \TU/Vollkorn(0)/m/it/10.95 atisun-darakāminīnāṃ r
 ū-
  []
 
 
-Underfull \hbox (badness 2205) in paragraph at lines 352--353
+Underfull \hbox (badness 2205) in paragraph at lines 354--355
 \TU/Vollkorn(0)/m/n/10.95 | \TU/Vollkorn(0)/m/it/10.95 tādṛśāt svā-danāt \TU/Vollkorn(0)/m/n/10.95 || \TU/Vollkorn(0)/m/it/10.95 anekade
 śānāṃ sād-hvasād-hus-thā-nadarśanāt \TU/Vollkorn(0)/m/n/10.95 ||
  []
 
 
-Underfull \hbox (badness 1205) in paragraph at lines 352--353
+Underfull \hbox (badness 1205) in paragraph at lines 354--355
 \TU/Vollkorn(0)/m/it/10.95 mag-naṃ bha-vati \TU/Vollkorn(0)/m/n/10.95 || \TU/
 Vollkorn(0)/m/it/10.95 tena pu-ruṣeṇa dṛṣṭiḥ sthirā kar-tavyā \TU
 /Vollkorn(0)/m/n/10.95 | \TU/Vollkorn(0)/m/it/10.95 āsanaṃ
  []
 
 
-Underfull \hbox (badness 1668) in paragraph at lines 352--353
+Underfull \hbox (badness 1668) in paragraph at lines 354--355
 \TU/Vollkorn(0)/m/it/10.95 dṛḍhaṃ kar-tavyaṃ \TU/Vollkorn(0)/m/n/10.95 
 | \TU/Vollkorn(0)/m/it/10.95 pa-vanaḥ sthi-raḥ kar-tavyaḥ \TU/Vollkorn(0)
 /m/n/10.95 | \TU/Vollkorn(0)/m/it/10.95 etādṛśaḥ kaścin
  []
 
 [19] [20] [21] [22]
-<pics/royalyogi2.jpg, id=1428, 585.18625pt x 803.0pt>
+<pics/royalyogi2.jpg, id=1429, 585.18625pt x 803.0pt>
 File: pics/royalyogi2.jpg Graphic file (type jpg)
 <use pics/royalyogi2.jpg>
-Package luatex.def Info: pics/royalyogi2.jpg  used on input line 387.
-(luatex.def)             Requested size: 284.00108pt x 389.72409pt.
-<pics/royalyogi1.jpg, id=1430, 1445.4pt x 2055.68pt>
+Package luatex.def Info: pics/royalyogi2.jpg  used on input line 389.
+(luatex.def)             Requested size: 230.74783pt x 316.63628pt.
+ [23]
+<pics/royalyogi1.jpg, id=1444, 1445.4pt x 2055.68pt>
 File: pics/royalyogi1.jpg Graphic file (type jpg)
 <use pics/royalyogi1.jpg>
-Package luatex.def Info: pics/royalyogi1.jpg  used on input line 396.
-(luatex.def)             Requested size: 284.00108pt x 403.91429pt.
-<pics/royalyogi3.jpg, id=1432, 1606.0pt x 1059.96pt>
+Package luatex.def Info: pics/royalyogi1.jpg  used on input line 398.
+(luatex.def)             Requested size: 230.74783pt x 328.1627pt.
+<pics/royalyogi3.jpg, id=1446, 1606.0pt x 1059.96pt>
 File: pics/royalyogi3.jpg Graphic file (type jpg)
 <use pics/royalyogi3.jpg>
-Package luatex.def Info: pics/royalyogi3.jpg  used on input line 405.
+Package luatex.def Info: pics/royalyogi3.jpg  used on input line 407.
 (luatex.def)             Requested size: 355.0pt x 234.29173pt.
- [23] [24<./pics/royalyogi2.jpg>] [25<./pics/royalyogi1.jpg>] [26<./pics/royalyo
-gi3.jpg>]
+ [24<./pics/royalyogi2.jpg>] [25<./pics/royalyogi1.jpg>] [26<./pics/royalyogi3.j
+pg>]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (T);
-(lettrine.sty)             reported on input line 414.
+(lettrine.sty)             reported on input line 416.
 LaTeX Font Info:    Font shape `TU/Vollkorn(0)/bx/n' in size <12> not available
 
 (Font)              Font shape `TU/Vollkorn(0)/b/n' tried instead on input line
- 416.
+ 418.
  [27
 
 ] [28] [29]
-Underfull \hbox (badness 1552) in paragraph at lines 470--471
+Underfull \hbox (badness 1552) in paragraph at lines 472--473
 []\TU/Vollkorn(0)/m/it/10.95 iti parama-haṃsyāṃ śrīrā-macaṃ-dravirac-i
 tāyāṃ
  []
 
 [30]
-Underfull \hbox (badness 10000) in paragraph at lines 486--487
+Underfull \hbox (badness 10000) in paragraph at lines 488--489
 []\TU/Vollkorn(0)/m/it/10.95 iti rā-jayoge candra-paramahaṃsa-pari-pūrṇa-
  []
 
 
-Underfull \hbox (badness 6978) in paragraph at lines 486--487
+Underfull \hbox (badness 6978) in paragraph at lines 488--489
 \TU/Vollkorn(0)/m/it/10.95 pīṭha-māhātmya-prākāśakaḥ binduyo-gaḥ sam
 āp-taḥ \TU/Vollkorn(0)/m/n/10.95 || \TU/Vollkorn(0)/m/it/10.95 śub-ham astu \TU/Vollkorn(0)/m/n/10.95 || \TU/Vollkorn(0)/m/it/10.95 iti
  []
 
 [31]
-Overfull \hbox (0.13217pt too wide) in paragraph at lines 501--503
+Overfull \hbox (0.13217pt too wide) in paragraph at lines 503--505
 [][]$\TU/Vollkorn(0)/m/n/10.95 h t t p s : / / w w w . p a n d u l i p i p a t 
 a l a . n i c . i n / m a n u s / s e a r c h - v i e w ? i d = M z A z M j
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 504--505
+Underfull \hbox (badness 10000) in paragraph at lines 506--507
 \TU/Vollkorn(0)/m/it/10.95 masaṃ-vat-sare vai śākhavadya 10 sthi-ravārī na
 r-madā tirītichamāṃḍe
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 504--505
+Underfull \hbox (badness 10000) in paragraph at lines 506--507
 \TU/Vollkorn(0)/m/it/10.95 varā-maśaṃkarabaḍavopanā-makamāhade-vakarena likhi-ta
 ṃ śake 1730
  []
@@ -3704,126 +3700,126 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <17.28> on input line 1.
 [32]
-Underfull \hbox (badness 1552) in paragraph at lines 519--520
+Underfull \hbox (badness 1552) in paragraph at lines 521--522
 []\TU/Vollkorn(0)/m/it/10.95 iti parama-haṃsyāṃ srīrā-macaṃ-dravirac-it
 āyāṃ
  []
 
 
-Underfull \hbox (badness 5288) in paragraph at lines 519--520
+Underfull \hbox (badness 5288) in paragraph at lines 521--522
 \TU/Vollkorn(0)/m/it/10.95 tṛtīyābud-havāsare \TU/Vollkorn(0)/m/n/10.95 || \TU/Vollkorn(0)/m/it/10.95 li
 ṣi-taṃ śrīdikṣi-takalānāth tat pu-treṇa caṃ-dra-mani
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 536--537
+Underfull \hbox (badness 10000) in paragraph at lines 538--539
 []\TU/Vollkorn(0)/m/it/10.95 iti śrīrā-macaṃ-dra-parama-haṃsavirāc-i-tas
  tatv-
  []
 
 [33] [34]
-Underfull \hbox (badness 10000) in paragraph at lines 571--572
+Underfull \hbox (badness 10000) in paragraph at lines 573--574
 []\TU/Vollkorn(0)/m/it/10.95 iti rā-ja-macaṃ-dra-para-haṃsaviracites tatv-a
 biṃ-
  []
 
 [35]
-Underfull \hbox (badness 10000) in paragraph at lines 588--589
-
- []
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 590--591
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 592--594
+Underfull \hbox (badness 10000) in paragraph at lines 592--593
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 594--596
 
  []
 
 [36] [37] [38]
-Underfull \hbox (badness 1137) in paragraph at lines 624--625
+Underfull \hbox (badness 1137) in paragraph at lines 626--627
 []\TU/Vollkorn(0)/m/n/10.95 NGMCP cat-a-logues an-other scan of the same manuscr
 ipt un-der
  []
 
 [39]
-Underfull \hbox (badness 10000) in paragraph at lines 627--628
-
- []
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 629--630
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 631--633
+Underfull \hbox (badness 10000) in paragraph at lines 631--632
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 651--651
+Underfull \hbox (badness 10000) in paragraph at lines 633--635
 
  []
 
 
-Underfull \hbox (badness 1675) in paragraph at lines 651--651
+Underfull \hbox (badness 10000) in paragraph at lines 653--653
+
+ []
+
+
+Underfull \hbox (badness 1675) in paragraph at lines 653--653
 \TU/Vollkorn(0)/m/n/9 Jyeṣṭhā, in the [Nepal Saṃ-vat] year 712 [un-der-st
 ood as the cur-rent year;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 651--651
+Underfull \hbox (badness 10000) in paragraph at lines 653--653
 
  []
 
 [40]
-Underfull \hbox (badness 1371) in paragraph at lines 656--657
+Underfull \hbox (badness 1371) in paragraph at lines 658--659
 []\TU/Vollkorn(0)/m/n/10.95 Bhan-darkar Ori-en-tal Re-search In-sti-tute (BORI)[], Pune[]; see
  []
 
 [41]
-Underfull \hbox (badness 10000) in paragraph at lines 666--667
+Underfull \hbox (badness 10000) in paragraph at lines 668--669
 []\TU/Vollkorn(0)/m/it/10.95 iti śrīrā-macaṃ-dra-parama-haṃsavirac-i-tas tatv-
  []
 
 [42] [43] [44]
-Underfull \hbox (badness 10000) in paragraph at lines 729--730
-
- []
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 731--732
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 733--735
+Underfull \hbox (badness 10000) in paragraph at lines 733--734
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 735--737
 
  []
 
 [45] [46]
-Underfull \hbox (badness 10000) in paragraph at lines 753--754
+Underfull \hbox (badness 10000) in paragraph at lines 755--756
 []\TU/Vollkorn(0)/m/it/10.95 iti parama-haṃsasaṃhitāyāṃ haṃsyāṃ sr
 īrā-
  []
 
 [47] [48] [49] [50]
-Underfull \hbox (badness 2426) in paragraph at lines 795--796
+Underfull \hbox (badness 2426) in paragraph at lines 797--798
 []\TU/Vollkorn(0)/m/n/10.95 How, then, did the other ti-tles come into be-ing? 
 Sun-da-radeva’s[]
  []
 
 [51] [52]
-Underfull \hbox (badness 1147) in paragraph at lines 811--812
+Underfull \hbox (badness 1147) in paragraph at lines 813--814
 []\TU/Vollkorn(0)/m/n/10.95 The ex-is-tence of so many vari-ants of the ti-tle 
 in the fi-nal rubrics,
  []
 
 
-Underfull \hbox (badness 1448) in paragraph at lines 811--812
+Underfull \hbox (badness 1448) in paragraph at lines 813--814
 \TU/Vollkorn(0)/m/n/10.95 manuscript cover pages, and cat-a-logue en-tries can 
 most plau-si-bly be
  []
@@ -3831,20 +3827,20 @@ most plau-si-bly be
 
 warning  (file pics/titel-hypothese.pdf) (pdf inclusion): PDF inclusion: found P
 DF version '1.6', but at most version '1.5' allowed
-<pics/titel-hypothese.pdf, id=1590, 845.04684pt x 597.50787pt>
+<pics/titel-hypothese.pdf, id=1593, 845.04684pt x 597.50787pt>
 File: pics/titel-hypothese.pdf Graphic file (type pdf)
 <use pics/titel-hypothese.pdf>
-Package luatex.def Info: pics/titel-hypothese.pdf  used on input line 817.
+Package luatex.def Info: pics/titel-hypothese.pdf  used on input line 819.
 (luatex.def)             Requested size: 355.0pt x 251.00629pt.
 [53]
-<pics/colosynop.pdf, id=1597, 437.4744pt x 177.50314pt>
+<pics/colosynop.pdf, id=1600, 437.4744pt x 177.50314pt>
 File: pics/colosynop.pdf Graphic file (type pdf)
 <use pics/colosynop.pdf>
-Package luatex.def Info: pics/colosynop.pdf  used on input line 853.
+Package luatex.def Info: pics/colosynop.pdf  used on input line 855.
 (luatex.def)             Requested size: 541.4413pt x 219.68721pt.
  [54<./pics/titel-hypothese.pdf>] [55<./pics/colosynop.pdf>] [56] [57]
 [58] [59] [60] [61] [62] [63] [64] [65] [66] [67]
-Underfull \hbox (badness 10000) in paragraph at lines 974--975
+Underfull \hbox (badness 10000) in paragraph at lines 976--977
 []\TU/Vollkorn(0)/m/n/10.95 The \TU/Vollkorn(0)/m/it/10.95 Haṭhasaṅke-ta-can
 -drikā[] \TU/Vollkorn(0)/m/n/10.95 is an ex-ceed-ingly com-pre-hen-sive com-
  []
@@ -3853,79 +3849,79 @@ Underfull \hbox (badness 10000) in paragraph at lines 974--975
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (T);
-(lettrine.sty)             reported on input line 1001.
+(lettrine.sty)             reported on input line 1003.
  [72]
-<pics/synoptic3.pdf, id=1734, 207.19408pt x 109.24815pt>
+<pics/synoptic3.pdf, id=1737, 207.19408pt x 109.24815pt>
 File: pics/synoptic3.pdf Graphic file (type pdf)
 <use pics/synoptic3.pdf>
-Package luatex.def Info: pics/synoptic3.pdf  used on input line 1011.
+Package luatex.def Info: pics/synoptic3.pdf  used on input line 1013.
 (luatex.def)             Requested size: 230.75322pt x 121.67029pt.
  [73] [74<./pics/synoptic3.pdf>]
-<pics/vexclude.pdf, id=1752, 279.43396pt x 245.74811pt>
+<pics/vexclude.pdf, id=1755, 279.43396pt x 245.74811pt>
 File: pics/vexclude.pdf Graphic file (type pdf)
 <use pics/vexclude.pdf>
-Package luatex.def Info: pics/vexclude.pdf  used on input line 1040.
+Package luatex.def Info: pics/vexclude.pdf  used on input line 1042.
 (luatex.def)             Requested size: 355.03065pt x 312.23161pt.
  [75<./pics/vexclude.pdf>]
-<pics/bindefehlerbeta.pdf, id=1770, 342.65013pt x 109.24815pt>
+<pics/bindefehlerbeta.pdf, id=1773, 342.65013pt x 109.24815pt>
 File: pics/bindefehlerbeta.pdf Graphic file (type pdf)
 <use pics/bindefehlerbeta.pdf>
-Package luatex.def Info: pics/bindefehlerbeta.pdf  used on input line 1096.
+Package luatex.def Info: pics/bindefehlerbeta.pdf  used on input line 1098.
 (luatex.def)             Requested size: 541.43353pt x 172.62685pt.
  [76<./pics/bindefehlerbeta.pdf>]
-Underfull \hbox (badness 1009) in paragraph at lines 1105--1106
+Underfull \hbox (badness 1009) in paragraph at lines 1107--1108
 []\OML/cmm/m/it/10.95 \TU/Vollkorn(0)/b/n/10.95 -hyparchetype\TU/Vollkorn(0)/m
 /n/10.95 : Wit-ness []N$[][]$ is ei-ther the ex-em-plar of []N$[][]$ or both
  []
 
-<pics/n1n2.pdf, id=1788, 274.92712pt x 109.24815pt>
+<pics/n1n2.pdf, id=1791, 274.92712pt x 109.24815pt>
 File: pics/n1n2.pdf Graphic file (type pdf)
 <use pics/n1n2.pdf>
-Package luatex.def Info: pics/n1n2.pdf  used on input line 1109.
+Package luatex.def Info: pics/n1n2.pdf  used on input line 1111.
 (luatex.def)             Requested size: 355.02242pt x 141.07571pt.
 [77
 
 
 ]
-<pics/ju1.pdf, id=1794, 283.95084pt x 109.24815pt>
+<pics/ju1.pdf, id=1797, 283.95084pt x 109.24815pt>
 File: pics/ju1.pdf Graphic file (type pdf)
 <use pics/ju1.pdf>
-Package luatex.def Info: pics/ju1.pdf  used on input line 1130.
+Package luatex.def Info: pics/ju1.pdf  used on input line 1132.
 (luatex.def)             Requested size: 355.01566pt x 136.58984pt.
-<pics/dk1.pdf, id=1795, 261.3765pt x 109.24815pt>
+<pics/dk1.pdf, id=1798, 261.3765pt x 109.24815pt>
 File: pics/dk1.pdf Graphic file (type pdf)
 <use pics/dk1.pdf>
-Package luatex.def Info: pics/dk1.pdf  used on input line 1151.
+Package luatex.def Info: pics/dk1.pdf  used on input line 1153.
 (luatex.def)             Requested size: 301.74918pt x 126.12282pt.
  [78<./pics/n1n2.pdf>] [79<./pics/ju1.pdf><./pics/dk1.pdf>]
-<pics/u2andbeta.pdf, id=1838, 238.80217pt x 109.24815pt>
+<pics/u2andbeta.pdf, id=1841, 238.80217pt x 109.24815pt>
 File: pics/u2andbeta.pdf Graphic file (type pdf)
 <use pics/u2andbeta.pdf>
-Package luatex.def Info: pics/u2andbeta.pdf  used on input line 1174.
+Package luatex.def Info: pics/u2andbeta.pdf  used on input line 1176.
 (luatex.def)             Requested size: 284.02505pt x 129.93689pt.
-<pics/bl.pdf, id=1839, 247.82588pt x 109.24815pt>
+<pics/bl.pdf, id=1842, 247.82588pt x 109.24815pt>
 File: pics/bl.pdf Graphic file (type pdf)
 <use pics/bl.pdf>
-Package luatex.def Info: pics/bl.pdf  used on input line 1195.
+Package luatex.def Info: pics/bl.pdf  used on input line 1197.
 (luatex.def)             Requested size: 284.01433pt x 125.20097pt.
  [80<./pics/u2andbeta.pdf>]
 LaTeX Font Info:    Font shape `TU/Vollkorn(0)/bx/it' in size <12> not availabl
 e
 (Font)              Font shape `TU/Vollkorn(0)/b/it' tried instead on input lin
-e 1220.
+e 1222.
  [81<./pics/bl.pdf>] [82] [83] [84]
-<pics/paup1.png, id=1894, 821.9508pt x 393.1488pt>
+<pics/paup1.png, id=1897, 821.9508pt x 393.1488pt>
 File: pics/paup1.png Graphic file (type png)
 <use pics/paup1.png>
-Package luatex.def Info: pics/paup1.png  used on input line 1245.
+Package luatex.def Info: pics/paup1.png  used on input line 1247.
 (luatex.def)             Requested size: 514.74892pt x 246.2093pt.
  [85
 
 <./pics/paup1.png>]
-<pics/paup2.png, id=1899, 802.6788pt x 401.8212pt>
+<pics/paup2.png, id=1902, 802.6788pt x 401.8212pt>
 File: pics/paup2.png Graphic file (type png)
 <use pics/paup2.png>
-Package luatex.def Info: pics/paup2.png  used on input line 1253.
+Package luatex.def Info: pics/paup2.png  used on input line 1255.
 (luatex.def)             Requested size: 514.74892pt x 257.6981pt.
  [86
 
@@ -3933,28 +3929,28 @@ Package luatex.def Info: pics/paup2.png  used on input line 1253.
 <./pics/paup2.png>] [87
 
 ] [88]
-<pics/final-nj-unrooted.png, id=1925, 406.1574pt x 358.4592pt>
+<pics/final-nj-unrooted.png, id=1928, 406.1574pt x 358.4592pt>
 File: pics/final-nj-unrooted.png Graphic file (type png)
 <use pics/final-nj-unrooted.png>
-Package luatex.def Info: pics/final-nj-unrooted.png  used on input line 1269.
+Package luatex.def Info: pics/final-nj-unrooted.png  used on input line 1271.
 (luatex.def)             Requested size: 355.0pt x 313.30643pt.
  [89
 
 <./pics/final-nj-unrooted.png>]
-<pics/final-nj-midpointroot.png, id=1930, 366.168pt x 256.7994pt>
+<pics/final-nj-midpointroot.png, id=1933, 366.168pt x 256.7994pt>
 File: pics/final-nj-midpointroot.png Graphic file (type png)
 <use pics/final-nj-midpointroot.png>
 Package luatex.def Info: pics/final-nj-midpointroot.png  used on input line 127
-6.
+8.
 (luatex.def)             Requested size: 355.0pt x 248.97363pt.
  [90
 
 
 <./pics/final-nj-midpointroot.png>]
-<pics/nj-perspec.png, id=1935, 757.3896pt x 344.9688pt>
+<pics/nj-perspec.png, id=1939, 757.3896pt x 344.9688pt>
 File: pics/nj-perspec.png Graphic file (type png)
 <use pics/nj-perspec.png>
-Package luatex.def Info: pics/nj-perspec.png  used on input line 1285.
+Package luatex.def Info: pics/nj-perspec.png  used on input line 1287.
 (luatex.def)             Requested size: 496.99783pt x 226.36942pt.
  [91
 
@@ -3962,26 +3958,26 @@ Package luatex.def Info: pics/nj-perspec.png  used on input line 1285.
 <./pics/nj-perspec.png>] [92
 
 ]
-<pics/minspan-final-P-distance.png, id=1948, 308.8338pt x 250.536pt>
+<pics/minspan-final-P-distance.png, id=1951, 308.8338pt x 250.536pt>
 File: pics/minspan-final-P-distance.png Graphic file (type png)
 <use pics/minspan-final-P-distance.png>
 Package luatex.def Info: pics/minspan-final-P-distance.png  used on input line 
-1297.
+1299.
 (luatex.def)             Requested size: 355.0pt x 288.00328pt.
  [93
 
 <./pics/minspan-final-P-distance.png>]
 warning  (file pics/stemma.pdf) (pdf inclusion): PDF inclusion: found PDF versio
 n '1.6', but at most version '1.5' allowed
-<pics/stemma.pdf, id=1953, 845.04684pt x 597.50787pt>
+<pics/stemma.pdf, id=1956, 845.04684pt x 597.50787pt>
 File: pics/stemma.pdf Graphic file (type pdf)
 <use pics/stemma.pdf>
-Package luatex.def Info: pics/stemma.pdf  used on input line 1306.
+Package luatex.def Info: pics/stemma.pdf  used on input line 1308.
 (luatex.def)             Requested size: 355.0pt x 251.00629pt.
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (T);
-(lettrine.sty)             reported on input line 1315.
+(lettrine.sty)             reported on input line 1317.
 [94
 
 <./pics/stemma.pdf>] [95] [96] [97] [98] [99] [100] [101] [102] [103]
@@ -3993,10 +3989,10 @@ Package lettrine.sty Info: Targeted height = 21.8278pt
 LaTeX Font Info:    Font shape `TU/Vollkorn(0)/bx/it' in size <24.88> not avail
 able
 (Font)              Font shape `TU/Vollkorn(0)/b/it' tried instead on input lin
-e 1459.
+e 1461.
  [105]
 LaTeX Font Info:    Font shape `TU/Sanskrit2003(1)/m/n' will be
-(Font)              scaled to size 11.70003pt on input line 1597.
+(Font)              scaled to size 11.70003pt on input line 1599.
 LaTeX Font Info:    Font shape `TU/Vollkorn(0)/bx/n' in size <9> not available
 (Font)              Font shape `TU/Vollkorn(0)/b/n' tried instead on input line
  1.
@@ -4008,11 +4004,15 @@ LaTeX Font Warning: Font shape `TU/Sanskrit2003(1)/bx/n' undefined
 [106
 
 ] [107]
+
+Package ekdosis Warning: "tyb audience" is not a valid xml:id. 
+(ekdosis)                Please pick another id. on input line 1.
+
 LaTeX Font Info:    Font shape `TU/Sanskrit2003(1)/bx/n' will be
 (Font)              scaled to size 11.70003pt on input line 1.
- [108] [109] [110] [111] [112] [113] [114] [115] [116] [117]
-[118] [119] [120] [121] [122] [123]
-Overfull \hbox (0.9703pt too wide) in paragraph at lines 3609--3609
+[108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119]
+[120] [121] [122] [123]
+Overfull \hbox (0.9703pt too wide) in paragraph at lines 3611--3611
 \TU/Sanskrit2003(1)/m/n/10.95 क्यते। [][]अस्या [][]म
 ूर्ते[][]र्ध्यानकारणात्स्वर्
 ग[][]पातालाकाशमनुष्यगन्धर्वक
@@ -4061,13 +4061,13 @@ Package microtype Info: Loading generic protrusion settings for font family
 [148] [149] [150] [151] [152] [153] [154] [155]
 
 LaTeX Font Warning: Font shape `TU/Sanskrit2003(1)/m/it' undefined
-(Font)              using `TU/Sanskrit2003(1)/m/n' instead on input line 7751.
+(Font)              using `TU/Sanskrit2003(1)/m/n' instead on input line 7753.
 
 LaTeX Font Info:    Font shape `TU/Sanskrit2003(1)/m/it' will be
-(Font)              scaled to size 11.70003pt on input line 7751.
+(Font)              scaled to size 11.70003pt on input line 7753.
 [156] [157] [158] [159] [160] [161] [162] [163] [164] [165] [166] [167]
 [168] [169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179]
-Overfull \hbox (2.49258pt too wide) in paragraph at lines 10717--10717
+Overfull \hbox (2.49258pt too wide) in paragraph at lines 10719--10719
 \TU/Sanskrit2003(1)/m/n/10.95 विद्यु[][]त्समप्रभ
 ो[][]र्ध्वं [][]चलति। [][]एतादृश्ये
 का [][]मूर्ति[][]र्वर्तते। [][]तस्य
@@ -4076,7 +4076,7 @@ Overfull \hbox (2.49258pt too wide) in paragraph at lines 10717--10717
  []
 
 
-Overfull \hbox (10.46918pt too wide) in paragraph at lines 10732--10732
+Overfull \hbox (10.30118pt too wide) in paragraph at lines 10734--10734
 \TU/Vollkorn(0)/m/n/10.95 Now, the in-ner fo-cus[][] is ex-plained. At the lo-ca
 -tion of the root-bulb (\TU/Vollkorn(0)/m/it/10.95 mūlakanda[][]\TU/Vollkorn(0
 )/m/n/10.95 )[]
@@ -4085,7 +4085,7 @@ Overfull \hbox (10.46918pt too wide) in paragraph at lines 10732--10732
 [180] [181] [182] [183] [184] [185] [186] [187] [188] [189] [190] [191]
 [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203]
 [204] [205] [206] [207]
-Overfull \hbox (2.77321pt too wide) in paragraph at lines 14080--14080
+Overfull \hbox (2.77321pt too wide) in paragraph at lines 14082--14082
 \TU/Sanskrit2003(1)/m/n/10.95 धारणासमाधिरिति ए
 तेषां लक्षणानि [][]कथ्यन्ते। [][][]
 []शान्तिः[] [][]षण्णा[][]मिन्द्रिय
@@ -4097,7 +4097,7 @@ Overfull \hbox (2.77321pt too wide) in paragraph at lines 14080--14080
 LaTeX Font Info:    Font shape `TU/Vollkorn(0)/bx/it' in size <9> not available
 
 (Font)              Font shape `TU/Vollkorn(0)/b/it' tried instead on input lin
-e 16179.
+e 16181.
  [230] [231]
 [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243]
 [244] [245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255]
@@ -4105,7 +4105,7 @@ e 16179.
 [268] [269] [270] [271] [272] [273] [274] [275] [276] [277] [278] [279]
 [280] [281] [282] [283] [284] [285] [286] [287] [288] [289] [290] [291]
 [292] [293] [294] [295]
-Overfull \hbox (3.09056pt too wide) in paragraph at lines 25147--25147
+Overfull \hbox (3.09056pt too wide) in paragraph at lines 25149--25149
 \TU/Sanskrit2003(1)/m/n/10.95 स्तूरी[][]कर्पूरयो
 र्गन्धग्रहणात्[] मनः[][]शीतलका[][
 ]र्यतिकोमलपरवस्तुनः [][]स्पर्श
@@ -4113,7 +4113,7 @@ Overfull \hbox (3.09056pt too wide) in paragraph at lines 25147--25147
  []
 
 [296] [297]
-Overfull \hbox (2.5855pt too wide) in paragraph at lines 25509--25509
+Overfull \hbox (2.5855pt too wide) in paragraph at lines 25511--25511
 [][][]\TU/Sanskrit2003(1)/m/n/10.95 तादृशात् [][]स्वा
 दनात्[] [][]अनेकदेशानां [][]साध्वस
 ाधुस्थानदर्शनात्[] [][]मैत्रेण 
@@ -4129,24 +4129,24 @@ Overfull \hbox (2.5855pt too wide) in paragraph at lines 25509--25509
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (T);
-(lettrine.sty)             reported on input line 25598.
+(lettrine.sty)             reported on input line 25600.
 
-Underfull \hbox (badness 10000) in paragraph at lines 25623--25623
+Underfull \hbox (badness 10000) in paragraph at lines 25625--25625
 []|\TU/Vollkorn(0)/m/it/10.95 Tattvayoga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 25623--25623
+Underfull \hbox (badness 10000) in paragraph at lines 25625--25625
 []|\TU/Vollkorn(0)/m/it/10.95 Yogasiddhānta-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 25623--25623
+Underfull \hbox (badness 10000) in paragraph at lines 25625--25625
 []|\TU/Vollkorn(0)/m/it/10.95 Sarvāṅgayoga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 25623--25623
+Underfull \hbox (badness 10000) in paragraph at lines 25625--25625
 []|\TU/Vollkorn(0)/m/it/10.95 pre-mab-hak-
  []
 
@@ -4154,36 +4154,36 @@ Underfull \hbox (badness 10000) in paragraph at lines 25623--25623
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (T);
-(lettrine.sty)             reported on input line 25658.
+(lettrine.sty)             reported on input line 25660.
  [310] [311] [312] [313] [314] [315] [316]
 [317]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.98845pt (W);
-(lettrine.sty)             reported on input line 25732.
+(lettrine.sty)             reported on input line 25734.
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (K);
-(lettrine.sty)             reported on input line 25736.
+(lettrine.sty)             reported on input line 25738.
  [318] [319] [320] [321] [322] [323] [324] [325] [326] [327] [328]
 [329] [330] [331] [332] [333] [334] [335]
-Underfull \hbox (badness 3108) in paragraph at lines 25945--25946
+Underfull \hbox (badness 3108) in paragraph at lines 25947--25948
 []\TU/Vollkorn(0)/m/n/10.95 The sec-ond main cat-e-gory is what Govin-dan calls \TU/Vollkorn(0)/m/it/10.95 Kriya Kun-dalini
  []
 
 [336]
-Underfull \hbox (badness 10000) in paragraph at lines 25957--25958
+Underfull \hbox (badness 10000) in paragraph at lines 25959--25960
 
  []
 
 [337]
-Underfull \hbox (badness 1137) in paragraph at lines 25959--25960
+Underfull \hbox (badness 1137) in paragraph at lines 25961--25962
 \TU/Vollkorn(0)/m/n/10.95 sys-tems and whose his-tor-i-cal le-git-i-macy is as-s
 erted in dif-fer-ent ways.
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 25959--25960
+Underfull \hbox (badness 10000) in paragraph at lines 25961--25962
 
  []
 
@@ -4191,9 +4191,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 25959--25960
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (J);
-(lettrine.sty)             reported on input line 25982.
+(lettrine.sty)             reported on input line 25984.
  [343] [344] [345] [346]
-Underfull \hbox (badness 10000) in paragraph at lines 26011--26012
+Underfull \hbox (badness 10000) in paragraph at lines 26013--26014
 []\TU/Vollkorn(0)/m/n/10.95 In this \TU/Vollkorn(0)/m/it/10.95 sū-tra\TU/Vollk
 orn(0)/m/n/10.95 , Nārāyaṇatīrtha[] takes \TU/Vollkorn(0)/m/it/10.95 japa[
 ] \TU/Vollkorn(0)/m/n/10.95 (``mut-ter-ing'') to de-note
@@ -4203,40 +4203,40 @@ orn(0)/m/n/10.95 , Nārāyaṇatīrtha[] takes \TU/Vollkorn(0)/m/it/10.95 japa[
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 22.0206pt (C);
-(lettrine.sty)             reported on input line 26067.
+(lettrine.sty)             reported on input line 26069.
  [350] [351] [352] [353] [354] [355]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (H);
-(lettrine.sty)             reported on input line 26129.
+(lettrine.sty)             reported on input line 26131.
  [356] [357] [358]
 [359]
-Underfull \hbox (badness 10000) in paragraph at lines 26166--26166
+Underfull \hbox (badness 10000) in paragraph at lines 26168--26168
 \TU/Vollkorn(0)/m/it/9 kukkuṭa-uttānakukkuṭa-paścimatāna-matsyendrapī
 ṭha-cakra-gomukha-karma-dhanu-mṛgasvastika-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26166--26166
+Underfull \hbox (badness 10000) in paragraph at lines 26168--26168
 \TU/Vollkorn(0)/m/it/9 kamala-krauñcaniṣadana-hastiniṣadana-uṣṭrani
 ṣadanakapiniṣadana-yogāsana-yonyāsana-
  []
 
 
-Underfull \hbox (badness 7308) in paragraph at lines 26166--26166
+Underfull \hbox (badness 7308) in paragraph at lines 26168--26168
 \TU/Vollkorn(0)/m/it/9 samasthāna-ādibhedena caturāśītiprakāram \TU/Vollk
 orn(0)/m/n/9 | \TU/Vollkorn(0)/m/it/9 eteṣāṃ lakṣaṇāni yo-gapradīp
 ādāv uk-tāni \TU/Vollkorn(0)/m/n/9 | The
  []
 
 
-Underfull \hbox (badness 2150) in paragraph at lines 26166--26167
+Underfull \hbox (badness 2119) in paragraph at lines 26168--26169
 \TU/Vollkorn(0)/m/n/10.95 84 \TU/Vollkorn(0)/m/it/10.95 āsana\TU/Vollkorn(0)/m
 /n/10.95 s and de-scribes 38 in de-tail. Birch (2018a) ob-served[] that
  []
 
 
-Underfull \hbox (badness 1424) in paragraph at lines 26166--26167
+Underfull \hbox (badness 1424) in paragraph at lines 26168--26169
 \TU/Vollkorn(0)/m/n/10.95 Nārāyaṇatīrtha pro-vides fur-ther de-tails on the
  ex-e-cu-tion of the yoga
  []
@@ -4245,29 +4245,29 @@ Underfull \hbox (badness 1424) in paragraph at lines 26166--26167
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (K);
-(lettrine.sty)             reported on input line 26194.
+(lettrine.sty)             reported on input line 26196.
  [365] [366] [367] [368]
-Underfull \hbox (badness 2547) in paragraph at lines 26239--26240
+Underfull \hbox (badness 2547) in paragraph at lines 26241--26242
 \TU/Vollkorn(0)/m/it/10.95 ca anuṣṭhānād dṛḍhāb-hyāsāj jñā-nad
 īp-tiḥ \TU/Vollkorn(0)/m/n/10.95 | \TU/Vollkorn(0)/m/it/10.95 jñāy-ate 
 ’neneti jñā-naṃ
  []
 
 [369]
-Underfull \hbox (badness 1552) in paragraph at lines 26263--26264
+Underfull \hbox (badness 1577) in paragraph at lines 26265--26266
 \TU/Vollkorn(0)/m/n/10.95 for each prac-tice, bor-rowed from ear-lier yoga texts
 .[] Even though
  []
 
 [370]
-Underfull \hbox (badness 1394) in paragraph at lines 26271--26272
+Underfull \hbox (badness 1394) in paragraph at lines 26273--26274
 []\TU/Vollkorn(0)/m/n/10.95 In Nārāyaṇatīrtha’s[] \TU/Vollkorn(0)/m/it/1
 0.95 Yo-gasid-dhān-ta-can-drikā[]\TU/Vollkorn(0)/m/n/10.95 , the ac-tion (\TU
 /Vollkorn(0)/m/it/10.95 karma[]\TU/Vollkorn(0)/m/n/10.95 ) of his
  []
 
 
-Underfull \hbox (badness 1688) in paragraph at lines 26271--26272
+Underfull \hbox (badness 1688) in paragraph at lines 26273--26274
 \TU/Vollkorn(0)/m/n/10.95 Kar-mayoga is the prac-tice of the \TU/Vollkorn(0)/m/
 it/10.95 ṣaṭkarma\TU/Vollkorn(0)/m/n/10.95 s[] and nine \TU/Vollkorn(0)/m/i
 t/10.95 mu-drā\TU/Vollkorn(0)/m/n/10.95 s[][][][]. Given
@@ -4277,15 +4277,15 @@ t/10.95 mu-drā\TU/Vollkorn(0)/m/n/10.95 s[][][][]. Given
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (L);
-(lettrine.sty)             reported on input line 26276.
+(lettrine.sty)             reported on input line 26278.
  [372] [373]
-Underfull \hbox (badness 10000) in paragraph at lines 26293--26294
+Underfull \hbox (badness 10000) in paragraph at lines 26295--26296
 []\TU/Vollkorn(0)/m/it/10.95 sam-pra-jñā-ta-sya viṣayaṃ pradarśayan sam-p
 ra-jñātā-para-paryāyaṃ
  []
 
 
-Underfull \hbox (badness 2197) in paragraph at lines 26298--26298
+Underfull \hbox (badness 2197) in paragraph at lines 26300--26300
 [][][][]\TU/Vollkorn(0)/m/it/9 Yo-gasid-dhān-ta-can-drikā[] \TU/Vollkorn(0)/m
 /n/9 1.41 (Ed. p. 64): \TU/Vollkorn(0)/m/it/9 up-arāgeṇa tadākāratāyā
 ṃ dṛṣṭān-tam āha---
@@ -4295,16 +4295,16 @@ Underfull \hbox (badness 2197) in paragraph at lines 26298--26298
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (D);
-(lettrine.sty)             reported on input line 26343.
+(lettrine.sty)             reported on input line 26345.
  [378] [379] [380] [381] [382]
-Underfull \hbox (badness 3954) in paragraph at lines 26412--26413
+Underfull \hbox (badness 3954) in paragraph at lines 26414--26415
 \TU/Vollkorn(0)/m/n/10.95 sa-cred places''), \TU/Vollkorn(0)/m/it/10.95 dev-ab-h
 ā-vanā[] \TU/Vollkorn(0)/m/n/10.95 (``con-tem-pla-tion of deities''), \TU/Vol
 lkorn(0)/m/it/10.95 lok-ab-hā-vanā[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26412--26413
+Underfull \hbox (badness 10000) in paragraph at lines 26414--26415
 
  []
 
@@ -4312,128 +4312,128 @@ Underfull \hbox (badness 10000) in paragraph at lines 26412--26413
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (M);
-(lettrine.sty)             reported on input line 26418.
+(lettrine.sty)             reported on input line 26420.
  [384] [385] [386] [387] [388] [389] [390] [391] [392]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (L);
-(lettrine.sty)             reported on input line 26511.
+(lettrine.sty)             reported on input line 26513.
  [393] [394]
 [395] [396] [397] [398] [399]
-Underfull \hbox (badness 10000) in paragraph at lines 26693--26694
+Underfull \hbox (badness 10000) in paragraph at lines 26695--26696
 
  []
 
 [400]
 LaTeX Font Info:    Font shape `TU/Vollkorn(0)/bx/n' in size <8> not available
 (Font)              Font shape `TU/Vollkorn(0)/b/n' tried instead on input line
- 26703.
+ 26705.
 
-Underfull \hbox (badness 10000) in paragraph at lines 26703--26703
+Underfull \hbox (badness 10000) in paragraph at lines 26705--26705
 []|\TU/Vollkorn(0)/b/n/8 El-e-
  []
 
 LaTeX Font Info:    Font shape `TU/Vollkorn(0)/bx/it' in size <8> not available
 
 (Font)              Font shape `TU/Vollkorn(0)/b/it' tried instead on input lin
-e 26703.
+e 26705.
 
-Underfull \hbox (badness 10000) in paragraph at lines 26703--26703
+Underfull \hbox (badness 10000) in paragraph at lines 26705--26705
 []|\TU/Vollkorn(0)/b/it/8 Tattva-yoga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26703--26703
+Underfull \hbox (badness 10000) in paragraph at lines 26705--26705
 []|\TU/Vollkorn(0)/b/n/8 Yoga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26703--26703
+Underfull \hbox (badness 10000) in paragraph at lines 26705--26705
 []|\TU/Vollkorn(0)/b/it/8 Haṭha-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26703--26703
+Underfull \hbox (badness 10000) in paragraph at lines 26705--26705
 \TU/Vollkorn(0)/b/it/8 saṅketa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26703--26704
+Underfull \hbox (badness 10000) in paragraph at lines 26705--26706
 []|\TU/Vollkorn(0)/b/it/8 Sarvāṅga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26703--26704
+Underfull \hbox (badness 10000) in paragraph at lines 26705--26706
 \TU/Vollkorn(0)/b/it/8 yoga-pra-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26710--26710
+Underfull \hbox (badness 10000) in paragraph at lines 26712--26712
 []|\TU/Vollkorn(0)/b/n/8 El-e-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26710--26710
+Underfull \hbox (badness 10000) in paragraph at lines 26712--26712
 []|\TU/Vollkorn(0)/b/it/8 Tattva-yoga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26710--26710
+Underfull \hbox (badness 10000) in paragraph at lines 26712--26712
 []|\TU/Vollkorn(0)/b/n/8 Yoga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26710--26710
+Underfull \hbox (badness 10000) in paragraph at lines 26712--26712
 []|\TU/Vollkorn(0)/b/it/8 Haṭha-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26710--26710
+Underfull \hbox (badness 10000) in paragraph at lines 26712--26712
 \TU/Vollkorn(0)/b/it/8 saṅketa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26710--26711
+Underfull \hbox (badness 10000) in paragraph at lines 26712--26713
 []|\TU/Vollkorn(0)/b/it/8 Sarvāṅga-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26710--26711
+Underfull \hbox (badness 10000) in paragraph at lines 26712--26713
 \TU/Vollkorn(0)/b/it/8 yoga-pra-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26721--26721
+Underfull \hbox (badness 10000) in paragraph at lines 26723--26723
 []|\TU/Vollkorn(0)/m/n/8 Four fin-ger breadths
  []
 
 
-Underfull \hbox (badness 1308) in paragraph at lines 26721--26721
+Underfull \hbox (badness 1308) in paragraph at lines 26723--26723
 []|\TU/Vollkorn(0)/m/n/8 Ap-pear-ing blue, full of
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26725--26725
+Underfull \hbox (badness 10000) in paragraph at lines 26727--26727
 []|\TU/Vollkorn(0)/m/n/8 Eight fin-ger breadths
  []
 
 
-Underfull \hbox (badness 1648) in paragraph at lines 26729--26729
+Underfull \hbox (badness 1648) in paragraph at lines 26731--26731
 []|\TU/Vollkorn(0)/m/n/8 Twelve fin-ger breadths
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26733--26733
+Underfull \hbox (badness 10000) in paragraph at lines 26735--26735
 []|\TU/Vollkorn(0)/m/n/8 Con-nected to the sun
  []
 
 
-Underfull \hbox (badness 2717) in paragraph at lines 26733--26733
+Underfull \hbox (badness 2717) in paragraph at lines 26735--26735
 \TU/Vollkorn(0)/m/n/8 with-out the sun (thou-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26735--26735
+Underfull \hbox (badness 10000) in paragraph at lines 26737--26737
 []|\TU/Vollkorn(0)/m/n/8 Seventeen-finger wide
  []
 
@@ -4442,18 +4442,18 @@ Underfull \hbox (badness 10000) in paragraph at lines 26735--26735
 ] [402
 
 ] [403] [404] [405]
-Underfull \hbox (badness 3019) in paragraph at lines 26853--26855
+Underfull \hbox (badness 3019) in paragraph at lines 26855--26857
 []\TU/Vollkorn(0)/m/n/10.95 It is said [there is] an-other method hav-ing the na
 -ture of
  []
 
 [406]
-Underfull \hbox (badness 10000) in paragraph at lines 26866--26867
+Underfull \hbox (badness 10000) in paragraph at lines 26868--26869
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 26868--26869
+Underfull \hbox (badness 10000) in paragraph at lines 26870--26871
 
  []
 
@@ -4461,22 +4461,22 @@ Underfull \hbox (badness 10000) in paragraph at lines 26868--26869
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (V);
-(lettrine.sty)             reported on input line 26882.
+(lettrine.sty)             reported on input line 26884.
  [409] [410] [411]
-Underfull \hbox (badness 3557) in paragraph at lines 26918--26919
+Underfull \hbox (badness 3557) in paragraph at lines 26920--26921
 []\TU/Vollkorn(0)/m/it/10.95 vikalpa etādṛśo yathā samu-dra-mad-hye ma-hat-
 tarakallolāḍam-baraḥ
  []
 
 [412] [413] [414]
-Underfull \hbox (badness 10000) in paragraph at lines 26963--26964
+Underfull \hbox (badness 10000) in paragraph at lines 26965--26966
 []\TU/Vollkorn(0)/m/n/10.95 Since both the \TU/Vollkorn(0)/m/it/10.95 Yo-gas-var
 -o-daya \TU/Vollkorn(0)/m/n/10.95 and the \TU/Vollkorn(0)/m/it/10.95 Tattvayo-ga
 bindu \TU/Vollkorn(0)/m/n/10.95 pre-date
  []
 
 
-Underfull \hbox (badness 1028) in paragraph at lines 26963--26964
+Underfull \hbox (badness 1028) in paragraph at lines 26965--26966
 \TU/Vollkorn(0)/m/n/10.95 Nārāyaṇatīrtha’s[] \TU/Vollkorn(0)/m/it/10.95 
 Yo-gasid-dhān-ta-can-drikā \TU/Vollkorn(0)/m/n/10.95 by sev-eral decades, his de-tailed
  []
@@ -4485,15 +4485,15 @@ Yo-gasid-dhān-ta-can-drikā \TU/Vollkorn(0)/m/n/10.95 by sev-eral decades, his 
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 28.22493pt (Ś);
-(lettrine.sty)             reported on input line 26968.
+(lettrine.sty)             reported on input line 26970.
  [416] [417] [418] [419] [420] [421] [422] [423] [424] [425]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (B);
-(lettrine.sty)             reported on input line 27035.
+(lettrine.sty)             reported on input line 27037.
  [426]
 [427] [428] [429]
-Underfull \hbox (badness 10000) in paragraph at lines 27078--27079
+Underfull \hbox (badness 10000) in paragraph at lines 27080--27081
 \TU/Vollkorn(0)/m/n/10.95 Sun-dardās[]’s Brah-mayoga[][], as de-scribed in hi
 s \TU/Vollkorn(0)/m/it/10.95 Sarvāṅ-gayo-gapradīpikā[]
  []
@@ -4502,38 +4502,38 @@ s \TU/Vollkorn(0)/m/it/10.95 Sarvāṅ-gayo-gapradīpikā[]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.92415pt (A);
-(lettrine.sty)             reported on input line 27124.
+(lettrine.sty)             reported on input line 27126.
  [433] [434] [435] [436]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 22.0206pt (S);
-(lettrine.sty)             reported on input line 27184.
+(lettrine.sty)             reported on input line 27186.
  [437] [438] [439] [440] [441]
 [442] [443]
-Underfull \hbox (badness 10000) in paragraph at lines 27282--27283
+Underfull \hbox (badness 10000) in paragraph at lines 27284--27285
 
  []
 
 [444] [445] [446] [447]
-Underfull \hbox (badness 10000) in paragraph at lines 27346--27347
+Underfull \hbox (badness 10000) in paragraph at lines 27348--27349
 \TU/Vollkorn(0)/m/it/10.95 bandhakapāpa-malāder nāśāt, kāyendriya-siddhi
 ḥ kāyen-driyāṇām
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27346--27347
+Underfull \hbox (badness 10000) in paragraph at lines 27348--27349
 \TU/Vollkorn(0)/m/it/10.95 arthaḥ \TU/Vollkorn(0)/m/n/10.95 | \TU/Vollkorn(0)
 /m/it/10.95 kāyasyātilāghavena dūradeśaga-manādikaṃ dhar-mav-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27346--27347
+Underfull \hbox (badness 10000) in paragraph at lines 27348--27349
 \TU/Vollkorn(0)/m/it/10.95 dūrārthasūkṣmārthavyavahitānekārtha-grāhit
 ā bha-vatīti yā-vat \TU/Vollkorn(0)/m/n/10.95 |
  []
 
 
-Underfull \hbox (badness 2173) in paragraph at lines 27346--27347
+Underfull \hbox (badness 2173) in paragraph at lines 27348--27349
 \TU/Vollkorn(0)/m/it/10.95 etena paramāṇu-para-mama-hattvānto ’sya vaś
 īkāra iti sūtreṇokta---
  []
@@ -4542,39 +4542,39 @@ Underfull \hbox (badness 2173) in paragraph at lines 27346--27347
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.79556pt (R);
-(lettrine.sty)             reported on input line 27360.
+(lettrine.sty)             reported on input line 27362.
 
-Underfull \hbox (badness 1448) in paragraph at lines 27360--27361
+Underfull \hbox (badness 1533) in paragraph at lines 27362--27363
 [][]\TU/Vollkorn(0)/m/sc/10.95 󰂠󰃸󰂋󰆄󰄝󰃖󰂋[][][] \TU/Vollkorn(
 0)/m/n/10.95 oc-cu-pies the fifteenth---and thus the fi-nal and most
  []
 
 [449] [450] [451] [452] [453] [454]
-Underfull \hbox (badness 2376) in paragraph at lines 27443--27444
+Underfull \hbox (badness 2376) in paragraph at lines 27445--27446
 \TU/Vollkorn(0)/m/it/10.95 āt-mavit \TU/Vollkorn(0)/m/n/10.95 | \TU/Vollkorn(0
 )/m/it/10.95 ity ādi-śruti-siddha-parama-puruṣārtha-sādhana-tānandātma-
  []
 
 
-Underfull \hbox (badness 2343) in paragraph at lines 27443--27444
+Underfull \hbox (badness 2343) in paragraph at lines 27445--27446
 \TU/Vollkorn(0)/m/n/10.95 | \TU/Vollkorn(0)/m/it/10.95 tat-sād-hanaṃ tu kriy
 āyo-gaḥ, caryāyo-gaḥ, kar-mayogo, haṭhayogo,
  []
 
 
-Underfull \hbox (badness 5832) in paragraph at lines 27443--27444
+Underfull \hbox (badness 5832) in paragraph at lines 27445--27446
 \TU/Vollkorn(0)/m/it/10.95 mantrayogo, jñā-nayo-gaḥ, ad-vaitayogo, lakṣyay
 ogo, brah-mayo-gaḥ,
  []
 
 
-Underfull \hbox (badness 1173) in paragraph at lines 27443--27444
+Underfull \hbox (badness 1173) in paragraph at lines 27445--27446
 \TU/Vollkorn(0)/m/it/10.95 hisād-hanav-ib-hūtikaiva-lyārthakaiś caturb-hi
 ḥ pā-dair vyut-pā-day-iṣyan
  []
 
 
-Underfull \hbox (badness 3148) in paragraph at lines 27443--27444
+Underfull \hbox (badness 3148) in paragraph at lines 27445--27446
 \TU/Vollkorn(0)/m/it/10.95 prekṣā-vat pravṛt-taye viṣayapray-o-janād-hik
 ārisam-band-hān darśayan
  []
@@ -4583,45 +4583,45 @@ Underfull \hbox (badness 3148) in paragraph at lines 27443--27444
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (B);
-(lettrine.sty)             reported on input line 27528.
+(lettrine.sty)             reported on input line 27530.
  [463] [464] [465] [466]
 [467] [468]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.92415pt (A);
-(lettrine.sty)             reported on input line 27590.
+(lettrine.sty)             reported on input line 27592.
  [469] [470]
-Underfull \hbox (badness 10000) in paragraph at lines 27626--27627
+Underfull \hbox (badness 10000) in paragraph at lines 27628--27629
 []\TU/Vollkorn(0)/m/n/9 con-trol of the mind (\TU/Vollkorn(0)/m/it/9 man-aso
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27652--27653
+Underfull \hbox (badness 10000) in paragraph at lines 27654--27655
 []\TU/Vollkorn(0)/m/n/9 not in-dulging in self-pity
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27652--27653
+Underfull \hbox (badness 10000) in paragraph at lines 27654--27655
 \TU/Vollkorn(0)/m/n/9 (\TU/Vollkorn(0)/m/it/9 manomad-hye dainyaṃ na kart-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27661--27662
+Underfull \hbox (badness 10000) in paragraph at lines 27663--27664
 []\TU/Vollkorn(0)/m/n/9 be-ing sat-is-fied with what-ever
  []
 
 
-Underfull \hbox (badness 1132) in paragraph at lines 27662--27663
+Underfull \hbox (badness 1132) in paragraph at lines 27664--27665
 []\TU/Vollkorn(0)/m/n/9 keep-ing the mind fixed on the
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27662--27663
+Underfull \hbox (badness 10000) in paragraph at lines 27664--27665
 \TU/Vollkorn(0)/m/n/9 Supreme Lord (\TU/Vollkorn(0)/m/it/9 parameś-varamā-
  []
 
 [471]
-Underfull \hbox (badness 1838) in paragraph at lines 27675--27675
+Underfull \hbox (badness 1838) in paragraph at lines 27677--27677
 [][][][]\TU/Vollkorn(0)/m/it/9 Yo-gas-var-o-daya \TU/Vollkorn(0)/m/n/9 (PT, p. 
 841): \TU/Vollkorn(0)/m/it/9 prāṇāyā-mas tridhā ceti bahudhā prathama
 ṃ śṛṇu \TU/Vollkorn(0)/m/n/9 | \TU/Vollkorn(0)/m/it/9 āsane
@@ -4631,37 +4631,37 @@ Underfull \hbox (badness 1838) in paragraph at lines 27675--27675
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 22.0206pt (S);
-(lettrine.sty)             reported on input line 27724.
+(lettrine.sty)             reported on input line 27726.
  [477] [478]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 22.0206pt (S);
-(lettrine.sty)             reported on input line 27749.
+(lettrine.sty)             reported on input line 27751.
  [479]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 22.0206pt (S);
-(lettrine.sty)             reported on input line 27763.
+(lettrine.sty)             reported on input line 27765.
  [480] [481] [482] [483]
 Package lettrine.sty Info: Targeted height = 21.8278pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 21.82771pt (T);
-(lettrine.sty)             reported on input line 27789.
+(lettrine.sty)             reported on input line 27791.
 
 [484] [485]
-Underfull \hbox (badness 2409) in paragraph at lines 27839--27840
+Underfull \hbox (badness 2409) in paragraph at lines 27841--27842
 []\TU/Vollkorn(0)/m/n/10.95 It is note-wor-thy that two of the au-thors, namely Sun-dard
 ās[] and
  []
 
 
-Underfull \hbox (badness 1184) in paragraph at lines 27839--27840
+Underfull \hbox (badness 1184) in paragraph at lines 27841--27842
 \TU/Vollkorn(0)/m/n/10.95 lived in Benares be-tween the first decade of the sev-
 en-teenth cen-tury
  []
 
 
-Underfull \hbox (badness 1102) in paragraph at lines 27839--27840
+Underfull \hbox (badness 1102) in paragraph at lines 27841--27842
 \TU/Vollkorn(0)/m/n/10.95 un-cer-tain, since Sun-dardās left the city around 16
 25 CE, whereas the
  []
@@ -4669,20 +4669,20 @@ Underfull \hbox (badness 1102) in paragraph at lines 27839--27840
 [486] [487] [488] [489] [490] [491] [492] [493] [494
 
 ]
-<pics/Wolpertinger.png, id=4117, 754.82pt x 452.69125pt>
+<pics/Wolpertinger.png, id=4122, 754.82pt x 452.69125pt>
 File: pics/Wolpertinger.png Graphic file (type png)
 <use pics/Wolpertinger.png>
-Package luatex.def Info: pics/Wolpertinger.png  used on input line 27887.
+Package luatex.def Info: pics/Wolpertinger.png  used on input line 27889.
 (luatex.def)             Requested size: 284.00108pt x 170.32521pt.
-<pics/Vishnu_Vishvarupa_cropped.jpg, id=4118, 738.1176pt x 1068.8733pt>
+<pics/Vishnu_Vishvarupa_cropped.jpg, id=4123, 738.1176pt x 1068.8733pt>
 File: pics/Vishnu_Vishvarupa_cropped.jpg Graphic file (type jpg)
 <use pics/Vishnu_Vishvarupa_cropped.jpg>
 Package luatex.def Info: pics/Vishnu_Vishvarupa_cropped.jpg  used on input line
- 27894.
+ 27896.
 (luatex.def)             Requested size: 284.00108pt x 411.2647pt.
 <pics/The_Equivalence_of_Self_and_Universe_(detail),_folio_6_from_the_Siddha_Si
 ddhanta_Paddhati,_(Bulaki),_1824_(Samvat_1881);_122_x_46_cm._Mehrangarh_Museum_
-Trust..jpg, id=4119, 401.5pt x 1042.89626pt>
+Trust..jpg, id=4124, 401.5pt x 1042.89626pt>
 File: pics/The_Equivalence_of_Self_and_Universe_(detail),_folio_6_from_the_Sidd
 ha_Siddhanta_Paddhati,_(Bulaki),_1824_(Samvat_1881);_122_x_46_cm._Mehrangarh_Mu
 seum_Trust..jpg Graphic file (type jpg)
@@ -4691,7 +4691,7 @@ a_Siddhanta_Paddhati,_(Bulaki),_1824_(Samvat_1881);_122_x_46_cm._Mehrangarh_Mus
 eum_Trust..jpg>
 Package luatex.def Info: pics/The_Equivalence_of_Self_and_Universe_(detail),_fo
 lio_6_from_the_Siddha_Siddhanta_Paddhati,_(Bulaki),_1824_(Samvat_1881);_122_x_4
-6_cm._Mehrangarh_Museum_Trust..jpg  used on input line 27901.
+6_cm._Mehrangarh_Museum_Trust..jpg  used on input line 27903.
 (luatex.def)             Requested size: 159.74892pt x 414.95508pt.
  [495
 
@@ -4704,120 +4704,132 @@ nta_Paddhati,_(Bulaki),_1824_(Samvat_1881);_122_x_46_cm._Mehrangarh_Museum_Trust
 [499
 
 ] [500]
-Underfull \hbox (badness 2529) in paragraph at lines 27914--27914
+Underfull \hbox (badness 2529) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Kāśīkhaṇḍa (Skan-da-purāṇa)\TU/Vollkorn(0)
 /m/n/10.95 . Ed. by Tripāṭhī, Karuṇā-pati. 4 Vol-umes.
  []
 
 [501] [502]
-Underfull \hbox (badness 10000) in paragraph at lines 27914--27914
+Underfull \hbox (badness 10000) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Gorakṣaśataka of Gorakṣa\TU/Vollkorn(0)/m/n/10.
 95 . Ms. No. 󰀂7874. Gov-ern-ment Ori-en-tal
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27914--27914
+Underfull \hbox (badness 10000) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Gorakṣasiddhāntasaṃgraha\TU/Vollkorn(0)/m/n/10.
 95 . Ed. by Śāstrī Pāṇḍeya, Janār-dana.
  []
 
 [503] [504]
-Underfull \hbox (badness 1406) in paragraph at lines 27914--27914
+Underfull \hbox (badness 1406) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Tatvayogabiṃdu\TU/Vollkorn(0)/m/n/10.95 . NGMPP Ree
 l No. B 38-35 and A 1327-14, Na-tional
  []
 
-[505]
-Underfull \hbox (badness 10000) in paragraph at lines 27914--27914
+[505] [506]
+Underfull \hbox (badness 10000) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Yogavārtikam Mahāma-hopād-hyāyaśrīvi-jñān-ab-
 hikṣu-virac-i-taṃ Yo-gab-
  []
 
 
-Underfull \hbox (badness 3449) in paragraph at lines 27914--27914
+Underfull \hbox (badness 3449) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 jyau-tiṣaśāstrād-hyā-pak-ena keśavaśāstri
 ṇā ca par-iṣkṛtya saṃśod-hi-taṃ tayoḥ
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27914--27914
+Underfull \hbox (badness 10000) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 saṃ-matyā ca Śrī-matā ḍākṛralā-jarasākhy
 asāhibena\TU/Vollkorn(0)/m/n/10.95 : Meḍikalhāl-nā-make
  []
 
-[506]
-Underfull \hbox (badness 2913) in paragraph at lines 27914--27914
+
+Underfull \hbox (badness 10000) in paragraph at lines 27916--27916
+[][]\TU/Vollkorn(0)/m/n/10.95 Paip-palā-davaśādiṣaṭkarma-pad-dhati. Ed. 
+by Panda, Umakanta. Self-
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 27916--27916
+\TU/Vollkorn(0)/m/n/10.95 published with fi-nan-cial as-sis-tance from the Rasht
+riya San-skrit
+ []
+
+
+Underfull \hbox (badness 2913) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Prāṇatoṣiṇī of Rā-ma-toṣaṇa\TU/Vollkorn
 (0)/m/n/10.95 . Ed. by Vidyāsā-gara, Jīvā-nanda. Cal-cutta:
  []
 
 [507] [508]
-Underfull \hbox (badness 4108) in paragraph at lines 27914--27914
+Underfull \hbox (badness 4108) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Mṛgendrāgama (Kriyāpāda et Caryāpāda) avec le com-men-taire de Bha
 ṭṭa
  []
 
 [509] [510]
-Underfull \hbox (badness 1102) in paragraph at lines 27914--27914
+Underfull \hbox (badness 1102) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 paryaprakāśa\TU/Vollkorn(0)/m/n/10.95 . Ed. by Pan-
 shikar, Va-sudeva Lax-man Shas-tri. Bom-bay:
  []
 
 [511]
-Underfull \hbox (badness 10000) in paragraph at lines 27914--27914
+Underfull \hbox (badness 10000) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 tathā bho-jade-vavirac-i-tarā-jamār-taṇḍāb-hi
 d-havṛt-ti-sametāni\TU/Vollkorn(0)/m/n/10.95 . Ed. by Śāstri
  []
 
 [512] [513] [514]
-Underfull \hbox (badness 1102) in paragraph at lines 27914--27914
+Underfull \hbox (badness 1102) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 The Shiva Samhita: A Crit-i-cal Edi-tion and An En-gl
 ish Trans-la-tion\TU/Vollkorn(0)/m/n/10.95 . Ed. by
  []
 
-
-Underfull \hbox (badness 1147) in paragraph at lines 27914--27914
+[515]
+Underfull \hbox (badness 1147) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 The Ṣaḍaṅ-gayoga by Anu-pa-ma-rakṣita: With 
 Rav-iśrījñāna’s Guṇab-haraṇīnā-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 27914--27914
+Underfull \hbox (badness 10000) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 maṣaḍaṅ-gayo-gaṭip-paṇī: Text and an-no-ta
 ted trans-la-tion\TU/Vollkorn(0)/m/n/10.95 . Ed. by Sferra,
  []
 
-[515]
-Underfull \hbox (badness 2884) in paragraph at lines 27914--27914
+[516]
+Underfull \hbox (badness 2884) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Sārdhatriśatikālottara\TU/Vollkorn(0)/m/n/10.95 . Ed. by Bhatt, N. R. Col-lec-tion In-dolo-gie - 61.
  []
 
-[516]
-Underfull \hbox (badness 2635) in paragraph at lines 27914--27914
+
+Underfull \hbox (badness 2635) in paragraph at lines 27916--27916
 \TU/Vollkorn(0)/m/it/10.95 Siddhāntaśiromaṇi of Bhāskara. Sid-dhān-taśiro
 -maṇer Gra-ha-gaṇi-ta-sya Mad-
  []
 
 [517] [518] [519] [520] [521] [522] [523]
-Underfull \hbox (badness 10000) in paragraph at lines 27917--27917
+Underfull \hbox (badness 10000) in paragraph at lines 27919--27919
 [][]\TU/Vollkorn(0)/m/n/10.95 Formi-gatti, Camillo. “  Colophons in Fourteenth
 -Century Nepalese
  []
 
 [524] [525]
-Underfull \hbox (badness 1776) in paragraph at lines 27917--27917
+Underfull \hbox (badness 1776) in paragraph at lines 27919--27919
 \TU/Vollkorn(0)/m/n/10.95 des Mor-gen-lan-des, Vol. 58. Wies-baden: Deutsche Mor
 -gen-ländis-che
  []
 
 
-Underfull \hbox (badness 3009) in paragraph at lines 27917--27917
+Underfull \hbox (badness 3009) in paragraph at lines 27919--27919
 [][]\TU/Vollkorn(0)/m/n/10.95 Heller, Craig H., Robert El-sner, and Nageswara Ra
 o. “  Vol-un-tary Hy-
  []
 
 [526] [527] [528] [529] [530] [531] [532] [533] [534] [535] [536]
-Overfull \hbox (0.12288pt too wide) in paragraph at lines 27922--27922
+Overfull \hbox (0.12288pt too wide) in paragraph at lines 27924--27924
 \TU/Vollkorn(0)/m/n/10.95 eb . archive . org / web / 20240319134009 / https : / / templeofkriyayoga . org / go
  []
 
@@ -4854,7 +4866,7 @@ LaTeX Warning: There were undefined references.
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `intro.out' has not changed.
-(rerunfilecheck)             Checksum: B388A6A5531915A1E149E4E58451C192;44754.
+(rerunfilecheck)             Checksum: B6FCCA8BEA2166B8912B8E7AB83C0D3E;44755.
 
 Package biblatex Warning: Please rerun LaTeX.
 
@@ -4864,15 +4876,15 @@ Package logreq Info: Writing requests to 'intro.run.xml'.
 )
 
 Here is how much of LuaTeX's memory you used:
- 62445 strings out of 476435
- 476937,5906145 words of node,token memory allocated
- 317982 words of node memory still in use:
-   7 hlist, 21 vlist, 1 rule, 1 local_par, 1316 glue, 3 kern, 1 penalty, 38421 g
-lyph, 12581 attribute, 280 glue_spec, 6291 attribute_list, 2 shape, 4 write, 48 
+ 62466 strings out of 476435
+ 476949,5906145 words of node,token memory allocated
+ 317969 words of node memory still in use:
+   7 hlist, 21 vlist, 1 rule, 1 local_par, 1315 glue, 3 kern, 1 penalty, 38421 g
+lyph, 12579 attribute, 280 glue_spec, 6290 attribute_list, 2 shape, 4 write, 48 
 pdf_action, 4 pdf_colorstack nodes
-   avail lists: 1:9,2:5811,3:3688,4:925,5:1860,6:575,7:11797,8:136,9:2692,10:39,
+   avail lists: 1:7,2:5811,3:3688,4:935,5:1860,6:576,7:11797,8:136,9:2692,10:39,
 11:980
- 81869 multiletter control sequences out of 65536+600000
+ 81886 multiletter control sequences out of 65536+600000
  131 fonts using 30062743 bytes
  95i,16n,115p,16126b,7425s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </home/enjotel/.local/share/fonts/AdobeTextPro-It.ttf></home/enjotel/.local/shar
@@ -4885,10 +4897,10 @@ nts/cm/cmmi10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmmi9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/c
 m/cmsy10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/
 cmsy9.pfb>
-Output written on intro.pdf (589 pages, 10810138 bytes).
+Output written on intro.pdf (589 pages, 10814874 bytes).
 
-PDF statistics: 8816 PDF objects out of 8907 (max. 8388607)
- 8033 compressed objects within 81 object streams
- 1471 named destinations out of 1728 (max. 131072)
+PDF statistics: 8829 PDF objects out of 8907 (max. 8388607)
+ 8046 compressed objects within 81 object streams
+ 1475 named destinations out of 1728 (max. 131072)
  1680 words of extra memory for PDF output out of 10000 (max. 100000000)
 

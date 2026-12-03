@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber intro"] 1796178842.31484 "intro.bcf" "intro.bbl" "intro" 1796226365.73437 0
-  "intro.bcf" 1796226363.38139 189059 432df264ce7656366f99c960d6ca30b5 "lualatex"
-  "intro.bib" 1796166558.07318 149132 09fb0be2c61bcba453ed162e90679759 ""
+["biber intro"] 1796301965.92209 "intro.bcf" "intro.bbl" "intro" 1796305751.45379 0
+  "intro.bcf" 1796305748.64889 189281 b212af1822dda6e50da5d77239690c46 "lualatex"
+  "intro.bib" 1796301958.08379 150047 4d7bebae054092e3e555a9b4fd7ae89a ""
   (generated)
   "intro.bbl"
   "intro.blg"
   (rewritten before read)
-["lualatex"] 1796224323.52643 "intro.tex" "intro.pdf" "intro" 1796226365.7349 0
+["lualatex"] 1796303875.12079 "intro.tex" "intro.pdf" "intro" 1796305751.45424 0
   "/home/enjotel/.local/share/fonts/AdobeTextPro-It.ttf" 1644030036 320376 8e16567461ac18c6690f2a60d73874ef ""
   "/home/enjotel/.local/share/fonts/AdobeTextPro-Regular.ttf" 1644030036 525916 c3eef50306eb377ab130c1c8ad6ae851 ""
   "/home/enjotel/.local/share/fonts/Sanskrit-2003.ttf" 1712968222.03883 712068 830f60ca1dd0ea0408bbcf16f200328b ""
@@ -365,16 +365,16 @@
   "flourish.jpg" 1795447811.32648 3389 4655d548dfaf89aba2a207bd5b71fcf0 ""
   "frontmatter.tex" 1795442312.35711 8977 40571cd8291628f2c88566ee38a205ef ""
   "index-fn.tex" 1796147438.69888 2432 de00d032ae31d74c9f9f318294158703 ""
-  "intro.aux" 1796225996.9151 2370029 66b1258066e79165cc6969479e0632ee "lualatex"
-  "intro.bbl" 1796178849.00959 823133 a6821e2bc6f42e3458c982302b223123 "biber intro"
-  "intro.ekd" 1796225982.42332 1100069 576c7cf42246f0c61fb4f323779b9ab2 ""
-  "intro.ind" 1796224323.49225 97837 230bf935ac188c852b11874cc670f055 "makeindex intro.idx"
-  "intro.lof" 1796226363.38139 1710898 7f1c6e729bc947b6d6baa100b58df3be "lualatex"
-  "intro.lot" 1796226363.38139 1707703 9d1ce6831cbf33af98188ae2990217c8 "lualatex"
-  "intro.out" 1796226363.36939 44754 b388a6a5531915a1e149e4e58451c192 "lualatex"
-  "intro.run.xml" 1796226363.38139 2377 a4a00a365edcdd80162864f479148a55 "lualatex"
-  "intro.tex" 1796202410.44376 2622569 9335367dac7918087446db037645e8ae ""
-  "intro.toc" 1796226363.38139 1729648 c93e9c552c30f3f167d82933e9c735de "lualatex"
+  "intro.aux" 1796305411.33128 2370674 a2e69b0a76165a48480d1e744159531a "lualatex"
+  "intro.bbl" 1796301973.27955 830588 3aad904c741f33f92444549acd35205d "biber intro"
+  "intro.ekd" 1796305397.87554 1100069 576c7cf42246f0c61fb4f323779b9ab2 ""
+  "intro.ind" 1796298795.63015 97874 2d8c15ffbbc836d2d59dece18edbbd2f "makeindex intro.idx"
+  "intro.lof" 1796305748.64889 1710898 11f41759f5804fa99b339d6f404c18c9 "lualatex"
+  "intro.lot" 1796305748.64889 1707703 6950737e0509e4b56efe5a2e66daed17 "lualatex"
+  "intro.out" 1796305748.63689 44755 b6fcca8bea2166b8912b8e7ab83c0d3e "lualatex"
+  "intro.run.xml" 1796305748.64889 2377 a4a00a365edcdd80162864f479148a55 "lualatex"
+  "intro.tex" 1796296757.29054 2625120 1da1f22f3450882753006ea4f6ce61ed ""
+  "intro.toc" 1796305748.64889 1729649 9e018836f878e730cc40f6d4a212d8e2 "lualatex"
   "pics/The_Equivalence_of_Self_and_Universe_(detail),_folio_6_from_the_Siddha_Siddhanta_Paddhati,_(Bulaki),_1824_(Samvat_1881);_122_x_46_cm._Mehrangarh_Museum_Trust..jpg" 1738232258.39 371875 c79b911daffd3fc8f57b0626c801db2a ""
   "pics/Vishnu_Vishvarupa_cropped.jpg" 1738232258.4 3595499 a4042ffb29f4212bc33b39df6da1724a ""
   "pics/Wolpertinger.png" 1744637439.01644 648058 375c12de2fba0ff0ecc2249bfaabbb5a ""
@@ -415,8 +415,8 @@
   "intro.run.xml"
   "intro.toc"
   (rewritten before read)
-["makeindex intro.idx"] 1796224323.27799 "intro.idx" "intro.ind" "intro" 1796226365.73368 0
-  "intro.idx" 1796226363.38139 292600 99359ed883fe2f42f5df82966e73e699 "lualatex"
+["makeindex intro.idx"] 1796298795.4094 "intro.idx" "intro.ind" "intro" 1796305751.4531 0
+  "intro.idx" 1796305748.64889 292550 d205b4f66d40fcb2ddddea93bb2ec6c4 "lualatex"
   (generated)
   "intro.ilg"
   "intro.ind"
